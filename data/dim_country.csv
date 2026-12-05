@@ -1,0 +1,23 @@
+country,iso3,region,latitude,longitude
+United States,USA,North America,39.8,-98.6
+Canada,CAN,North America,56.1,-106.3
+Mexico,MEX,North America,23.6,-102.5
+United Kingdom,GBR,EMEA,54.0,-2.0
+Germany,DEU,EMEA,51.2,10.4
+France,FRA,EMEA,46.6,2.2
+Netherlands,NLD,EMEA,52.2,5.3
+Spain,ESP,EMEA,40.2,-3.7
+Sweden,SWE,EMEA,62.0,15.0
+United Arab Emirates,ARE,EMEA,24.0,54.0
+South Africa,ZAF,EMEA,-29.0,24.0
+Saudi Arabia,SAU,EMEA,24.0,45.0
+Australia,AUS,APAC,-25.3,134.0
+Japan,JPN,APAC,36.2,138.3
+India,IND,APAC,21.0,78.0
+Singapore,SGP,APAC,1.35,103.8
+South Korea,KOR,APAC,36.5,127.9
+China,CHN,APAC,35.0,103.0
+Brazil,BRA,LATAM,-10.0,-52.0
+Argentina,ARG,LATAM,-34.0,-64.0
+Chile,CHL,LATAM,-35.7,-71.5
+Colombia,COL,LATAM,4.6,-74.1

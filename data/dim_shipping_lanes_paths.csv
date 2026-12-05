@@ -1,0 +1,371 @@
+lane_id,lane_name,lane_type,origin_hub,destination,country,region,distance_km,path_id,path_order,latitude,longitude
+L01,Shenzhen to Memphis,Manufacturing to DC,Shenzhen,Memphis,,North America,13115,L01-1,1,22.54,114.06
+L01,Shenzhen to Memphis,Manufacturing to DC,Shenzhen,Memphis,,North America,13115,L01-1,2,29.7819,117.4766
+L01,Shenzhen to Memphis,Manufacturing to DC,Shenzhen,Memphis,,North America,13115,L01-1,3,36.9222,121.4245
+L01,Shenzhen to Memphis,Manufacturing to DC,Shenzhen,Memphis,,North America,13115,L01-1,4,43.9051,126.1821
+L01,Shenzhen to Memphis,Manufacturing to DC,Shenzhen,Memphis,,North America,13115,L01-1,5,50.6386,132.1832
+L01,Shenzhen to Memphis,Manufacturing to DC,Shenzhen,Memphis,,North America,13115,L01-1,6,56.9629,140.1251
+L01,Shenzhen to Memphis,Manufacturing to DC,Shenzhen,Memphis,,North America,13115,L01-1,7,62.587,151.097
+L01,Shenzhen to Memphis,Manufacturing to DC,Shenzhen,Memphis,,North America,13115,L01-1,8,66.9864,166.4886
+L01,Shenzhen to Memphis,Manufacturing to DC,Shenzhen,Memphis,,North America,13115,L01-1,9,68.5668,180.0
+L01,Shenzhen to Memphis,Manufacturing to DC,Shenzhen,Memphis,,North America,13115,L01-2,1,68.5668,-180.0
+L01,Shenzhen to Memphis,Manufacturing to DC,Shenzhen,Memphis,,North America,13115,L01-2,2,69.3587,-173.2294
+L01,Shenzhen to Memphis,Manufacturing to DC,Shenzhen,Memphis,,North America,13115,L01-2,3,69.0035,-151.0061
+L01,Shenzhen to Memphis,Manufacturing to DC,Shenzhen,Memphis,,North America,13115,L01-2,4,66.0421,-131.838
+L01,Shenzhen to Memphis,Manufacturing to DC,Shenzhen,Memphis,,North America,13115,L01-2,5,61.2708,-117.6705
+L01,Shenzhen to Memphis,Manufacturing to DC,Shenzhen,Memphis,,North America,13115,L01-2,6,55.4337,-107.5816
+L01,Shenzhen to Memphis,Manufacturing to DC,Shenzhen,Memphis,,North America,13115,L01-2,7,48.9864,-100.2097
+L01,Shenzhen to Memphis,Manufacturing to DC,Shenzhen,Memphis,,North America,13115,L01-2,8,42.179,-94.5721
+L01,Shenzhen to Memphis,Manufacturing to DC,Shenzhen,Memphis,,North America,13115,L01-2,9,35.15,-90.05
+L02,Shenzhen to Rotterdam,Manufacturing to DC,Shenzhen,Rotterdam,,EMEA,9300,L02-1,1,22.54,114.06
+L02,Shenzhen to Rotterdam,Manufacturing to DC,Shenzhen,Rotterdam,,EMEA,9300,L02-1,2,27.0209,110.4037
+L02,Shenzhen to Rotterdam,Manufacturing to DC,Shenzhen,Rotterdam,,EMEA,9300,L02-1,3,31.3997,106.4468
+L02,Shenzhen to Rotterdam,Manufacturing to DC,Shenzhen,Rotterdam,,EMEA,9300,L02-1,4,35.6452,102.1084
+L02,Shenzhen to Rotterdam,Manufacturing to DC,Shenzhen,Rotterdam,,EMEA,9300,L02-1,5,39.7179,97.2932
+L02,Shenzhen to Rotterdam,Manufacturing to DC,Shenzhen,Rotterdam,,EMEA,9300,L02-1,6,43.5672,91.891
+L02,Shenzhen to Rotterdam,Manufacturing to DC,Shenzhen,Rotterdam,,EMEA,9300,L02-1,7,47.1284,85.7809
+L02,Shenzhen to Rotterdam,Manufacturing to DC,Shenzhen,Rotterdam,,EMEA,9300,L02-1,8,50.3198,78.8434
+L02,Shenzhen to Rotterdam,Manufacturing to DC,Shenzhen,Rotterdam,,EMEA,9300,L02-1,9,53.0421,70.9874
+L02,Shenzhen to Rotterdam,Manufacturing to DC,Shenzhen,Rotterdam,,EMEA,9300,L02-1,10,55.1824,62.1952
+L02,Shenzhen to Rotterdam,Manufacturing to DC,Shenzhen,Rotterdam,,EMEA,9300,L02-1,11,56.6263,52.5784
+L02,Shenzhen to Rotterdam,Manufacturing to DC,Shenzhen,Rotterdam,,EMEA,9300,L02-1,12,57.2804,42.4144
+L02,Shenzhen to Rotterdam,Manufacturing to DC,Shenzhen,Rotterdam,,EMEA,9300,L02-1,13,57.0967,32.1204
+L02,Shenzhen to Rotterdam,Manufacturing to DC,Shenzhen,Rotterdam,,EMEA,9300,L02-1,14,56.0892,22.1503
+L02,Shenzhen to Rotterdam,Manufacturing to DC,Shenzhen,Rotterdam,,EMEA,9300,L02-1,15,54.3284,12.8689
+L02,Shenzhen to Rotterdam,Manufacturing to DC,Shenzhen,Rotterdam,,EMEA,9300,L02-1,16,51.92,4.48
+L03,Shenzhen to Singapore,Manufacturing to DC,Shenzhen,Singapore,,APAC,2603,L03-1,1,22.54,114.06
+L03,Shenzhen to Singapore,Manufacturing to DC,Shenzhen,Singapore,,APAC,2603,L03-1,2,21.1424,113.3116
+L03,Shenzhen to Singapore,Manufacturing to DC,Shenzhen,Singapore,,APAC,2603,L03-1,3,19.7416,112.5772
+L03,Shenzhen to Singapore,Manufacturing to DC,Shenzhen,Singapore,,APAC,2603,L03-1,4,18.3378,111.8555
+L03,Shenzhen to Singapore,Manufacturing to DC,Shenzhen,Singapore,,APAC,2603,L03-1,5,16.9314,111.1455
+L03,Shenzhen to Singapore,Manufacturing to DC,Shenzhen,Singapore,,APAC,2603,L03-1,6,15.5225,110.4461
+L03,Shenzhen to Singapore,Manufacturing to DC,Shenzhen,Singapore,,APAC,2603,L03-1,7,14.1115,109.7561
+L03,Shenzhen to Singapore,Manufacturing to DC,Shenzhen,Singapore,,APAC,2603,L03-1,8,12.6985,109.0747
+L03,Shenzhen to Singapore,Manufacturing to DC,Shenzhen,Singapore,,APAC,2603,L03-1,9,11.2839,108.4008
+L03,Shenzhen to Singapore,Manufacturing to DC,Shenzhen,Singapore,,APAC,2603,L03-1,10,9.8677,107.7335
+L03,Shenzhen to Singapore,Manufacturing to DC,Shenzhen,Singapore,,APAC,2603,L03-1,11,8.4502,107.0719
+L03,Shenzhen to Singapore,Manufacturing to DC,Shenzhen,Singapore,,APAC,2603,L03-1,12,7.0316,106.4152
+L03,Shenzhen to Singapore,Manufacturing to DC,Shenzhen,Singapore,,APAC,2603,L03-1,13,5.6121,105.7624
+L03,Shenzhen to Singapore,Manufacturing to DC,Shenzhen,Singapore,,APAC,2603,L03-1,14,4.1919,105.1129
+L03,Shenzhen to Singapore,Manufacturing to DC,Shenzhen,Singapore,,APAC,2603,L03-1,15,2.7711,104.4657
+L03,Shenzhen to Singapore,Manufacturing to DC,Shenzhen,Singapore,,APAC,2603,L03-1,16,1.35,103.82
+L04,Memphis to Canada,DC to Market,Memphis,Canada,Canada,North America,2635,L04-1,1,35.15,-90.05
+L04,Memphis to Canada,DC to Market,Memphis,Canada,Canada,North America,2635,L04-1,2,36.6035,-90.8141
+L04,Memphis to Canada,DC to Market,Memphis,Canada,Canada,North America,2635,L04-1,3,38.052,-91.6076
+L04,Memphis to Canada,DC to Market,Memphis,Canada,Canada,North America,2635,L04-1,4,39.4949,-92.433
+L04,Memphis to Canada,DC to Market,Memphis,Canada,Canada,North America,2635,L04-1,5,40.9317,-93.2934
+L04,Memphis to Canada,DC to Market,Memphis,Canada,Canada,North America,2635,L04-1,6,42.3619,-94.1919
+L04,Memphis to Canada,DC to Market,Memphis,Canada,Canada,North America,2635,L04-1,7,43.7847,-95.1322
+L04,Memphis to Canada,DC to Market,Memphis,Canada,Canada,North America,2635,L04-1,8,45.1994,-96.1181
+L04,Memphis to Canada,DC to Market,Memphis,Canada,Canada,North America,2635,L04-1,9,46.6052,-97.1543
+L04,Memphis to Canada,DC to Market,Memphis,Canada,Canada,North America,2635,L04-1,10,48.0012,-98.2454
+L04,Memphis to Canada,DC to Market,Memphis,Canada,Canada,North America,2635,L04-1,11,49.3862,-99.397
+L04,Memphis to Canada,DC to Market,Memphis,Canada,Canada,North America,2635,L04-1,12,50.7592,-100.6151
+L04,Memphis to Canada,DC to Market,Memphis,Canada,Canada,North America,2635,L04-1,13,52.1187,-101.9065
+L04,Memphis to Canada,DC to Market,Memphis,Canada,Canada,North America,2635,L04-1,14,53.4632,-103.2787
+L04,Memphis to Canada,DC to Market,Memphis,Canada,Canada,North America,2635,L04-1,15,54.791,-104.7401
+L04,Memphis to Canada,DC to Market,Memphis,Canada,Canada,North America,2635,L04-1,16,56.1,-106.3
+L05,Memphis to Mexico,DC to Market,Memphis,Mexico,Mexico,North America,1759,L05-1,1,35.15,-90.05
+L05,Memphis to Mexico,DC to Market,Memphis,Mexico,Mexico,North America,1759,L05-1,2,34.4199,-90.9765
+L05,Memphis to Mexico,DC to Market,Memphis,Mexico,Mexico,North America,1759,L05-1,3,33.6829,-91.8869
+L05,Memphis to Mexico,DC to Market,Memphis,Mexico,Mexico,North America,1759,L05-1,4,32.9393,-92.7817
+L05,Memphis to Mexico,DC to Market,Memphis,Mexico,Mexico,North America,1759,L05-1,5,32.1895,-93.6615
+L05,Memphis to Mexico,DC to Market,Memphis,Mexico,Mexico,North America,1759,L05-1,6,31.4336,-94.5269
+L05,Memphis to Mexico,DC to Market,Memphis,Mexico,Mexico,North America,1759,L05-1,7,30.6721,-95.3784
+L05,Memphis to Mexico,DC to Market,Memphis,Mexico,Mexico,North America,1759,L05-1,8,29.9051,-96.2166
+L05,Memphis to Mexico,DC to Market,Memphis,Mexico,Mexico,North America,1759,L05-1,9,29.1328,-97.0418
+L05,Memphis to Mexico,DC to Market,Memphis,Mexico,Mexico,North America,1759,L05-1,10,28.3556,-97.8548
+L05,Memphis to Mexico,DC to Market,Memphis,Mexico,Mexico,North America,1759,L05-1,11,27.5737,-98.6559
+L05,Memphis to Mexico,DC to Market,Memphis,Mexico,Mexico,North America,1759,L05-1,12,26.7872,-99.4456
+L05,Memphis to Mexico,DC to Market,Memphis,Mexico,Mexico,North America,1759,L05-1,13,25.9963,-100.2244
+L05,Memphis to Mexico,DC to Market,Memphis,Mexico,Mexico,North America,1759,L05-1,14,25.2014,-100.9928
+L05,Memphis to Mexico,DC to Market,Memphis,Mexico,Mexico,North America,1759,L05-1,15,24.4026,-101.7512
+L05,Memphis to Mexico,DC to Market,Memphis,Mexico,Mexico,North America,1759,L05-1,16,23.6,-102.5
+L06,Memphis to Brazil,DC to Market,Memphis,Brazil,Brazil,LATAM,6418,L06-1,1,35.15,-90.05
+L06,Memphis to Brazil,DC to Market,Memphis,Brazil,Brazil,LATAM,6418,L06-1,2,32.4273,-86.7778
+L06,Memphis to Brazil,DC to Market,Memphis,Brazil,Brazil,LATAM,6418,L06-1,3,29.6251,-83.7001
+L06,Memphis to Brazil,DC to Market,Memphis,Brazil,Brazil,LATAM,6418,L06-1,4,26.7557,-80.791
+L06,Memphis to Brazil,DC to Market,Memphis,Brazil,Brazil,LATAM,6418,L06-1,5,23.8299,-78.0266
+L06,Memphis to Brazil,DC to Market,Memphis,Brazil,Brazil,LATAM,6418,L06-1,6,20.857,-75.3851
+L06,Memphis to Brazil,DC to Market,Memphis,Brazil,Brazil,LATAM,6418,L06-1,7,17.8451,-72.8468
+L06,Memphis to Brazil,DC to Market,Memphis,Brazil,Brazil,LATAM,6418,L06-1,8,14.8016,-70.3935
+L06,Memphis to Brazil,DC to Market,Memphis,Brazil,Brazil,LATAM,6418,L06-1,9,11.7328,-68.0084
+L06,Memphis to Brazil,DC to Market,Memphis,Brazil,Brazil,LATAM,6418,L06-1,10,8.6447,-65.676
+L06,Memphis to Brazil,DC to Market,Memphis,Brazil,Brazil,LATAM,6418,L06-1,11,5.5427,-63.3816
+L06,Memphis to Brazil,DC to Market,Memphis,Brazil,Brazil,LATAM,6418,L06-1,12,2.432,-61.1112
+L06,Memphis to Brazil,DC to Market,Memphis,Brazil,Brazil,LATAM,6418,L06-1,13,-0.6825,-58.8513
+L06,Memphis to Brazil,DC to Market,Memphis,Brazil,Brazil,LATAM,6418,L06-1,14,-3.7959,-56.5885
+L06,Memphis to Brazil,DC to Market,Memphis,Brazil,Brazil,LATAM,6418,L06-1,15,-6.9035,-54.3093
+L06,Memphis to Brazil,DC to Market,Memphis,Brazil,Brazil,LATAM,6418,L06-1,16,-10.0,-52.0
+L07,Memphis to Argentina,DC to Market,Memphis,Argentina,Argentina,LATAM,8153,L07-1,1,35.15,-90.05
+L07,Memphis to Argentina,DC to Market,Memphis,Argentina,Argentina,LATAM,8153,L07-1,2,30.6096,-87.8936
+L07,Memphis to Argentina,DC to Market,Memphis,Argentina,Argentina,LATAM,8153,L07-1,3,26.0368,-85.9313
+L07,Memphis to Argentina,DC to Market,Memphis,Argentina,Argentina,LATAM,8153,L07-1,4,21.4394,-84.117
+L07,Memphis to Argentina,DC to Market,Memphis,Argentina,Argentina,LATAM,8153,L07-1,5,16.8238,-82.414
+L07,Memphis to Argentina,DC to Market,Memphis,Argentina,Argentina,LATAM,8153,L07-1,6,12.1948,-80.7922
+L07,Memphis to Argentina,DC to Market,Memphis,Argentina,Argentina,LATAM,8153,L07-1,7,7.5566,-79.2262
+L07,Memphis to Argentina,DC to Market,Memphis,Argentina,Argentina,LATAM,8153,L07-1,8,2.913,-77.6936
+L07,Memphis to Argentina,DC to Market,Memphis,Argentina,Argentina,LATAM,8153,L07-1,9,-1.7327,-76.1737
+L07,Memphis to Argentina,DC to Market,Memphis,Argentina,Argentina,LATAM,8153,L07-1,10,-6.3772,-74.6462
+L07,Memphis to Argentina,DC to Market,Memphis,Argentina,Argentina,LATAM,8153,L07-1,11,-11.0171,-73.0908
+L07,Memphis to Argentina,DC to Market,Memphis,Argentina,Argentina,LATAM,8153,L07-1,12,-15.6488,-71.4854
+L07,Memphis to Argentina,DC to Market,Memphis,Argentina,Argentina,LATAM,8153,L07-1,13,-20.2683,-69.8056
+L07,Memphis to Argentina,DC to Market,Memphis,Argentina,Argentina,LATAM,8153,L07-1,14,-24.8708,-68.0228
+L07,Memphis to Argentina,DC to Market,Memphis,Argentina,Argentina,LATAM,8153,L07-1,15,-29.4505,-66.102
+L07,Memphis to Argentina,DC to Market,Memphis,Argentina,Argentina,LATAM,8153,L07-1,16,-34.0,-64.0
+L08,Memphis to Chile,DC to Market,Memphis,Chile,Chile,LATAM,8109,L08-1,1,35.15,-90.05
+L08,Memphis to Chile,DC to Market,Memphis,Chile,Chile,LATAM,8109,L08-1,2,30.4593,-88.5273
+L08,Memphis to Chile,DC to Market,Memphis,Chile,Chile,LATAM,8109,L08-1,3,25.7525,-87.145
+L08,Memphis to Chile,DC to Market,Memphis,Chile,Chile,LATAM,8109,L08-1,4,21.0337,-85.8684
+L08,Memphis to Chile,DC to Market,Memphis,Chile,Chile,LATAM,8109,L08-1,5,16.3059,-84.6705
+L08,Memphis to Chile,DC to Market,Memphis,Chile,Chile,LATAM,8109,L08-1,6,11.5717,-83.5291
+L08,Memphis to Chile,DC to Market,Memphis,Chile,Chile,LATAM,8109,L08-1,7,6.8332,-82.4259
+L08,Memphis to Chile,DC to Market,Memphis,Chile,Chile,LATAM,8109,L08-1,8,2.0922,-81.3443
+L08,Memphis to Chile,DC to Market,Memphis,Chile,Chile,LATAM,8109,L08-1,9,-2.6495,-80.2693
+L08,Memphis to Chile,DC to Market,Memphis,Chile,Chile,LATAM,8109,L08-1,10,-7.3903,-79.186
+L08,Memphis to Chile,DC to Market,Memphis,Chile,Chile,LATAM,8109,L08-1,11,-12.1284,-78.0792
+L08,Memphis to Chile,DC to Market,Memphis,Chile,Chile,LATAM,8109,L08-1,12,-16.8619,-76.9322
+L08,Memphis to Chile,DC to Market,Memphis,Chile,Chile,LATAM,8109,L08-1,13,-21.5888,-75.7263
+L08,Memphis to Chile,DC to Market,Memphis,Chile,Chile,LATAM,8109,L08-1,14,-26.3064,-74.4388
+L08,Memphis to Chile,DC to Market,Memphis,Chile,Chile,LATAM,8109,L08-1,15,-31.0115,-73.042
+L08,Memphis to Chile,DC to Market,Memphis,Chile,Chile,LATAM,8109,L08-1,16,-35.7,-71.5
+L09,Memphis to Colombia,DC to Market,Memphis,Colombia,Colombia,LATAM,3772,L09-1,1,35.15,-90.05
+L09,Memphis to Colombia,DC to Market,Memphis,Colombia,Colombia,LATAM,3772,L09-1,2,33.1725,-88.7241
+L09,Memphis to Colombia,DC to Market,Memphis,Colombia,Colombia,LATAM,3772,L09-1,3,31.1816,-87.457
+L09,Memphis to Colombia,DC to Market,Memphis,Colombia,Colombia,LATAM,3772,L09-1,4,29.1787,-86.2422
+L09,Memphis to Colombia,DC to Market,Memphis,Colombia,Colombia,LATAM,3772,L09-1,5,27.1653,-85.074
+L09,Memphis to Colombia,DC to Market,Memphis,Colombia,Colombia,LATAM,3772,L09-1,6,25.1426,-83.9474
+L09,Memphis to Colombia,DC to Market,Memphis,Colombia,Colombia,LATAM,3772,L09-1,7,23.1117,-82.8575
+L09,Memphis to Colombia,DC to Market,Memphis,Colombia,Colombia,LATAM,3772,L09-1,8,21.0735,-81.8003
+L09,Memphis to Colombia,DC to Market,Memphis,Colombia,Colombia,LATAM,3772,L09-1,9,19.0289,-80.7716
+L09,Memphis to Colombia,DC to Market,Memphis,Colombia,Colombia,LATAM,3772,L09-1,10,16.9788,-79.768
+L09,Memphis to Colombia,DC to Market,Memphis,Colombia,Colombia,LATAM,3772,L09-1,11,14.9238,-78.7862
+L09,Memphis to Colombia,DC to Market,Memphis,Colombia,Colombia,LATAM,3772,L09-1,12,12.8648,-77.8229
+L09,Memphis to Colombia,DC to Market,Memphis,Colombia,Colombia,LATAM,3772,L09-1,13,10.8023,-76.8754
+L09,Memphis to Colombia,DC to Market,Memphis,Colombia,Colombia,LATAM,3772,L09-1,14,8.7369,-75.9408
+L09,Memphis to Colombia,DC to Market,Memphis,Colombia,Colombia,LATAM,3772,L09-1,15,6.6693,-75.0165
+L09,Memphis to Colombia,DC to Market,Memphis,Colombia,Colombia,LATAM,3772,L09-1,16,4.6,-74.1
+L10,Rotterdam to United Kingdom,DC to Market,Rotterdam,United Kingdom,United Kingdom,EMEA,492,L10-1,1,51.92,4.48
+L10,Rotterdam to United Kingdom,DC to Market,Rotterdam,United Kingdom,United Kingdom,EMEA,492,L10-1,2,52.0694,4.0674
+L10,Rotterdam to United Kingdom,DC to Market,Rotterdam,United Kingdom,United Kingdom,EMEA,492,L10-1,3,52.2173,3.652
+L10,Rotterdam to United Kingdom,DC to Market,Rotterdam,United Kingdom,United Kingdom,EMEA,492,L10-1,4,52.3637,3.2339
+L10,Rotterdam to United Kingdom,DC to Market,Rotterdam,United Kingdom,United Kingdom,EMEA,492,L10-1,5,52.5087,2.813
+L10,Rotterdam to United Kingdom,DC to Market,Rotterdam,United Kingdom,United Kingdom,EMEA,492,L10-1,6,52.6521,2.3893
+L10,Rotterdam to United Kingdom,DC to Market,Rotterdam,United Kingdom,United Kingdom,EMEA,492,L10-1,7,52.794,1.9629
+L10,Rotterdam to United Kingdom,DC to Market,Rotterdam,United Kingdom,United Kingdom,EMEA,492,L10-1,8,52.9344,1.5337
+L10,Rotterdam to United Kingdom,DC to Market,Rotterdam,United Kingdom,United Kingdom,EMEA,492,L10-1,9,53.0733,1.1017
+L10,Rotterdam to United Kingdom,DC to Market,Rotterdam,United Kingdom,United Kingdom,EMEA,492,L10-1,10,53.2105,0.6669
+L10,Rotterdam to United Kingdom,DC to Market,Rotterdam,United Kingdom,United Kingdom,EMEA,492,L10-1,11,53.3462,0.2294
+L10,Rotterdam to United Kingdom,DC to Market,Rotterdam,United Kingdom,United Kingdom,EMEA,492,L10-1,12,53.4802,-0.211
+L10,Rotterdam to United Kingdom,DC to Market,Rotterdam,United Kingdom,United Kingdom,EMEA,492,L10-1,13,53.6127,-0.6541
+L10,Rotterdam to United Kingdom,DC to Market,Rotterdam,United Kingdom,United Kingdom,EMEA,492,L10-1,14,53.7435,-1.1
+L10,Rotterdam to United Kingdom,DC to Market,Rotterdam,United Kingdom,United Kingdom,EMEA,492,L10-1,15,53.8726,-1.5486
+L10,Rotterdam to United Kingdom,DC to Market,Rotterdam,United Kingdom,United Kingdom,EMEA,492,L10-1,16,54.0,-2.0
+L11,Rotterdam to Germany,DC to Market,Rotterdam,Germany,Germany,EMEA,417,L11-1,1,51.92,4.48
+L11,Rotterdam to Germany,DC to Market,Rotterdam,Germany,Germany,EMEA,417,L11-1,2,51.8813,4.8802
+L11,Rotterdam to Germany,DC to Market,Rotterdam,Germany,Germany,EMEA,417,L11-1,3,51.8413,5.2797
+L11,Rotterdam to Germany,DC to Market,Rotterdam,Germany,Germany,EMEA,417,L11-1,4,51.8,5.6785
+L11,Rotterdam to Germany,DC to Market,Rotterdam,Germany,Germany,EMEA,417,L11-1,5,51.7573,6.0765
+L11,Rotterdam to Germany,DC to Market,Rotterdam,Germany,Germany,EMEA,417,L11-1,6,51.7132,6.4738
+L11,Rotterdam to Germany,DC to Market,Rotterdam,Germany,Germany,EMEA,417,L11-1,7,51.6678,6.8702
+L11,Rotterdam to Germany,DC to Market,Rotterdam,Germany,Germany,EMEA,417,L11-1,8,51.6211,7.2659
+L11,Rotterdam to Germany,DC to Market,Rotterdam,Germany,Germany,EMEA,417,L11-1,9,51.5731,7.6608
+L11,Rotterdam to Germany,DC to Market,Rotterdam,Germany,Germany,EMEA,417,L11-1,10,51.5237,8.0548
+L11,Rotterdam to Germany,DC to Market,Rotterdam,Germany,Germany,EMEA,417,L11-1,11,51.473,8.4479
+L11,Rotterdam to Germany,DC to Market,Rotterdam,Germany,Germany,EMEA,417,L11-1,12,51.421,8.8402
+L11,Rotterdam to Germany,DC to Market,Rotterdam,Germany,Germany,EMEA,417,L11-1,13,51.3677,9.2315
+L11,Rotterdam to Germany,DC to Market,Rotterdam,Germany,Germany,EMEA,417,L11-1,14,51.3131,9.622
+L11,Rotterdam to Germany,DC to Market,Rotterdam,Germany,Germany,EMEA,417,L11-1,15,51.2572,10.0115
+L11,Rotterdam to Germany,DC to Market,Rotterdam,Germany,Germany,EMEA,417,L11-1,16,51.2,10.4
+L12,Rotterdam to France,DC to Market,Rotterdam,France,France,EMEA,614,L12-1,1,51.92,4.48
+L12,Rotterdam to France,DC to Market,Rotterdam,France,France,EMEA,614,L12-1,2,51.5668,4.3118
+L12,Rotterdam to France,DC to Market,Rotterdam,France,France,EMEA,614,L12-1,3,51.2134,4.1461
+L12,Rotterdam to France,DC to Market,Rotterdam,France,France,EMEA,614,L12-1,4,50.8597,3.983
+L12,Rotterdam to France,DC to Market,Rotterdam,France,France,EMEA,614,L12-1,5,50.5058,3.8224
+L12,Rotterdam to France,DC to Market,Rotterdam,France,France,EMEA,614,L12-1,6,50.1518,3.6641
+L12,Rotterdam to France,DC to Market,Rotterdam,France,France,EMEA,614,L12-1,7,49.7974,3.5082
+L12,Rotterdam to France,DC to Market,Rotterdam,France,France,EMEA,614,L12-1,8,49.4429,3.3545
+L12,Rotterdam to France,DC to Market,Rotterdam,France,France,EMEA,614,L12-1,9,49.0882,3.203
+L12,Rotterdam to France,DC to Market,Rotterdam,France,France,EMEA,614,L12-1,10,48.7333,3.0537
+L12,Rotterdam to France,DC to Market,Rotterdam,France,France,EMEA,614,L12-1,11,48.3782,2.9065
+L12,Rotterdam to France,DC to Market,Rotterdam,France,France,EMEA,614,L12-1,12,48.0229,2.7613
+L12,Rotterdam to France,DC to Market,Rotterdam,France,France,EMEA,614,L12-1,13,47.6674,2.6181
+L12,Rotterdam to France,DC to Market,Rotterdam,France,France,EMEA,614,L12-1,14,47.3118,2.4769
+L12,Rotterdam to France,DC to Market,Rotterdam,France,France,EMEA,614,L12-1,15,46.956,2.3375
+L12,Rotterdam to France,DC to Market,Rotterdam,France,France,EMEA,614,L12-1,16,46.6,2.2
+L13,Rotterdam to Netherlands,DC to Market,Rotterdam,Netherlands,Netherlands,EMEA,64,L13-1,1,51.92,4.48
+L13,Rotterdam to Netherlands,DC to Market,Rotterdam,Netherlands,Netherlands,EMEA,64,L13-1,2,51.9388,4.5343
+L13,Rotterdam to Netherlands,DC to Market,Rotterdam,Netherlands,Netherlands,EMEA,64,L13-1,3,51.9577,4.5887
+L13,Rotterdam to Netherlands,DC to Market,Rotterdam,Netherlands,Netherlands,EMEA,64,L13-1,4,51.9765,4.6432
+L13,Rotterdam to Netherlands,DC to Market,Rotterdam,Netherlands,Netherlands,EMEA,64,L13-1,5,51.9952,4.6977
+L13,Rotterdam to Netherlands,DC to Market,Rotterdam,Netherlands,Netherlands,EMEA,64,L13-1,6,52.014,4.7522
+L13,Rotterdam to Netherlands,DC to Market,Rotterdam,Netherlands,Netherlands,EMEA,64,L13-1,7,52.0327,4.8068
+L13,Rotterdam to Netherlands,DC to Market,Rotterdam,Netherlands,Netherlands,EMEA,64,L13-1,8,52.0514,4.8614
+L13,Rotterdam to Netherlands,DC to Market,Rotterdam,Netherlands,Netherlands,EMEA,64,L13-1,9,52.07,4.9161
+L13,Rotterdam to Netherlands,DC to Market,Rotterdam,Netherlands,Netherlands,EMEA,64,L13-1,10,52.0887,4.9708
+L13,Rotterdam to Netherlands,DC to Market,Rotterdam,Netherlands,Netherlands,EMEA,64,L13-1,11,52.1073,5.0255
+L13,Rotterdam to Netherlands,DC to Market,Rotterdam,Netherlands,Netherlands,EMEA,64,L13-1,12,52.1259,5.0803
+L13,Rotterdam to Netherlands,DC to Market,Rotterdam,Netherlands,Netherlands,EMEA,64,L13-1,13,52.1445,5.1352
+L13,Rotterdam to Netherlands,DC to Market,Rotterdam,Netherlands,Netherlands,EMEA,64,L13-1,14,52.163,5.1901
+L13,Rotterdam to Netherlands,DC to Market,Rotterdam,Netherlands,Netherlands,EMEA,64,L13-1,15,52.1815,5.245
+L13,Rotterdam to Netherlands,DC to Market,Rotterdam,Netherlands,Netherlands,EMEA,64,L13-1,16,52.2,5.3
+L14,Rotterdam to Spain,DC to Market,Rotterdam,Spain,Spain,EMEA,1446,L14-1,1,51.92,4.48
+L14,Rotterdam to Spain,DC to Market,Rotterdam,Spain,Spain,EMEA,1446,L14-1,2,51.1591,3.8124
+L14,Rotterdam to Spain,DC to Market,Rotterdam,Spain,Spain,EMEA,1446,L14-1,3,50.3944,3.1665
+L14,Rotterdam to Spain,DC to Market,Rotterdam,Spain,Spain,EMEA,1446,L14-1,4,49.6264,2.5412
+L14,Rotterdam to Spain,DC to Market,Rotterdam,Spain,Spain,EMEA,1446,L14-1,5,48.855,1.9353
+L14,Rotterdam to Spain,DC to Market,Rotterdam,Spain,Spain,EMEA,1446,L14-1,6,48.0806,1.3479
+L14,Rotterdam to Spain,DC to Market,Rotterdam,Spain,Spain,EMEA,1446,L14-1,7,47.3033,0.7779
+L14,Rotterdam to Spain,DC to Market,Rotterdam,Spain,Spain,EMEA,1446,L14-1,8,46.5232,0.2244
+L14,Rotterdam to Spain,DC to Market,Rotterdam,Spain,Spain,EMEA,1446,L14-1,9,45.7405,-0.3133
+L14,Rotterdam to Spain,DC to Market,Rotterdam,Spain,Spain,EMEA,1446,L14-1,10,44.9554,-0.8362
+L14,Rotterdam to Spain,DC to Market,Rotterdam,Spain,Spain,EMEA,1446,L14-1,11,44.168,-1.3449
+L14,Rotterdam to Spain,DC to Market,Rotterdam,Spain,Spain,EMEA,1446,L14-1,12,43.3783,-1.8402
+L14,Rotterdam to Spain,DC to Market,Rotterdam,Spain,Spain,EMEA,1446,L14-1,13,42.5866,-2.3227
+L14,Rotterdam to Spain,DC to Market,Rotterdam,Spain,Spain,EMEA,1446,L14-1,14,41.7929,-2.7931
+L14,Rotterdam to Spain,DC to Market,Rotterdam,Spain,Spain,EMEA,1446,L14-1,15,40.9973,-3.2521
+L14,Rotterdam to Spain,DC to Market,Rotterdam,Spain,Spain,EMEA,1446,L14-1,16,40.2,-3.7
+L15,Rotterdam to Sweden,DC to Market,Rotterdam,Sweden,Sweden,EMEA,1286,L15-1,1,51.92,4.48
+L15,Rotterdam to Sweden,DC to Market,Rotterdam,Sweden,Sweden,EMEA,1286,L15-1,2,52.6158,5.0229
+L15,Rotterdam to Sweden,DC to Market,Rotterdam,Sweden,Sweden,EMEA,1286,L15-1,3,53.3089,5.5833
+L15,Rotterdam to Sweden,DC to Market,Rotterdam,Sweden,Sweden,EMEA,1286,L15-1,4,53.9994,6.1622
+L15,Rotterdam to Sweden,DC to Market,Rotterdam,Sweden,Sweden,EMEA,1286,L15-1,5,54.687,6.7606
+L15,Rotterdam to Sweden,DC to Market,Rotterdam,Sweden,Sweden,EMEA,1286,L15-1,6,55.3716,7.3796
+L15,Rotterdam to Sweden,DC to Market,Rotterdam,Sweden,Sweden,EMEA,1286,L15-1,7,56.0529,8.0202
+L15,Rotterdam to Sweden,DC to Market,Rotterdam,Sweden,Sweden,EMEA,1286,L15-1,8,56.7308,8.6839
+L15,Rotterdam to Sweden,DC to Market,Rotterdam,Sweden,Sweden,EMEA,1286,L15-1,9,57.405,9.3719
+L15,Rotterdam to Sweden,DC to Market,Rotterdam,Sweden,Sweden,EMEA,1286,L15-1,10,58.0754,10.0856
+L15,Rotterdam to Sweden,DC to Market,Rotterdam,Sweden,Sweden,EMEA,1286,L15-1,11,58.7416,10.8266
+L15,Rotterdam to Sweden,DC to Market,Rotterdam,Sweden,Sweden,EMEA,1286,L15-1,12,59.4033,11.5963
+L15,Rotterdam to Sweden,DC to Market,Rotterdam,Sweden,Sweden,EMEA,1286,L15-1,13,60.0604,12.3967
+L15,Rotterdam to Sweden,DC to Market,Rotterdam,Sweden,Sweden,EMEA,1286,L15-1,14,60.7124,13.2294
+L15,Rotterdam to Sweden,DC to Market,Rotterdam,Sweden,Sweden,EMEA,1286,L15-1,15,61.3591,14.0965
+L15,Rotterdam to Sweden,DC to Market,Rotterdam,Sweden,Sweden,EMEA,1286,L15-1,16,62.0,15.0
+L16,Rotterdam to United Arab Emirates,DC to Market,Rotterdam,United Arab Emirates,United Arab Emirates,EMEA,5192,L16-1,1,51.92,4.48
+L16,Rotterdam to United Arab Emirates,DC to Market,Rotterdam,United Arab Emirates,United Arab Emirates,EMEA,5192,L16-1,2,50.9003,9.1962
+L16,Rotterdam to United Arab Emirates,DC to Market,Rotterdam,United Arab Emirates,United Arab Emirates,EMEA,5192,L16-1,3,49.6991,13.6928
+L16,Rotterdam to United Arab Emirates,DC to Market,Rotterdam,United Arab Emirates,United Arab Emirates,EMEA,5192,L16-1,4,48.3326,17.9581
+L16,Rotterdam to United Arab Emirates,DC to Market,Rotterdam,United Arab Emirates,United Arab Emirates,EMEA,5192,L16-1,5,46.817,21.9892
+L16,Rotterdam to United Arab Emirates,DC to Market,Rotterdam,United Arab Emirates,United Arab Emirates,EMEA,5192,L16-1,6,45.1678,25.7898
+L16,Rotterdam to United Arab Emirates,DC to Market,Rotterdam,United Arab Emirates,United Arab Emirates,EMEA,5192,L16-1,7,43.3998,29.3692
+L16,Rotterdam to United Arab Emirates,DC to Market,Rotterdam,United Arab Emirates,United Arab Emirates,EMEA,5192,L16-1,8,41.5266,32.7398
+L16,Rotterdam to United Arab Emirates,DC to Market,Rotterdam,United Arab Emirates,United Arab Emirates,EMEA,5192,L16-1,9,39.5606,35.9163
+L16,Rotterdam to United Arab Emirates,DC to Market,Rotterdam,United Arab Emirates,United Arab Emirates,EMEA,5192,L16-1,10,37.513,38.914
+L16,Rotterdam to United Arab Emirates,DC to Market,Rotterdam,United Arab Emirates,United Arab Emirates,EMEA,5192,L16-1,11,35.3938,41.749
+L16,Rotterdam to United Arab Emirates,DC to Market,Rotterdam,United Arab Emirates,United Arab Emirates,EMEA,5192,L16-1,12,33.2117,44.4366
+L16,Rotterdam to United Arab Emirates,DC to Market,Rotterdam,United Arab Emirates,United Arab Emirates,EMEA,5192,L16-1,13,30.9747,46.9919
+L16,Rotterdam to United Arab Emirates,DC to Market,Rotterdam,United Arab Emirates,United Arab Emirates,EMEA,5192,L16-1,14,28.6897,49.4289
+L16,Rotterdam to United Arab Emirates,DC to Market,Rotterdam,United Arab Emirates,United Arab Emirates,EMEA,5192,L16-1,15,26.363,51.7608
+L16,Rotterdam to United Arab Emirates,DC to Market,Rotterdam,United Arab Emirates,United Arab Emirates,EMEA,5192,L16-1,16,24.0,54.0
+L17,Rotterdam to South Africa,DC to Market,Rotterdam,South Africa,South Africa,EMEA,9197,L17-1,1,51.92,4.48
+L17,Rotterdam to South Africa,DC to Market,Rotterdam,South Africa,South Africa,EMEA,9197,L17-1,2,46.6247,6.8426
+L17,Rotterdam to South Africa,DC to Market,Rotterdam,South Africa,South Africa,EMEA,9197,L17-1,3,41.2895,8.7817
+L17,Rotterdam to South Africa,DC to Market,Rotterdam,South Africa,South Africa,EMEA,9197,L17-1,4,35.9267,10.4263
+L17,Rotterdam to South Africa,DC to Market,Rotterdam,South Africa,South Africa,EMEA,9197,L17-1,5,30.5443,11.861
+L17,Rotterdam to South Africa,DC to Market,Rotterdam,South Africa,South Africa,EMEA,9197,L17-1,6,25.1478,13.1444
+L17,Rotterdam to South Africa,DC to Market,Rotterdam,South Africa,South Africa,EMEA,9197,L17-1,7,19.7413,14.3187
+L17,Rotterdam to South Africa,DC to Market,Rotterdam,South Africa,South Africa,EMEA,9197,L17-1,8,14.3275,15.4158
+L17,Rotterdam to South Africa,DC to Market,Rotterdam,South Africa,South Africa,EMEA,9197,L17-1,9,8.909,16.461
+L17,Rotterdam to South Africa,DC to Market,Rotterdam,South Africa,South Africa,EMEA,9197,L17-1,10,3.4877,17.4757
+L17,Rotterdam to South Africa,DC to Market,Rotterdam,South Africa,South Africa,EMEA,9197,L17-1,11,-1.9347,18.4786
+L17,Rotterdam to South Africa,DC to Market,Rotterdam,South Africa,South Africa,EMEA,9197,L17-1,12,-7.3566,19.488
+L17,Rotterdam to South Africa,DC to Market,Rotterdam,South Africa,South Africa,EMEA,9197,L17-1,13,-12.7761,20.5224
+L17,Rotterdam to South Africa,DC to Market,Rotterdam,South Africa,South Africa,EMEA,9197,L17-1,14,-18.1914,21.6023
+L17,Rotterdam to South Africa,DC to Market,Rotterdam,South Africa,South Africa,EMEA,9197,L17-1,15,-23.6003,22.7516
+L17,Rotterdam to South Africa,DC to Market,Rotterdam,South Africa,South Africa,EMEA,9197,L17-1,16,-29.0,24.0
+L18,Rotterdam to Saudi Arabia,DC to Market,Rotterdam,Saudi Arabia,Saudi Arabia,EMEA,4619,L18-1,1,51.92,4.48
+L18,Rotterdam to Saudi Arabia,DC to Market,Rotterdam,Saudi Arabia,Saudi Arabia,EMEA,4619,L18-1,2,50.6186,8.3882
+L18,Rotterdam to Saudi Arabia,DC to Market,Rotterdam,Saudi Arabia,Saudi Arabia,EMEA,4619,L18-1,3,49.1937,12.0763
+L18,Rotterdam to Saudi Arabia,DC to Market,Rotterdam,Saudi Arabia,Saudi Arabia,EMEA,4619,L18-1,4,47.6581,15.5502
+L18,Rotterdam to Saudi Arabia,DC to Market,Rotterdam,Saudi Arabia,Saudi Arabia,EMEA,4619,L18-1,5,46.0238,18.8194
+L18,Rotterdam to Saudi Arabia,DC to Market,Rotterdam,Saudi Arabia,Saudi Arabia,EMEA,4619,L18-1,6,44.3017,21.8961
+L18,Rotterdam to Saudi Arabia,DC to Market,Rotterdam,Saudi Arabia,Saudi Arabia,EMEA,4619,L18-1,7,42.5018,24.7936
+L18,Rotterdam to Saudi Arabia,DC to Market,Rotterdam,Saudi Arabia,Saudi Arabia,EMEA,4619,L18-1,8,40.633,27.526
+L18,Rotterdam to Saudi Arabia,DC to Market,Rotterdam,Saudi Arabia,Saudi Arabia,EMEA,4619,L18-1,9,38.7034,30.1072
+L18,Rotterdam to Saudi Arabia,DC to Market,Rotterdam,Saudi Arabia,Saudi Arabia,EMEA,4619,L18-1,10,36.7201,32.5509
+L18,Rotterdam to Saudi Arabia,DC to Market,Rotterdam,Saudi Arabia,Saudi Arabia,EMEA,4619,L18-1,11,34.6893,34.8701
+L18,Rotterdam to Saudi Arabia,DC to Market,Rotterdam,Saudi Arabia,Saudi Arabia,EMEA,4619,L18-1,12,32.6168,37.0772
+L18,Rotterdam to Saudi Arabia,DC to Market,Rotterdam,Saudi Arabia,Saudi Arabia,EMEA,4619,L18-1,13,30.5074,39.1834
+L18,Rotterdam to Saudi Arabia,DC to Market,Rotterdam,Saudi Arabia,Saudi Arabia,EMEA,4619,L18-1,14,28.3656,41.1996
+L18,Rotterdam to Saudi Arabia,DC to Market,Rotterdam,Saudi Arabia,Saudi Arabia,EMEA,4619,L18-1,15,26.1953,43.1354
+L18,Rotterdam to Saudi Arabia,DC to Market,Rotterdam,Saudi Arabia,Saudi Arabia,EMEA,4619,L18-1,16,24.0,45.0
+L19,Singapore to Australia,DC to Market,Singapore,Australia,Australia,APAC,4396,L19-1,1,1.35,103.82
+L19,Singapore to Australia,DC to Market,Singapore,Australia,Australia,APAC,4396,L19-1,2,-0.4956,105.7016
+L19,Singapore to Australia,DC to Market,Singapore,Australia,Australia,APAC,4396,L19-1,3,-2.3407,107.5843
+L19,Singapore to Australia,DC to Market,Singapore,Australia,Australia,APAC,4396,L19-1,4,-4.1833,109.4719
+L19,Singapore to Australia,DC to Market,Singapore,Australia,Australia,APAC,4396,L19-1,5,-6.0213,111.3684
+L19,Singapore to Australia,DC to Market,Singapore,Australia,Australia,APAC,4396,L19-1,6,-7.8527,113.2778
+L19,Singapore to Australia,DC to Market,Singapore,Australia,Australia,APAC,4396,L19-1,7,-9.6755,115.204
+L19,Singapore to Australia,DC to Market,Singapore,Australia,Australia,APAC,4396,L19-1,8,-11.4874,117.1512
+L19,Singapore to Australia,DC to Market,Singapore,Australia,Australia,APAC,4396,L19-1,9,-13.2862,119.1235
+L19,Singapore to Australia,DC to Market,Singapore,Australia,Australia,APAC,4396,L19-1,10,-15.0696,121.1251
+L19,Singapore to Australia,DC to Market,Singapore,Australia,Australia,APAC,4396,L19-1,11,-16.8352,123.1604
+L19,Singapore to Australia,DC to Market,Singapore,Australia,Australia,APAC,4396,L19-1,12,-18.5803,125.2338
+L19,Singapore to Australia,DC to Market,Singapore,Australia,Australia,APAC,4396,L19-1,13,-20.3023,127.3498
+L19,Singapore to Australia,DC to Market,Singapore,Australia,Australia,APAC,4396,L19-1,14,-21.9983,129.5131
+L19,Singapore to Australia,DC to Market,Singapore,Australia,Australia,APAC,4396,L19-1,15,-23.6653,131.7282
+L19,Singapore to Australia,DC to Market,Singapore,Australia,Australia,APAC,4396,L19-1,16,-25.3,134.0
+L20,Singapore to Japan,DC to Market,Singapore,Japan,Japan,APAC,5253,L20-1,1,1.35,103.82
+L20,Singapore to Japan,DC to Market,Singapore,Japan,Japan,APAC,5253,L20-1,2,3.8142,105.7833
+L20,Singapore to Japan,DC to Market,Singapore,Japan,Japan,APAC,5253,L20-1,3,6.2739,107.7579
+L20,Singapore to Japan,DC to Market,Singapore,Japan,Japan,APAC,5253,L20-1,4,8.7261,109.7512
+L20,Singapore to Japan,DC to Market,Singapore,Japan,Japan,APAC,5253,L20-1,5,11.1678,111.7709
+L20,Singapore to Japan,DC to Market,Singapore,Japan,Japan,APAC,5253,L20-1,6,13.5957,113.8247
+L20,Singapore to Japan,DC to Market,Singapore,Japan,Japan,APAC,5253,L20-1,7,16.0065,115.9209
+L20,Singapore to Japan,DC to Market,Singapore,Japan,Japan,APAC,5253,L20-1,8,18.3964,118.0681
+L20,Singapore to Japan,DC to Market,Singapore,Japan,Japan,APAC,5253,L20-1,9,20.7616,120.2755
+L20,Singapore to Japan,DC to Market,Singapore,Japan,Japan,APAC,5253,L20-1,10,23.0977,122.5526
+L20,Singapore to Japan,DC to Market,Singapore,Japan,Japan,APAC,5253,L20-1,11,25.4,124.9097
+L20,Singapore to Japan,DC to Market,Singapore,Japan,Japan,APAC,5253,L20-1,12,27.6633,127.3578
+L20,Singapore to Japan,DC to Market,Singapore,Japan,Japan,APAC,5253,L20-1,13,29.8817,129.9084
+L20,Singapore to Japan,DC to Market,Singapore,Japan,Japan,APAC,5253,L20-1,14,32.0489,132.5736
+L20,Singapore to Japan,DC to Market,Singapore,Japan,Japan,APAC,5253,L20-1,15,34.1577,135.3664
+L20,Singapore to Japan,DC to Market,Singapore,Japan,Japan,APAC,5253,L20-1,16,36.2,138.3
+L21,Singapore to India,DC to Market,Singapore,India,India,APAC,3552,L21-1,1,1.35,103.82
+L21,Singapore to India,DC to Market,Singapore,India,India,APAC,3552,L21-1,2,2.7116,102.1817
+L21,Singapore to India,DC to Market,Singapore,India,India,APAC,3552,L21-1,3,4.071,100.5397
+L21,Singapore to India,DC to Market,Singapore,India,India,APAC,3552,L21-1,4,5.427,98.8921
+L21,Singapore to India,DC to Market,Singapore,India,India,APAC,3552,L21-1,5,6.7786,97.2372
+L21,Singapore to India,DC to Market,Singapore,India,India,APAC,3552,L21-1,6,8.1245,95.5729
+L21,Singapore to India,DC to Market,Singapore,India,India,APAC,3552,L21-1,7,9.4636,93.8975
+L21,Singapore to India,DC to Market,Singapore,India,India,APAC,3552,L21-1,8,10.7947,92.209
+L21,Singapore to India,DC to Market,Singapore,India,India,APAC,3552,L21-1,9,12.1166,90.5056
+L21,Singapore to India,DC to Market,Singapore,India,India,APAC,3552,L21-1,10,13.428,88.7852
+L21,Singapore to India,DC to Market,Singapore,India,India,APAC,3552,L21-1,11,14.7276,87.0461
+L21,Singapore to India,DC to Market,Singapore,India,India,APAC,3552,L21-1,12,16.014,85.2861
+L21,Singapore to India,DC to Market,Singapore,India,India,APAC,3552,L21-1,13,17.2859,83.5035
+L21,Singapore to India,DC to Market,Singapore,India,India,APAC,3552,L21-1,14,18.5419,81.6962
+L21,Singapore to India,DC to Market,Singapore,India,India,APAC,3552,L21-1,15,19.7804,79.8624
+L21,Singapore to India,DC to Market,Singapore,India,India,APAC,3552,L21-1,16,21.0,78.0
+L22,Singapore to South Korea,DC to Market,Singapore,South Korea,South Korea,APAC,4627,L22-1,1,1.35,103.82
+L22,Singapore to South Korea,DC to Market,Singapore,South Korea,South Korea,APAC,4627,L22-1,2,3.7612,105.1926
+L22,Singapore to South Korea,DC to Market,Singapore,South Korea,South Korea,APAC,4627,L22-1,3,6.1703,106.5729
+L22,Singapore to South Korea,DC to Market,Singapore,South Korea,South Korea,APAC,4627,L22-1,4,8.5758,107.9657
+L22,Singapore to South Korea,DC to Market,Singapore,South Korea,South Korea,APAC,4627,L22-1,5,10.9762,109.3763
+L22,Singapore to South Korea,DC to Market,Singapore,South Korea,South Korea,APAC,4627,L22-1,6,13.37,110.81
+L22,Singapore to South Korea,DC to Market,Singapore,South Korea,South Korea,APAC,4627,L22-1,7,15.7556,112.2724
+L22,Singapore to South Korea,DC to Market,Singapore,South Korea,South Korea,APAC,4627,L22-1,8,18.1312,113.7696
+L22,Singapore to South Korea,DC to Market,Singapore,South Korea,South Korea,APAC,4627,L22-1,9,20.4949,115.3078
+L22,Singapore to South Korea,DC to Market,Singapore,South Korea,South Korea,APAC,4627,L22-1,10,22.8446,116.8941
+L22,Singapore to South Korea,DC to Market,Singapore,South Korea,South Korea,APAC,4627,L22-1,11,25.1781,118.536
+L22,Singapore to South Korea,DC to Market,Singapore,South Korea,South Korea,APAC,4627,L22-1,12,27.4928,120.2418
+L22,Singapore to South Korea,DC to Market,Singapore,South Korea,South Korea,APAC,4627,L22-1,13,29.7858,122.0205
+L22,Singapore to South Korea,DC to Market,Singapore,South Korea,South Korea,APAC,4627,L22-1,14,32.0538,123.8822
+L22,Singapore to South Korea,DC to Market,Singapore,South Korea,South Korea,APAC,4627,L22-1,15,34.2933,125.8379
+L22,Singapore to South Korea,DC to Market,Singapore,South Korea,South Korea,APAC,4627,L22-1,16,36.5,127.9
+L23,Singapore to China,DC to Market,Singapore,China,China,APAC,3743,L23-1,1,1.35,103.82
+L23,Singapore to China,DC to Market,Singapore,China,China,APAC,3743,L23-1,2,3.5934,103.7725
+L23,Singapore to China,DC to Market,Singapore,China,China,APAC,3743,L23-1,3,5.8368,103.7247
+L23,Singapore to China,DC to Market,Singapore,China,China,APAC,3743,L23-1,4,8.0802,103.6765
+L23,Singapore to China,DC to Market,Singapore,China,China,APAC,3743,L23-1,5,10.3236,103.6278
+L23,Singapore to China,DC to Market,Singapore,China,China,APAC,3743,L23-1,6,12.567,103.5784
+L23,Singapore to China,DC to Market,Singapore,China,China,APAC,3743,L23-1,7,14.8104,103.5281
+L23,Singapore to China,DC to Market,Singapore,China,China,APAC,3743,L23-1,8,17.0538,103.4768
+L23,Singapore to China,DC to Market,Singapore,China,China,APAC,3743,L23-1,9,19.2971,103.4242
+L23,Singapore to China,DC to Market,Singapore,China,China,APAC,3743,L23-1,10,21.5404,103.3702
+L23,Singapore to China,DC to Market,Singapore,China,China,APAC,3743,L23-1,11,23.7838,103.3145
+L23,Singapore to China,DC to Market,Singapore,China,China,APAC,3743,L23-1,12,26.0271,103.2568
+L23,Singapore to China,DC to Market,Singapore,China,China,APAC,3743,L23-1,13,28.2703,103.1969
+L23,Singapore to China,DC to Market,Singapore,China,China,APAC,3743,L23-1,14,30.5136,103.1343
+L23,Singapore to China,DC to Market,Singapore,China,China,APAC,3743,L23-1,15,32.7568,103.0689
+L23,Singapore to China,DC to Market,Singapore,China,China,APAC,3743,L23-1,16,35.0,103.0

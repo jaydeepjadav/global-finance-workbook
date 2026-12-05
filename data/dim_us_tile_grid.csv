@@ -1,0 +1,52 @@
+state_province,abbreviation,tile_col,tile_row
+Alabama,AL,6,1
+Alaska,AK,0,7
+Arizona,AZ,1,2
+Arkansas,AR,4,2
+California,CA,0,3
+Colorado,CO,2,3
+Connecticut,CT,9,4
+Delaware,DE,9,3
+District of Columbia,DC,8,2
+Florida,FL,8,0
+Georgia,GA,7,1
+Hawaii,HI,0,0
+Idaho,ID,1,5
+Illinois,IL,5,5
+Indiana,IN,5,4
+Iowa,IA,4,4
+Kansas,KS,3,2
+Kentucky,KY,5,3
+Louisiana,LA,4,1
+Maine,ME,10,7
+Maryland,MD,8,3
+Massachusetts,MA,10,5
+Michigan,MI,7,5
+Minnesota,MN,4,5
+Mississippi,MS,5,1
+Missouri,MO,4,3
+Montana,MT,2,5
+Nebraska,NE,3,3
+Nevada,NV,1,4
+New Hampshire,NH,10,6
+New Jersey,NJ,8,4
+New Mexico,NM,2,2
+New York,NY,8,5
+North Carolina,NC,6,2
+North Dakota,ND,3,5
+Ohio,OH,6,4
+Oklahoma,OK,3,1
+Oregon,OR,0,4
+Pennsylvania,PA,7,4
+Rhode Island,RI,9,5
+South Carolina,SC,7,2
+South Dakota,SD,3,4
+Tennessee,TN,5,2
+Texas,TX,3,0
+Utah,UT,1,3
+Vermont,VT,9,6
+Virginia,VA,7,3
+Washington,WA,0,5
+West Virginia,WV,6,3
+Wisconsin,WI,6,5
+Wyoming,WY,2,4

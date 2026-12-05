@@ -1,0 +1,180 @@
+country,state_province,state_province_local,iso_3166_2,subdivision_type
+United States,Alabama,Alabama,US-AL,State
+United States,Alaska,Alaska,US-AK,State
+United States,Arizona,Arizona,US-AZ,State
+United States,Arkansas,Arkansas,US-AR,State
+United States,California,California,US-CA,State
+United States,Colorado,Colorado,US-CO,State
+United States,Connecticut,Connecticut,US-CT,State
+United States,Delaware,Delaware,US-DE,State
+United States,District of Columbia,District of Columbia,US-DC,State
+United States,Florida,Florida,US-FL,State
+United States,Georgia,Georgia,US-GA,State
+United States,Hawaii,Hawaii,US-HI,State
+United States,Idaho,Idaho,US-ID,State
+United States,Illinois,Illinois,US-IL,State
+United States,Indiana,Indiana,US-IN,State
+United States,Iowa,Iowa,US-IA,State
+United States,Kansas,Kansas,US-KS,State
+United States,Kentucky,Kentucky,US-KY,State
+United States,Louisiana,Louisiana,US-LA,State
+United States,Maine,Maine,US-ME,State
+United States,Maryland,Maryland,US-MD,State
+United States,Massachusetts,Massachusetts,US-MA,State
+United States,Michigan,Michigan,US-MI,State
+United States,Minnesota,Minnesota,US-MN,State
+United States,Mississippi,Mississippi,US-MS,State
+United States,Missouri,Missouri,US-MO,State
+United States,Montana,Montana,US-MT,State
+United States,Nebraska,Nebraska,US-NE,State
+United States,Nevada,Nevada,US-NV,State
+United States,New Hampshire,New Hampshire,US-NH,State
+United States,New Jersey,New Jersey,US-NJ,State
+United States,New Mexico,New Mexico,US-NM,State
+United States,New York,New York,US-NY,State
+United States,North Carolina,North Carolina,US-NC,State
+United States,North Dakota,North Dakota,US-ND,State
+United States,Ohio,Ohio,US-OH,State
+United States,Oklahoma,Oklahoma,US-OK,State
+United States,Oregon,Oregon,US-OR,State
+United States,Pennsylvania,Pennsylvania,US-PA,State
+United States,Rhode Island,Rhode Island,US-RI,State
+United States,South Carolina,South Carolina,US-SC,State
+United States,South Dakota,South Dakota,US-SD,State
+United States,Tennessee,Tennessee,US-TN,State
+United States,Texas,Texas,US-TX,State
+United States,Utah,Utah,US-UT,State
+United States,Vermont,Vermont,US-VT,State
+United States,Virginia,Virginia,US-VA,State
+United States,Washington,Washington,US-WA,State
+United States,West Virginia,West Virginia,US-WV,State
+United States,Wisconsin,Wisconsin,US-WI,State
+United States,Wyoming,Wyoming,US-WY,State
+Canada,Ontario,Ontario,CA-ON,Province or territory
+Canada,Quebec,Québec,CA-QC,Province or territory
+Canada,Alberta,Alberta,CA-AB,Province or territory
+Canada,British Columbia,British Columbia,CA-BC,Province or territory
+Canada,Manitoba,Manitoba,CA-MB,Province or territory
+Canada,Saskatchewan,Saskatchewan,CA-SK,Province or territory
+Canada,Nova Scotia,Nova Scotia,CA-NS,Province or territory
+Canada,New Brunswick,New Brunswick,CA-NB,Province or territory
+Canada,Newfoundland and Labrador,Newfoundland and Labrador,CA-NL,Province or territory
+Canada,Prince Edward Island,Prince Edward Island,CA-PE,Province or territory
+Canada,Northwest Territories,Northwest Territories,CA-NT,Province or territory
+Canada,Yukon,Yukon,CA-YT,Province or territory
+Canada,Nunavut,Nunavut,CA-NU,Province or territory
+Mexico,Mexico City,Ciudad de México,MX-CMX,State
+Mexico,State of Mexico,Estado de México,MX-MEX,State
+Mexico,Nuevo Leon,Nuevo León,MX-NLE,State
+Mexico,Jalisco,Jalisco,MX-JAL,State
+Mexico,Guanajuato,Guanajuato,MX-GUA,State
+Mexico,Veracruz,Veracruz,MX-VER,State
+Mexico,Puebla,Puebla,MX-PUE,State
+Mexico,Queretaro,Querétaro,MX-QUE,State
+Mexico,Coahuila,Coahuila,MX-COA,State
+Mexico,Chihuahua,Chihuahua,MX-CHH,State
+Mexico,Baja California,Baja California,MX-BCN,State
+Mexico,Sonora,Sonora,MX-SON,State
+Mexico,Tamaulipas,Tamaulipas,MX-TAM,State
+Mexico,Sinaloa,Sinaloa,MX-SIN,State
+Mexico,Michoacan,Michoacán,MX-MIC,State
+Mexico,Oaxaca,Oaxaca,MX-OAX,State
+Mexico,Chiapas,Chiapas,MX-CHP,State
+Mexico,Guerrero,Guerrero,MX-GRO,State
+Mexico,Yucatan,Yucatán,MX-YUC,State
+Mexico,Quintana Roo,Quintana Roo,MX-ROO,State
+Mexico,Tabasco,Tabasco,MX-TAB,State
+Mexico,San Luis Potosi,San Luis Potosí,MX-SLP,State
+Mexico,Hidalgo,Hidalgo,MX-HID,State
+Mexico,Morelos,Morelos,MX-MOR,State
+Mexico,Durango,Durango,MX-DUR,State
+Mexico,Zacatecas,Zacatecas,MX-ZAC,State
+Mexico,Aguascalientes,Aguascalientes,MX-AGU,State
+Mexico,Baja California Sur,Baja California Sur,MX-BCS,State
+Mexico,Colima,Colima,MX-COL,State
+Mexico,Nayarit,Nayarit,MX-NAY,State
+Mexico,Campeche,Campeche,MX-CAM,State
+Mexico,Tlaxcala,Tlaxcala,MX-TLA,State
+Brazil,Sao Paulo,São Paulo,BR-SP,State
+Brazil,Rio de Janeiro,Rio de Janeiro,BR-RJ,State
+Brazil,Minas Gerais,Minas Gerais,BR-MG,State
+Brazil,Parana,Paraná,BR-PR,State
+Brazil,Rio Grande do Sul,Rio Grande do Sul,BR-RS,State
+Brazil,Santa Catarina,Santa Catarina,BR-SC,State
+Brazil,Bahia,Bahia,BR-BA,State
+Brazil,Distrito Federal,Distrito Federal,BR-DF,State
+Brazil,Goias,Goiás,BR-GO,State
+Brazil,Pernambuco,Pernambuco,BR-PE,State
+Brazil,Para,Pará,BR-PA,State
+Brazil,Espirito Santo,Espírito Santo,BR-ES,State
+Brazil,Ceara,Ceará,BR-CE,State
+Brazil,Mato Grosso,Mato Grosso,BR-MT,State
+Brazil,Amazonas,Amazonas,BR-AM,State
+Brazil,Mato Grosso do Sul,Mato Grosso do Sul,BR-MS,State
+Brazil,Maranhao,Maranhão,BR-MA,State
+Brazil,Rio Grande do Norte,Rio Grande do Norte,BR-RN,State
+Brazil,Paraiba,Paraíba,BR-PB,State
+Brazil,Alagoas,Alagoas,BR-AL,State
+Brazil,Piaui,Piauí,BR-PI,State
+Brazil,Sergipe,Sergipe,BR-SE,State
+Brazil,Rondonia,Rondônia,BR-RO,State
+Brazil,Tocantins,Tocantins,BR-TO,State
+Brazil,Amapa,Amapá,BR-AP,State
+Brazil,Acre,Acre,BR-AC,State
+Brazil,Roraima,Roraima,BR-RR,State
+India,Maharashtra,Maharashtra,IN-MH,State or union territory
+India,Tamil Nadu,Tamil Nadu,IN-TN,State or union territory
+India,Gujarat,Gujarat,IN-GJ,State or union territory
+India,Karnataka,Karnataka,IN-KA,State or union territory
+India,Uttar Pradesh,Uttar Pradesh,IN-UP,State or union territory
+India,West Bengal,West Bengal,IN-WB,State or union territory
+India,Rajasthan,Rajasthan,IN-RJ,State or union territory
+India,Telangana,Telangana,IN-TG,State or union territory
+India,Andhra Pradesh,Andhra Pradesh,IN-AP,State or union territory
+India,Madhya Pradesh,Madhya Pradesh,IN-MP,State or union territory
+India,Kerala,Kerala,IN-KL,State or union territory
+India,Haryana,Haryana,IN-HR,State or union territory
+India,Delhi,Delhi,IN-DL,State or union territory
+India,Bihar,Bihar,IN-BR,State or union territory
+India,Punjab,Punjab,IN-PB,State or union territory
+India,Odisha,Odisha,IN-OD,State or union territory
+India,Assam,Assam,IN-AS,State or union territory
+India,Chhattisgarh,Chhattisgarh,IN-CG,State or union territory
+India,Jharkhand,Jharkhand,IN-JH,State or union territory
+India,Uttarakhand,Uttarakhand,IN-UK,State or union territory
+India,Himachal Pradesh,Himachal Pradesh,IN-HP,State or union territory
+India,Jammu and Kashmir,Jammu and Kashmir,IN-JK,State or union territory
+India,Goa,Goa,IN-GA,State or union territory
+India,Tripura,Tripura,IN-TR,State or union territory
+India,Meghalaya,Meghalaya,IN-ML,State or union territory
+India,Manipur,Manipur,IN-MN,State or union territory
+India,Nagaland,Nagaland,IN-NL,State or union territory
+India,Sikkim,Sikkim,IN-SK,State or union territory
+Germany,North Rhine-Westphalia,Nordrhein-Westfalen,DE-NW,Land
+Germany,Bavaria,Bayern,DE-BY,Land
+Germany,Baden-Wuerttemberg,Baden-Württemberg,DE-BW,Land
+Germany,Lower Saxony,Niedersachsen,DE-NI,Land
+Germany,Hesse,Hessen,DE-HE,Land
+Germany,Berlin,Berlin,DE-BE,Land
+Germany,Rhineland-Palatinate,Rheinland-Pfalz,DE-RP,Land
+Germany,Saxony,Sachsen,DE-SN,Land
+Germany,Hamburg,Hamburg,DE-HH,Land
+Germany,Schleswig-Holstein,Schleswig-Holstein,DE-SH,Land
+Germany,Brandenburg,Brandenburg,DE-BB,Land
+Germany,Saxony-Anhalt,Sachsen-Anhalt,DE-ST,Land
+Germany,Thuringia,Thüringen,DE-TH,Land
+Germany,Mecklenburg-Western Pomerania,Mecklenburg-Vorpommern,DE-MV,Land
+Germany,Saarland,Saarland,DE-SL,Land
+Germany,Bremen,Bremen,DE-HB,Land
+Australia,New South Wales,New South Wales,AU-NSW,State or territory
+Australia,Victoria,Victoria,AU-VIC,State or territory
+Australia,Queensland,Queensland,AU-QLD,State or territory
+Australia,Western Australia,Western Australia,AU-WA,State or territory
+Australia,South Australia,South Australia,AU-SA,State or territory
+Australia,Tasmania,Tasmania,AU-TAS,State or territory
+Australia,Australian Capital Territory,Australian Capital Territory,AU-ACT,State or territory
+Australia,Northern Territory,Northern Territory,AU-NT,State or territory
+United Kingdom,England,England,GB-ENG,Nation
+United Kingdom,Scotland,Scotland,GB-SCT,Nation
+United Kingdom,Wales,Wales,GB-WLS,Nation
+United Kingdom,Northern Ireland,Northern Ireland,GB-NIR,Nation

@@ -1,0 +1,941 @@
+element_type,element_id,label,point_order,x,y,value_usd,source,target,colour_group
+link,link_01,Subscription to Total revenue,1,0.05,132755286,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,2,0.0744,132750920,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,3,0.0987,132744994,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,4,0.1231,132736955,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,5,0.1474,132726063,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,6,0.1718,132711324,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,7,0.1962,132691417,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,8,0.2205,132664599,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,9,0.2449,132628592,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,10,0.2692,132580468,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,11,0.2936,132516541,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,12,0.3179,132432306,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,13,0.3423,132322487,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,14,0.3667,132181286,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,15,0.391,132002937,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,16,0.4154,131782660,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,17,0.4397,131518011,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,18,0.4641,131210399,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,19,0.4885,130866309,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,20,0.5128,130497543,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,21,0.5372,130120033,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,22,0.5615,129751268,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,23,0.5859,129407177,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,24,0.6103,129099566,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,25,0.6346,128834916,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,26,0.659,128614639,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,27,0.6833,128436290,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,28,0.7077,128295089,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,29,0.7321,128185270,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,30,0.7564,128101035,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,31,0.7808,128037108,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,32,0.8051,127988984,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,33,0.8295,127952977,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,34,0.8538,127926159,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,35,0.8782,127906252,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,36,0.9026,127891513,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,37,0.9269,127880621,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,38,0.9513,127872583,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,39,0.9756,127866656,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,40,1.0,127862290,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,41,1.0,51083648,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,42,0.9756,51088014,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,43,0.9513,51093941,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,44,0.9269,51101979,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,45,0.9026,51112871,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,46,0.8782,51127610,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,47,0.8538,51147517,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,48,0.8295,51174335,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,49,0.8051,51210342,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,50,0.7808,51258466,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,51,0.7564,51322393,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,52,0.7321,51406628,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,53,0.7077,51516447,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,54,0.6833,51657648,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,55,0.659,51835997,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,56,0.6346,52056274,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,57,0.6103,52320924,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,58,0.5859,52628535,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,59,0.5615,52972626,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,60,0.5372,53341391,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,61,0.5128,53718901,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,62,0.4885,54087667,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,63,0.4641,54431757,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,64,0.4397,54739369,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,65,0.4154,55004018,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,66,0.391,55224295,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,67,0.3667,55402644,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,68,0.3423,55543845,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,69,0.3179,55653664,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,70,0.2936,55737899,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,71,0.2692,55801826,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,72,0.2449,55849950,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,73,0.2205,55885957,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,74,0.1962,55912775,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,75,0.1718,55932682,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,76,0.1474,55947421,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,77,0.1231,55958313,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,78,0.0987,55966352,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,79,0.0744,55972278,76778642,Subscription,Total revenue,Revenue
+link,link_01,Subscription to Total revenue,80,0.05,55976644,76778642,Subscription,Total revenue,Revenue
+link,link_02,Services to Total revenue,1,0.05,51071490,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,2,0.0744,51071490,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,3,0.0987,51071490,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,4,0.1231,51071490,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,5,0.1474,51071490,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,6,0.1718,51071490,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,7,0.1962,51071490,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,8,0.2205,51071490,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,9,0.2449,51071490,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,10,0.2692,51071490,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,11,0.2936,51071490,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,12,0.3179,51071490,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,13,0.3423,51071490,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,14,0.3667,51071490,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,15,0.391,51071490,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,16,0.4154,51071490,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,17,0.4397,51071490,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,18,0.4641,51071490,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,19,0.4885,51071490,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,20,0.5128,51071490,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,21,0.5372,51071490,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,22,0.5615,51071490,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,23,0.5859,51071490,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,24,0.6103,51071490,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,25,0.6346,51071490,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,26,0.659,51071490,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,27,0.6833,51071490,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,28,0.7077,51071490,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,29,0.7321,51071490,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,30,0.7564,51071490,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,31,0.7808,51071490,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,32,0.8051,51071490,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,33,0.8295,51071490,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,34,0.8538,51071490,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,35,0.8782,51071490,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,36,0.9026,51071490,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,37,0.9269,51071490,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,38,0.9513,51071490,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,39,0.9756,51071490,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,40,1.0,51071490,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,41,1.0,30704249,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,42,0.9756,30704249,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,43,0.9513,30704249,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,44,0.9269,30704249,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,45,0.9026,30704249,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,46,0.8782,30704249,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,47,0.8538,30704249,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,48,0.8295,30704249,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,49,0.8051,30704249,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,50,0.7808,30704249,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,51,0.7564,30704249,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,52,0.7321,30704249,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,53,0.7077,30704249,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,54,0.6833,30704249,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,55,0.659,30704249,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,56,0.6346,30704249,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,57,0.6103,30704249,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,58,0.5859,30704249,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,59,0.5615,30704249,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,60,0.5372,30704249,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,61,0.5128,30704249,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,62,0.4885,30704249,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,63,0.4641,30704249,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,64,0.4397,30704249,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,65,0.4154,30704249,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,66,0.391,30704249,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,67,0.3667,30704249,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,68,0.3423,30704249,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,69,0.3179,30704249,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,70,0.2936,30704249,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,71,0.2692,30704249,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,72,0.2449,30704249,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,73,0.2205,30704249,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,74,0.1962,30704249,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,75,0.1718,30704249,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,76,0.1474,30704249,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,77,0.1231,30704249,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,78,0.0987,30704249,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,79,0.0744,30704249,20367241,Services,Total revenue,Revenue
+link,link_02,Services to Total revenue,80,0.05,30704249,20367241,Services,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,1,0.05,25799095,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,2,0.0744,25803460,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,3,0.0987,25809387,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,4,0.1231,25817425,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,5,0.1474,25828318,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,6,0.1718,25843056,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,7,0.1962,25862963,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,8,0.2205,25889781,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,9,0.2449,25925788,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,10,0.2692,25973912,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,11,0.2936,26037839,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,12,0.3179,26122075,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,13,0.3423,26231893,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,14,0.3667,26373094,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,15,0.391,26551443,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,16,0.4154,26771720,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,17,0.4397,27036370,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,18,0.4641,27343981,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,19,0.4885,27688072,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,20,0.5128,28056837,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,21,0.5372,28434348,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,22,0.5615,28803113,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,23,0.5859,29147204,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,24,0.6103,29454815,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,25,0.6346,29719465,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,26,0.659,29939741,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,27,0.6833,30118091,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,28,0.7077,30259292,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,29,0.7321,30369110,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,30,0.7564,30453345,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,31,0.7808,30517272,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,32,0.8051,30565396,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,33,0.8295,30601403,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,34,0.8538,30628222,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,35,0.8782,30648128,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,36,0.9026,30662867,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,37,0.9269,30673759,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,38,0.9513,30681798,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,39,0.9756,30687724,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,40,1.0,30692090,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,41,1.0,4905154,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,42,0.9756,4900788,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,43,0.9513,4894862,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,44,0.9269,4886823,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,45,0.9026,4875931,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,46,0.8782,4861192,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,47,0.8538,4841286,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,48,0.8295,4814467,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,49,0.8051,4778460,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,50,0.7808,4730336,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,51,0.7564,4666409,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,52,0.7321,4582174,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,53,0.7077,4472356,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,54,0.6833,4331155,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,55,0.659,4152805,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,56,0.6346,3932529,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,57,0.6103,3667879,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,58,0.5859,3360268,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,59,0.5615,3016177,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,60,0.5372,2647412,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,61,0.5128,2269901,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,62,0.4885,1901136,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,63,0.4641,1557045,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,64,0.4397,1249434,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,65,0.4154,984784,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,66,0.391,764507,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,67,0.3667,586158,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,68,0.3423,444957,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,69,0.3179,335139,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,70,0.2936,250903,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,71,0.2692,186976,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,72,0.2449,138852,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,73,0.2205,102845,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,74,0.1962,76027,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,75,0.1718,56120,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,76,0.1474,41382,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,77,0.1231,30489,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,78,0.0987,22451,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,79,0.0744,16524,25786936,Hardware,Total revenue,Revenue
+link,link_03,Hardware to Total revenue,80,0.05,12159,25786936,Hardware,Total revenue,Revenue
+link,link_04,Total revenue to COGS,1,1.05,127856211,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,2,1.0744,127858394,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,3,1.0987,127861357,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,4,1.1231,127865376,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,5,1.1474,127870823,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,6,1.1718,127878192,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,7,1.1962,127888145,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,8,1.2205,127901554,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,9,1.2449,127919558,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,10,1.2692,127943620,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,11,1.2936,127975583,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,12,1.3179,128017701,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,13,1.3423,128072610,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,14,1.3667,128143211,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,15,1.391,128232385,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,16,1.4154,128342524,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,17,1.4397,128474849,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,18,1.4641,128628654,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,19,1.4885,128800700,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,20,1.5128,128985082,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,21,1.5372,129173838,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,22,1.5615,129358220,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,23,1.5859,129530266,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,24,1.6103,129684071,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,25,1.6346,129816396,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,26,1.659,129926534,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,27,1.6833,130015709,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,28,1.7077,130086310,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,29,1.7321,130141219,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,30,1.7564,130183336,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,31,1.7808,130215300,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,32,1.8051,130239362,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,33,1.8295,130257365,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,34,1.8538,130270775,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,35,1.8782,130280728,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,36,1.9026,130288097,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,37,1.9269,130293544,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,38,1.9513,130297563,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,39,1.9756,130300526,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,40,2.0,130302709,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,41,2.0,86020245,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,42,1.9756,86018062,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,43,1.9513,86015099,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,44,1.9269,86011080,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,45,1.9026,86005633,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,46,1.8782,85998264,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,47,1.8538,85988311,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,48,1.8295,85974901,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,49,1.8051,85956898,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,50,1.7808,85932836,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,51,1.7564,85900872,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,52,1.7321,85858755,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,53,1.7077,85803846,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,54,1.6833,85733245,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,55,1.659,85644070,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,56,1.6346,85533932,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,57,1.6103,85401607,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,58,1.5859,85247802,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,59,1.5615,85075756,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,60,1.5372,84891374,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,61,1.5128,84702618,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,62,1.4885,84518236,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,63,1.4641,84346190,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,64,1.4397,84192385,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,65,1.4154,84060060,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,66,1.391,83949921,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,67,1.3667,83860747,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,68,1.3423,83790146,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,69,1.3179,83735237,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,70,1.2936,83693119,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,71,1.2692,83661156,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,72,1.2449,83637094,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,73,1.2205,83619090,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,74,1.1962,83605681,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,75,1.1718,83595728,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,76,1.1474,83588359,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,77,1.1231,83582912,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,78,1.0987,83578893,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,79,1.0744,83575930,44282464,Total revenue,COGS,Cost
+link,link_04,Total revenue to COGS,80,1.05,83573747,44282464,Total revenue,COGS,Cost
+link,link_05,Total revenue to Gross profit,1,1.05,83561588,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,2,1.0744,83559406,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,3,1.0987,83556442,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,4,1.1231,83552423,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,5,1.1474,83546977,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,6,1.1718,83539608,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,7,1.1962,83529654,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,8,1.2205,83516245,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,9,1.2449,83498242,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,10,1.2692,83474180,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,11,1.2936,83442216,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,12,1.3179,83400098,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,13,1.3423,83345189,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,14,1.3667,83274589,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,15,1.391,83185414,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,16,1.4154,83075276,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,17,1.4397,82942951,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,18,1.4641,82789145,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,19,1.4885,82617100,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,20,1.5128,82432717,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,21,1.5372,82243962,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,22,1.5615,82059579,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,23,1.5859,81887534,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,24,1.6103,81733728,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,25,1.6346,81601403,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,26,1.659,81491265,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,27,1.6833,81402090,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,28,1.7077,81331490,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,29,1.7321,81276581,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,30,1.7564,81234463,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,31,1.7808,81202500,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,32,1.8051,81178438,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,33,1.8295,81160434,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,34,1.8538,81147025,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,35,1.8782,81137072,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,36,1.9026,81129702,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,37,1.9269,81124256,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,38,1.9513,81120237,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,39,1.9756,81117274,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,40,2.0,81115091,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,41,2.0,2464736,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,42,1.9756,2466919,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,43,1.9513,2469882,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,44,1.9269,2473901,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,45,1.9026,2479347,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,46,1.8782,2486717,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,47,1.8538,2496670,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,48,1.8295,2510079,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,49,1.8051,2528083,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,50,1.7808,2552145,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,51,1.7564,2584108,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,52,1.7321,2626226,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,53,1.7077,2681135,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,54,1.6833,2751735,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,55,1.659,2840910,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,56,1.6346,2951048,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,57,1.6103,3083373,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,58,1.5859,3237179,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,59,1.5615,3409224,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,60,1.5372,3593607,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,61,1.5128,3782362,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,62,1.4885,3966745,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,63,1.4641,4138790,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,64,1.4397,4292596,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,65,1.4154,4424921,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,66,1.391,4535059,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,67,1.3667,4624234,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,68,1.3423,4694834,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,69,1.3179,4749743,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,70,1.2936,4791861,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,71,1.2692,4823825,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,72,1.2449,4847887,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,73,1.2205,4865890,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,74,1.1962,4879299,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,75,1.1718,4889253,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,76,1.1474,4896622,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,77,1.1231,4902068,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,78,1.0987,4906087,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,79,1.0744,4909051,78650355,Total revenue,Gross profit,Profit
+link,link_05,Total revenue to Gross profit,80,1.05,4911233,78650355,Total revenue,Gross profit,Profit
+link,link_06,Gross profit to R&D,1,2.05,81200234,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,2,2.0744,81232990,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,3,2.0987,81277453,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,4,2.1231,81337763,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,5,2.1474,81419485,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,6,2.1718,81530067,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,7,2.1962,81679420,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,8,2.2205,81880631,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,9,2.2449,82150781,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,10,2.2692,82511841,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,11,2.2936,82991467,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,12,2.3179,83623459,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,13,2.3423,84447396,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,14,2.3667,85506785,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,15,2.391,86844888,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,16,2.4154,88497561,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,17,2.4397,90483150,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,18,2.4641,92791069,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,19,2.4885,95372683,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,20,2.5128,98139421,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,21,2.5372,100971772,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,22,2.5615,103738510,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,23,2.5859,106320124,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,24,2.6103,108628043,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,25,2.6346,110613632,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,26,2.659,112266305,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,27,2.6833,113604408,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,28,2.7077,114663797,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,29,2.7321,115487734,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,30,2.7564,116119726,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,31,2.7808,116599352,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,32,2.8051,116960412,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,33,2.8295,117230563,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,34,2.8538,117431773,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,35,2.8782,117581126,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,36,2.9026,117691708,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,37,2.9269,117773430,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,38,2.9513,117833740,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,39,2.9756,117878203,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,40,3.0,117910959,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,41,3.0,99500853,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,42,2.9756,99468097,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,43,2.9513,99423634,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,44,2.9269,99363324,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,45,2.9026,99281602,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,46,2.8782,99171020,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,47,2.8538,99021667,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,48,2.8295,98820457,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,49,2.8051,98550306,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,50,2.7808,98189246,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,51,2.7564,97709620,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,52,2.7321,97077628,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,53,2.7077,96253691,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,54,2.6833,95194302,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,55,2.659,93856199,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,56,2.6346,92203526,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,57,2.6103,90217937,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,58,2.5859,87910018,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,59,2.5615,85328404,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,60,2.5372,82561666,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,61,2.5128,79729315,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,62,2.4885,76962577,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,63,2.4641,74380963,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,64,2.4397,72073044,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,65,2.4154,70087455,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,66,2.391,68434782,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,67,2.3667,67096679,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,68,2.3423,66037290,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,69,2.3179,65213353,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,70,2.2936,64581361,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,71,2.2692,64101735,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,72,2.2449,63740675,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,73,2.2205,63470525,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,74,2.1962,63269314,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,75,2.1718,63119961,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,76,2.1474,63009379,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,77,2.1231,62927657,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,78,2.0987,62867347,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,79,2.0744,62822884,18410106,Gross profit,R&D,Cost
+link,link_06,Gross profit to R&D,80,2.05,62790128,18410106,Gross profit,R&D,Cost
+link,link_07,Gross profit to Sales,1,2.05,62777970,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,2,2.0744,62806359,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,3,2.0987,62844896,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,4,2.1231,62897168,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,5,2.1474,62967998,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,6,2.1718,63063840,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,7,2.1962,63193287,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,8,2.2205,63367679,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,9,2.2449,63601823,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,10,2.2692,63914759,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,11,2.2936,64330458,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,12,2.3179,64878215,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,13,2.3423,65592333,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,14,2.3667,66510521,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,15,2.391,67670275,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,16,2.4154,69102671,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,17,2.4397,70823611,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,18,2.4641,72823918,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,19,2.4885,75061441,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,20,2.5128,77459413,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,21,2.5372,79914255,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,22,2.5615,82312227,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,23,2.5859,84549751,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,24,2.6103,86550058,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,25,2.6346,88270997,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,26,2.659,89703393,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,27,2.6833,90863147,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,28,2.7077,91781335,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,29,2.7321,92495454,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,30,2.7564,93043211,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,31,2.7808,93458910,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,32,2.8051,93771845,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,33,2.8295,94005989,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,34,2.8538,94180381,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,35,2.8782,94309828,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,36,2.9026,94405671,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,37,2.9269,94476500,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,38,2.9513,94528772,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,39,2.9756,94567309,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,40,3.0,94595699,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,41,3.0,80033280,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,42,2.9756,80004890,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,43,2.9513,79966353,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,44,2.9269,79914081,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,45,2.9026,79843252,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,46,2.8782,79747409,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,47,2.8538,79617962,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,48,2.8295,79443570,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,49,2.8051,79209426,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,50,2.7808,78896491,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,51,2.7564,78480792,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,52,2.7321,77933035,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,53,2.7077,77218916,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,54,2.6833,76300728,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,55,2.659,75140974,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,56,2.6346,73708578,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,57,2.6103,71987639,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,58,2.5859,69987332,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,59,2.5615,67749808,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,60,2.5372,65351836,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,61,2.5128,62896994,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,62,2.4885,60499022,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,63,2.4641,58261499,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,64,2.4397,56261192,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,65,2.4154,54540252,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,66,2.391,53107856,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,67,2.3667,51948102,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,68,2.3423,51029914,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,69,2.3179,50315796,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,70,2.2936,49768039,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,71,2.2692,49352340,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,72,2.2449,49039404,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,73,2.2205,48805260,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,74,2.1962,48630868,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,75,2.1718,48501421,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,76,2.1474,48405579,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,77,2.1231,48334749,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,78,2.0987,48282477,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,79,2.0744,48243940,14562419,Gross profit,Sales,Cost
+link,link_07,Gross profit to Sales,80,2.05,48215551,14562419,Gross profit,Sales,Cost
+link,link_08,Gross profit to Customer Success,1,2.05,48203392,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,2,2.0744,48227416,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,3,2.0987,48260027,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,4,2.1231,48304260,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,5,2.1474,48364197,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,6,2.1718,48445301,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,7,2.1962,48554841,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,8,2.2205,48702415,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,9,2.2449,48900551,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,10,2.2692,49165363,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,11,2.2936,49517135,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,12,2.3179,49980657,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,13,2.3423,50584957,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,14,2.3667,51361944,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,15,2.391,52343349,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,16,2.4154,53555468,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,17,2.4397,55011758,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,18,2.4641,56704454,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,19,2.4885,58597886,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,20,2.5128,60627093,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,21,2.5372,62704424,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,22,2.5615,64733632,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,23,2.5859,66627064,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,24,2.6103,68319760,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,25,2.6346,69776050,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,26,2.659,70988169,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,27,2.6833,71969574,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,28,2.7077,72746561,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,29,2.7321,73350861,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,30,2.7564,73814382,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,31,2.7808,74166154,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,32,2.8051,74430966,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,33,2.8295,74629103,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,34,2.8538,74776676,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,35,2.8782,74886217,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,36,2.9026,74967320,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,37,2.9269,75027258,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,38,2.9513,75071491,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,39,2.9756,75104102,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,40,3.0,75128126,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,41,3.0,68695741,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,42,2.9756,68671717,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,43,2.9513,68639106,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,44,2.9269,68594873,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,45,2.9026,68534935,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,46,2.8782,68453832,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,47,2.8538,68344291,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,48,2.8295,68196718,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,49,2.8051,67998581,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,50,2.7808,67733769,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,51,2.7564,67381997,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,52,2.7321,66918476,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,53,2.7077,66314176,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,54,2.6833,65537189,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,55,2.659,64555784,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,56,2.6346,63343665,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,57,2.6103,61887375,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,58,2.5859,60194679,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,59,2.5615,58301247,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,60,2.5372,56272039,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,61,2.5128,54194708,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,62,2.4885,52165501,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,63,2.4641,50272069,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,64,2.4397,48579373,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,65,2.4154,47123083,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,66,2.391,45910964,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,67,2.3667,44929559,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,68,2.3423,44152572,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,69,2.3179,43548272,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,70,2.2936,43084750,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,71,2.2692,42732978,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,72,2.2449,42468166,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,73,2.2205,42270030,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,74,2.1962,42122456,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,75,2.1718,42012916,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,76,2.1474,41931812,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,77,2.1231,41871875,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,78,2.0987,41827642,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,79,2.0744,41795031,6432385,Gross profit,Customer Success,Cost
+link,link_08,Gross profit to Customer Success,80,2.05,41771007,6432385,Gross profit,Customer Success,Cost
+link,link_09,Gross profit to Marketing,1,2.05,41758848,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,2,2.0744,41778506,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,3,2.0987,41805191,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,4,2.1231,41841386,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,5,2.1474,41890431,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,6,2.1718,41956796,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,7,2.1962,42046429,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,8,2.2205,42167184,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,9,2.2449,42329314,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,10,2.2692,42546002,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,11,2.2936,42833847,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,12,2.3179,43213133,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,13,2.3423,43707615,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,14,2.3667,44343401,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,15,2.391,45146456,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,16,2.4154,46138299,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,17,2.4397,47329939,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,18,2.4641,48715024,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,19,2.4885,50264365,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,20,2.5128,51924807,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,21,2.5372,53624628,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,22,2.5615,55285070,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,23,2.5859,56834411,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,24,2.6103,58219496,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,25,2.6346,59411136,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,26,2.659,60402979,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,27,2.6833,61206034,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,28,2.7077,61841820,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,29,2.7321,62336301,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,30,2.7564,62715588,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,31,2.7808,63003433,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,32,2.8051,63220121,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,33,2.8295,63382250,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,34,2.8538,63503006,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,35,2.8782,63592639,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,36,2.9026,63659004,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,37,2.9269,63708049,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,38,2.9513,63744244,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,39,2.9756,63770928,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,40,3.0,63790586,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,41,3.0,56235801,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,42,2.9756,56216143,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,43,2.9513,56189459,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,44,2.9269,56153264,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,45,2.9026,56104219,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,46,2.8782,56037854,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,47,2.8538,55948221,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,48,2.8295,55827465,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,49,2.8051,55665336,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,50,2.7808,55448648,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,51,2.7564,55160803,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,52,2.7321,54781516,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,53,2.7077,54287035,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,54,2.6833,53651249,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,55,2.659,52848194,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,56,2.6346,51856351,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,57,2.6103,50664711,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,58,2.5859,49279626,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,59,2.5615,47730285,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,60,2.5372,46069843,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,61,2.5128,44370022,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,62,2.4885,42709580,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,63,2.4641,41160239,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,64,2.4397,39775154,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,65,2.4154,38583514,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,66,2.391,37591671,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,67,2.3667,36788616,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,68,2.3423,36152830,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,69,2.3179,35658348,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,70,2.2936,35279062,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,71,2.2692,34991217,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,72,2.2449,34774529,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,73,2.2205,34612399,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,74,2.1962,34491644,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,75,2.1718,34402011,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,76,2.1474,34335646,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,77,2.1231,34286601,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,78,2.0987,34250406,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,79,2.0744,34223721,7554785,Gross profit,Marketing,Cost
+link,link_09,Gross profit to Marketing,80,2.05,34204063,7554785,Gross profit,Marketing,Cost
+link,link_10,Gross profit to G&A,1,2.05,34191905,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,2,2.0744,34207197,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,3,2.0987,34227955,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,4,2.1231,34256111,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,5,2.1474,34294264,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,6,2.1718,34345890,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,7,2.1962,34415617,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,8,2.2205,34509554,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,9,2.2449,34635676,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,10,2.2692,34804240,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,11,2.2936,35028158,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,12,2.3179,35323210,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,13,2.3423,35707872,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,14,2.3667,36202458,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,15,2.391,36827164,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,16,2.4154,37598730,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,17,2.4397,38525720,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,18,2.4641,39603193,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,19,2.4885,40808444,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,20,2.5128,42100121,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,21,2.5372,43422431,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,22,2.5615,44714108,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,23,2.5859,45919359,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,24,2.6103,46996832,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,25,2.6346,47923822,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,26,2.659,48695388,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,27,2.6833,49320094,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,28,2.7077,49814680,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,29,2.7321,50199342,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,30,2.7564,50494394,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,31,2.7808,50718312,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,32,2.8051,50886876,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,33,2.8295,51012998,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,34,2.8538,51106935,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,35,2.8782,51176662,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,36,2.9026,51228288,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,37,2.9269,51266441,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,38,2.9513,51294597,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,39,2.9756,51315355,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,40,3.0,51330647,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,41,3.0,42947894,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,42,2.9756,42932602,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,43,2.9513,42911844,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,44,2.9269,42883688,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,45,2.9026,42845535,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,46,2.8782,42793909,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,47,2.8538,42724182,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,48,2.8295,42630245,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,49,2.8051,42504123,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,50,2.7808,42335559,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,51,2.7564,42111641,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,52,2.7321,41816589,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,53,2.7077,41431927,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,54,2.6833,40937341,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,55,2.659,40312635,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,56,2.6346,39541069,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,57,2.6103,38614079,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,58,2.5859,37536606,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,59,2.5615,36331355,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,60,2.5372,35039678,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,61,2.5128,33717368,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,62,2.4885,32425691,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,63,2.4641,31220440,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,64,2.4397,30142967,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,65,2.4154,29215977,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,66,2.391,28444411,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,67,2.3667,27819705,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,68,2.3423,27325119,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,69,2.3179,26940457,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,70,2.2936,26645405,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,71,2.2692,26421487,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,72,2.2449,26252923,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,73,2.2205,26126801,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,74,2.1962,26032864,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,75,2.1718,25963137,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,76,2.1474,25911511,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,77,2.1231,25873358,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,78,2.0987,25845202,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,79,2.0744,25824444,8382753,Gross profit,G&A,Cost
+link,link_10,Gross profit to G&A,80,2.05,25809152,8382753,Gross profit,G&A,Cost
+link,link_11,Gross profit to Operating income,1,2.05,25796993,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,2,2.0744,25807919,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,3,2.0987,25822751,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,4,2.1231,25842869,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,5,2.1474,25870129,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,6,2.1718,25907017,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,7,2.1962,25956837,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,8,2.2205,26023956,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,9,2.2449,26114071,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,10,2.2692,26234511,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,11,2.2936,26394502,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,12,2.3179,26605318,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,13,2.3423,26880162,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,14,2.3667,27233547,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,15,2.391,27679903,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,16,2.4154,28231192,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,17,2.4397,28893533,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,18,2.4641,29663395,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,19,2.4885,30524555,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,20,2.5128,31447467,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,21,2.5372,32392266,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,22,2.5615,33315178,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,23,2.5859,34176338,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,24,2.6103,34946200,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,25,2.6346,35608541,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,26,2.659,36159830,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,27,2.6833,36606186,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,28,2.7077,36959571,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,29,2.7321,37234415,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,30,2.7564,37445231,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,31,2.7808,37605222,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,32,2.8051,37725662,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,33,2.8295,37815778,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,34,2.8538,37882896,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,35,2.8782,37932717,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,36,2.9026,37969604,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,37,2.9269,37996864,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,38,2.9513,38016982,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,39,2.9756,38031814,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,40,3.0,38042740,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,41,3.0,14734833,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,42,2.9756,14723907,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,43,2.9513,14709075,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,44,2.9269,14688957,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,45,2.9026,14661697,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,46,2.8782,14624810,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,47,2.8538,14574989,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,48,2.8295,14507871,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,49,2.8051,14417755,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,50,2.7808,14297315,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,51,2.7564,14137324,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,52,2.7321,13926508,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,53,2.7077,13651664,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,54,2.6833,13298279,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,55,2.659,12851923,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,56,2.6346,12300634,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,57,2.6103,11638293,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,58,2.5859,10868431,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,59,2.5615,10007271,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,60,2.5372,9084359,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,61,2.5128,8139560,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,62,2.4885,7216648,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,63,2.4641,6355488,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,64,2.4397,5585626,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,65,2.4154,4923285,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,66,2.391,4371996,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,67,2.3667,3925640,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,68,2.3423,3572255,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,69,2.3179,3297411,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,70,2.2936,3086595,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,71,2.2692,2926604,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,72,2.2449,2806164,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,73,2.2205,2716049,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,74,2.1962,2648930,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,75,2.1718,2599110,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,76,2.1474,2562222,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,77,2.1231,2534962,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,78,2.0987,2514844,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,79,2.0744,2500012,23307907,Gross profit,Operating income,Profit
+link,link_11,Gross profit to Operating income,80,2.05,2489086,23307907,Gross profit,Operating income,Profit
+node,node_Subscription,Subscription,1,0.0,132767445,76778642,,,Revenue
+node,node_Subscription,Subscription,2,0.05,132767445,76778642,,,Revenue
+node,node_Subscription,Subscription,3,0.05,55988803,76778642,,,Revenue
+node,node_Subscription,Subscription,4,0.0,55988803,76778642,,,Revenue
+label,label_Subscription,Subscription  $76.8M,1,0.08,94378124,76778642,,,Revenue
+node,node_Services,Services,1,0.0,51071490,20367241,,,Revenue
+node,node_Services,Services,2,0.05,51071490,20367241,,,Revenue
+node,node_Services,Services,3,0.05,30704249,20367241,,,Revenue
+node,node_Services,Services,4,0.0,30704249,20367241,,,Revenue
+label,label_Services,Services  $20.4M,1,0.08,40887869,20367241,,,Revenue
+node,node_Hardware,Hardware,1,0.0,25786936,25786936,,,Revenue
+node,node_Hardware,Hardware,2,0.05,25786936,25786936,,,Revenue
+node,node_Hardware,Hardware,3,0.05,0,25786936,,,Revenue
+node,node_Hardware,Hardware,4,0.0,0,25786936,,,Revenue
+label,label_Hardware,Hardware  $25.8M,1,0.08,12893468,25786936,,,Revenue
+node,node_Total revenue,Total revenue,1,1.0,127850132,122932819,,,Revenue
+node,node_Total revenue,Total revenue,2,1.05,127850132,122932819,,,Revenue
+node,node_Total revenue,Total revenue,3,1.05,4917313,122932819,,,Revenue
+node,node_Total revenue,Total revenue,4,1.0,4917313,122932819,,,Revenue
+label,label_Total revenue,Total revenue  $122.9M,1,1.08,66383722,122932819,,,Revenue
+node,node_COGS,COGS,1,2.0,130308788,44282464,,,Cost
+node,node_COGS,COGS,2,2.05,130308788,44282464,,,Cost
+node,node_COGS,COGS,3,2.05,86026324,44282464,,,Cost
+node,node_COGS,COGS,4,2.0,86026324,44282464,,,Cost
+label,label_COGS,COGS  $44.3M,1,2.08,108167556,44282464,,,Cost
+node,node_Gross profit,Gross profit,1,2.0,81109011,78650355,,,Profit
+node,node_Gross profit,Gross profit,2,2.05,81109011,78650355,,,Profit
+node,node_Gross profit,Gross profit,3,2.05,2458656,78650355,,,Profit
+node,node_Gross profit,Gross profit,4,2.0,2458656,78650355,,,Profit
+label,label_Gross profit,Gross profit  $78.7M,1,2.08,41783834,78650355,,,Profit
+node,node_R&D,R&D,1,3.0,118002182,18410106,,,Cost
+node,node_R&D,R&D,2,3.05,118002182,18410106,,,Cost
+node,node_R&D,R&D,3,3.05,99592076,18410106,,,Cost
+node,node_R&D,R&D,4,3.0,99592076,18410106,,,Cost
+label,label_R&D,R&D  $18.4M,1,3.08,108797129,18410106,,,Cost
+node,node_Sales,Sales,1,3.0,94674763,14562419,,,Cost
+node,node_Sales,Sales,2,3.05,94674763,14562419,,,Cost
+node,node_Sales,Sales,3,3.05,80112344,14562419,,,Cost
+node,node_Sales,Sales,4,3.0,80112344,14562419,,,Cost
+label,label_Sales,Sales  $14.6M,1,3.08,87393553,14562419,,,Cost
+node,node_Customer Success,Customer Success,1,3.0,75195031,6432385,,,Cost
+node,node_Customer Success,Customer Success,2,3.05,75195031,6432385,,,Cost
+node,node_Customer Success,Customer Success,3,3.05,68762646,6432385,,,Cost
+node,node_Customer Success,Customer Success,4,3.0,68762646,6432385,,,Cost
+label,label_Customer Success,Customer Success  $6.4M,1,3.08,71978839,6432385,,,Cost
+node,node_Marketing,Marketing,1,3.0,63845333,7554785,,,Cost
+node,node_Marketing,Marketing,2,3.05,63845333,7554785,,,Cost
+node,node_Marketing,Marketing,3,3.05,56290548,7554785,,,Cost
+node,node_Marketing,Marketing,4,3.0,56290548,7554785,,,Cost
+label,label_Marketing,Marketing  $7.6M,1,3.08,60067941,7554785,,,Cost
+node,node_G&A,G&A,1,3.0,51373236,8382753,,,Cost
+node,node_G&A,G&A,2,3.05,51373236,8382753,,,Cost
+node,node_G&A,G&A,3,3.05,42990483,8382753,,,Cost
+node,node_G&A,G&A,4,3.0,42990483,8382753,,,Cost
+label,label_G&A,G&A  $8.4M,1,3.08,47181859,8382753,,,Cost
+node,node_Operating income,Operating income,1,3.0,38073170,23307907,,,Profit
+node,node_Operating income,Operating income,2,3.05,38073170,23307907,,,Profit
+node,node_Operating income,Operating income,3,3.05,14765263,23307907,,,Profit
+node,node_Operating income,Operating income,4,3.0,14765263,23307907,,,Profit
+label,label_Operating income,Operating income  $23.3M,1,3.08,26419216,23307907,,,Profit

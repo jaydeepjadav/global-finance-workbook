@@ -1,0 +1,2305 @@
+month_start,fiscal_year,fiscal_quarter,region,product_line,department,account_group,account,budget_usd,actual_usd,prior_year_actual_usd
+2024-01-01,2024,Q1,APAC,Hardware,Not applicable,Revenue,Revenue - Hardware,432822,449438,410004
+2024-01-01,2024,Q1,APAC,Services,Not applicable,Revenue,Revenue - Services,254683,247112,230936
+2024-01-01,2024,Q1,APAC,Subscription,Not applicable,Revenue,Revenue - Subscription,670472,663000,538261
+2024-01-01,2024,Q1,EMEA,Hardware,Not applicable,Revenue,Revenue - Hardware,485167,472942,473593
+2024-01-01,2024,Q1,EMEA,Services,Not applicable,Revenue,Revenue - Services,403311,399160,375111
+2024-01-01,2024,Q1,EMEA,Subscription,Not applicable,Revenue,Revenue - Subscription,1126967,1260456,911825
+2024-01-01,2024,Q1,LATAM,Hardware,Not applicable,Revenue,Revenue - Hardware,141940,138080,139170
+2024-01-01,2024,Q1,LATAM,Services,Not applicable,Revenue,Revenue - Services,101048,99118,94550
+2024-01-01,2024,Q1,LATAM,Subscription,Not applicable,Revenue,Revenue - Subscription,270478,258242,232317
+2024-01-01,2024,Q1,North America,Hardware,Not applicable,Revenue,Revenue - Hardware,778645,793500,726854
+2024-01-01,2024,Q1,North America,Services,Not applicable,Revenue,Revenue - Services,604736,604937,539429
+2024-01-01,2024,Q1,North America,Subscription,Not applicable,Revenue,Revenue - Subscription,1781609,1856938,1471163
+2024-01-01,2024,Q1,APAC,Services,Not applicable,COGS,COGS - Delivery Labor,157903,155527,144265
+2024-01-01,2024,Q1,APAC,Subscription,Not applicable,COGS,COGS - Hosting & Support,120685,118381,97360
+2024-01-01,2024,Q1,APAC,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,294319,297534,276092
+2024-01-01,2024,Q1,EMEA,Services,Not applicable,COGS,COGS - Delivery Labor,250053,255482,233179
+2024-01-01,2024,Q1,EMEA,Subscription,Not applicable,COGS,COGS - Hosting & Support,202854,221075,169649
+2024-01-01,2024,Q1,EMEA,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,329914,323354,318427
+2024-01-01,2024,Q1,LATAM,Services,Not applicable,COGS,COGS - Delivery Labor,62650,61638,59103
+2024-01-01,2024,Q1,LATAM,Subscription,Not applicable,COGS,COGS - Hosting & Support,48686,45839,42512
+2024-01-01,2024,Q1,LATAM,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,96519,93572,91684
+2024-01-01,2024,Q1,North America,Services,Not applicable,COGS,COGS - Delivery Labor,374937,379228,330284
+2024-01-01,2024,Q1,North America,Subscription,Not applicable,COGS,COGS - Hosting & Support,320690,333606,270784
+2024-01-01,2024,Q1,North America,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,529478,527738,501187
+2024-01-01,2024,Q1,APAC,Shared,Customer Success,Opex,Salaries & Benefits,59742,57862,49449
+2024-01-01,2024,Q1,APAC,Shared,Customer Success,Opex,Software & Tools,7594,7278,6518
+2024-01-01,2024,Q1,APAC,Shared,Customer Success,Opex,Travel,6014,5876,4955
+2024-01-01,2024,Q1,APAC,Shared,G&A,Opex,Contractors,12022,12160,10518
+2024-01-01,2024,Q1,APAC,Shared,G&A,Opex,Facilities,20593,19396,18039
+2024-01-01,2024,Q1,APAC,Shared,G&A,Opex,Salaries & Benefits,51364,49981,44625
+2024-01-01,2024,Q1,APAC,Shared,G&A,Opex,Software & Tools,9428,8853,8579
+2024-01-01,2024,Q1,APAC,Shared,Marketing,Opex,Contractors,6686,6446,5801
+2024-01-01,2024,Q1,APAC,Shared,Marketing,Opex,Marketing Programs,36685,36838,30808
+2024-01-01,2024,Q1,APAC,Shared,Marketing,Opex,Salaries & Benefits,33991,30887,29206
+2024-01-01,2024,Q1,APAC,Shared,Marketing,Opex,Software & Tools,6810,6637,5813
+2024-01-01,2024,Q1,APAC,Shared,R&D,Opex,Contractors,18018,16531,15030
+2024-01-01,2024,Q1,APAC,Shared,R&D,Opex,Salaries & Benefits,183827,168536,170664
+2024-01-01,2024,Q1,APAC,Shared,R&D,Opex,Software & Tools,22634,21165,19538
+2024-01-01,2024,Q1,APAC,Shared,Sales,Opex,Contractors,20151,20602,17471
+2024-01-01,2024,Q1,APAC,Shared,Sales,Opex,Salaries & Benefits,118553,108845,98790
+2024-01-01,2024,Q1,APAC,Shared,Sales,Opex,Software & Tools,10129,9709,8659
+2024-01-01,2024,Q1,APAC,Shared,Sales,Opex,Travel,16093,15849,13812
+2024-01-01,2024,Q1,EMEA,Shared,Customer Success,Opex,Salaries & Benefits,101556,94126,84029
+2024-01-01,2024,Q1,EMEA,Shared,Customer Success,Opex,Software & Tools,12574,12004,11046
+2024-01-01,2024,Q1,EMEA,Shared,Customer Success,Opex,Travel,10206,10217,8643
+2024-01-01,2024,Q1,EMEA,Shared,G&A,Opex,Contractors,20331,20030,17577
+2024-01-01,2024,Q1,EMEA,Shared,G&A,Opex,Facilities,34609,32911,29348
+2024-01-01,2024,Q1,EMEA,Shared,G&A,Opex,Salaries & Benefits,87650,80345,73555
+2024-01-01,2024,Q1,EMEA,Shared,G&A,Opex,Software & Tools,15679,16039,13743
+2024-01-01,2024,Q1,EMEA,Shared,Marketing,Opex,Contractors,11439,10945,9699
+2024-01-01,2024,Q1,EMEA,Shared,Marketing,Opex,Marketing Programs,62238,63878,55591
+2024-01-01,2024,Q1,EMEA,Shared,Marketing,Opex,Salaries & Benefits,57969,54412,48286
+2024-01-01,2024,Q1,EMEA,Shared,Marketing,Opex,Software & Tools,11234,10744,9801
+2024-01-01,2024,Q1,EMEA,Shared,R&D,Opex,Contractors,30821,28973,25432
+2024-01-01,2024,Q1,EMEA,Shared,R&D,Opex,Salaries & Benefits,305333,287151,270201
+2024-01-01,2024,Q1,EMEA,Shared,R&D,Opex,Software & Tools,38478,37075,33673
+2024-01-01,2024,Q1,EMEA,Shared,Sales,Opex,Contractors,34713,31948,28034
+2024-01-01,2024,Q1,EMEA,Shared,Sales,Opex,Salaries & Benefits,201253,182963,176456
+2024-01-01,2024,Q1,EMEA,Shared,Sales,Opex,Software & Tools,16786,16800,14750
+2024-01-01,2024,Q1,EMEA,Shared,Sales,Opex,Travel,26845,25693,23062
+2024-01-01,2024,Q1,LATAM,Shared,Customer Success,Opex,Salaries & Benefits,26277,24769,23485
+2024-01-01,2024,Q1,LATAM,Shared,Customer Success,Opex,Software & Tools,3292,3138,2772
+2024-01-01,2024,Q1,LATAM,Shared,Customer Success,Opex,Travel,2592,2411,2273
+2024-01-01,2024,Q1,LATAM,Shared,G&A,Opex,Contractors,5298,5397,4396
+2024-01-01,2024,Q1,LATAM,Shared,G&A,Opex,Facilities,9114,8922,8162
+2024-01-01,2024,Q1,LATAM,Shared,G&A,Opex,Salaries & Benefits,22936,22807,19212
+2024-01-01,2024,Q1,LATAM,Shared,G&A,Opex,Software & Tools,4068,3923,3521
+2024-01-01,2024,Q1,LATAM,Shared,Marketing,Opex,Contractors,2950,2973,2404
+2024-01-01,2024,Q1,LATAM,Shared,Marketing,Opex,Marketing Programs,16104,15739,14323
+2024-01-01,2024,Q1,LATAM,Shared,Marketing,Opex,Salaries & Benefits,14783,14028,12440
+2024-01-01,2024,Q1,LATAM,Shared,Marketing,Opex,Software & Tools,2879,2658,2498
+2024-01-01,2024,Q1,LATAM,Shared,R&D,Opex,Contractors,7802,7308,6503
+2024-01-01,2024,Q1,LATAM,Shared,R&D,Opex,Salaries & Benefits,80868,81249,68750
+2024-01-01,2024,Q1,LATAM,Shared,R&D,Opex,Software & Tools,9920,8779,8311
+2024-01-01,2024,Q1,LATAM,Shared,Sales,Opex,Contractors,8798,8530,7674
+2024-01-01,2024,Q1,LATAM,Shared,Sales,Opex,Salaries & Benefits,50648,47185,45285
+2024-01-01,2024,Q1,LATAM,Shared,Sales,Opex,Software & Tools,4449,4220,3775
+2024-01-01,2024,Q1,LATAM,Shared,Sales,Opex,Travel,7121,6855,5934
+2024-01-01,2024,Q1,North America,Shared,Customer Success,Opex,Salaries & Benefits,188513,180227,164734
+2024-01-01,2024,Q1,North America,Shared,Customer Success,Opex,Software & Tools,23103,23743,20303
+2024-01-01,2024,Q1,North America,Shared,Customer Success,Opex,Travel,18596,18233,16003
+2024-01-01,2024,Q1,North America,Shared,G&A,Opex,Contractors,38003,36121,31207
+2024-01-01,2024,Q1,North America,Shared,G&A,Opex,Facilities,64300,62073,57835
+2024-01-01,2024,Q1,North America,Shared,G&A,Opex,Salaries & Benefits,162036,156740,139672
+2024-01-01,2024,Q1,North America,Shared,G&A,Opex,Software & Tools,29267,28197,24920
+2024-01-01,2024,Q1,North America,Shared,Marketing,Opex,Contractors,21123,20945,17906
+2024-01-01,2024,Q1,North America,Shared,Marketing,Opex,Marketing Programs,116033,114018,98494
+2024-01-01,2024,Q1,North America,Shared,Marketing,Opex,Salaries & Benefits,106335,99786,92076
+2024-01-01,2024,Q1,North America,Shared,Marketing,Opex,Software & Tools,21045,21779,17490
+2024-01-01,2024,Q1,North America,Shared,R&D,Opex,Contractors,56440,50680,48590
+2024-01-01,2024,Q1,North America,Shared,R&D,Opex,Salaries & Benefits,590514,531287,506291
+2024-01-01,2024,Q1,North America,Shared,R&D,Opex,Software & Tools,69804,65144,59528
+2024-01-01,2024,Q1,North America,Shared,Sales,Opex,Contractors,62685,63224,53155
+2024-01-01,2024,Q1,North America,Shared,Sales,Opex,Salaries & Benefits,366706,342625,300110
+2024-01-01,2024,Q1,North America,Shared,Sales,Opex,Software & Tools,31128,28285,26903
+2024-01-01,2024,Q1,North America,Shared,Sales,Opex,Travel,50021,47124,42401
+2024-02-01,2024,Q1,APAC,Hardware,Not applicable,Revenue,Revenue - Hardware,437478,456914,421430
+2024-02-01,2024,Q1,APAC,Services,Not applicable,Revenue,Revenue - Services,259285,254695,239035
+2024-02-01,2024,Q1,APAC,Subscription,Not applicable,Revenue,Revenue - Subscription,698291,705796,569893
+2024-02-01,2024,Q1,EMEA,Hardware,Not applicable,Revenue,Revenue - Hardware,489675,489561,470546
+2024-02-01,2024,Q1,EMEA,Services,Not applicable,Revenue,Revenue - Services,418081,421848,374127
+2024-02-01,2024,Q1,EMEA,Subscription,Not applicable,Revenue,Revenue - Subscription,1146611,1291515,931934
+2024-02-01,2024,Q1,LATAM,Hardware,Not applicable,Revenue,Revenue - Hardware,146057,142173,139768
+2024-02-01,2024,Q1,LATAM,Services,Not applicable,Revenue,Revenue - Services,101642,101878,91104
+2024-02-01,2024,Q1,LATAM,Subscription,Not applicable,Revenue,Revenue - Subscription,283603,270669,225657
+2024-02-01,2024,Q1,North America,Hardware,Not applicable,Revenue,Revenue - Hardware,782355,754560,740493
+2024-02-01,2024,Q1,North America,Services,Not applicable,Revenue,Revenue - Services,624230,626886,554098
+2024-02-01,2024,Q1,North America,Subscription,Not applicable,Revenue,Revenue - Subscription,1805727,1955248,1476349
+2024-02-01,2024,Q1,APAC,Services,Not applicable,COGS,COGS - Delivery Labor,160756,154011,152477
+2024-02-01,2024,Q1,APAC,Subscription,Not applicable,COGS,COGS - Hosting & Support,125692,127737,100243
+2024-02-01,2024,Q1,APAC,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,297485,313313,285985
+2024-02-01,2024,Q1,EMEA,Services,Not applicable,COGS,COGS - Delivery Labor,259210,256303,231450
+2024-02-01,2024,Q1,EMEA,Subscription,Not applicable,COGS,COGS - Hosting & Support,206390,240512,172308
+2024-02-01,2024,Q1,EMEA,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,332979,337548,320679
+2024-02-01,2024,Q1,LATAM,Services,Not applicable,COGS,COGS - Delivery Labor,63018,63314,56987
+2024-02-01,2024,Q1,LATAM,Subscription,Not applicable,COGS,COGS - Hosting & Support,51049,47413,40288
+2024-02-01,2024,Q1,LATAM,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,99319,98548,97926
+2024-02-01,2024,Q1,North America,Services,Not applicable,COGS,COGS - Delivery Labor,387023,396345,351493
+2024-02-01,2024,Q1,North America,Subscription,Not applicable,COGS,COGS - Hosting & Support,325031,335891,257788
+2024-02-01,2024,Q1,North America,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,532001,499188,495533
+2024-02-01,2024,Q1,APAC,Shared,Customer Success,Opex,Salaries & Benefits,60345,57106,54801
+2024-02-01,2024,Q1,APAC,Shared,Customer Success,Opex,Software & Tools,7417,7299,6378
+2024-02-01,2024,Q1,APAC,Shared,Customer Success,Opex,Travel,6825,6350,5817
+2024-02-01,2024,Q1,APAC,Shared,G&A,Opex,Contractors,12280,11537,10514
+2024-02-01,2024,Q1,APAC,Shared,G&A,Opex,Facilities,20582,21226,17562
+2024-02-01,2024,Q1,APAC,Shared,G&A,Opex,Salaries & Benefits,51620,51031,43025
+2024-02-01,2024,Q1,APAC,Shared,G&A,Opex,Software & Tools,9436,9141,8547
+2024-02-01,2024,Q1,APAC,Shared,Marketing,Opex,Contractors,6825,6278,5952
+2024-02-01,2024,Q1,APAC,Shared,Marketing,Opex,Marketing Programs,37863,36097,32658
+2024-02-01,2024,Q1,APAC,Shared,Marketing,Opex,Salaries & Benefits,34510,33059,28370
+2024-02-01,2024,Q1,APAC,Shared,Marketing,Opex,Software & Tools,6818,6615,6017
+2024-02-01,2024,Q1,APAC,Shared,R&D,Opex,Contractors,18011,17249,15568
+2024-02-01,2024,Q1,APAC,Shared,R&D,Opex,Salaries & Benefits,184994,186166,163308
+2024-02-01,2024,Q1,APAC,Shared,R&D,Opex,Software & Tools,23225,21840,19486
+2024-02-01,2024,Q1,APAC,Shared,Sales,Opex,Contractors,20717,19820,17460
+2024-02-01,2024,Q1,APAC,Shared,Sales,Opex,Salaries & Benefits,119137,115718,106202
+2024-02-01,2024,Q1,APAC,Shared,Sales,Opex,Software & Tools,10205,9408,8718
+2024-02-01,2024,Q1,APAC,Shared,Sales,Opex,Travel,18410,17280,15932
+2024-02-01,2024,Q1,EMEA,Shared,Customer Success,Opex,Salaries & Benefits,103346,99135,89072
+2024-02-01,2024,Q1,EMEA,Shared,Customer Success,Opex,Software & Tools,12947,11595,10828
+2024-02-01,2024,Q1,EMEA,Shared,Customer Success,Opex,Travel,11597,10996,9990
+2024-02-01,2024,Q1,EMEA,Shared,G&A,Opex,Contractors,20756,19852,18327
+2024-02-01,2024,Q1,EMEA,Shared,G&A,Opex,Facilities,34890,35321,28735
+2024-02-01,2024,Q1,EMEA,Shared,G&A,Opex,Salaries & Benefits,88091,87433,75004
+2024-02-01,2024,Q1,EMEA,Shared,G&A,Opex,Software & Tools,15936,16027,13491
+2024-02-01,2024,Q1,EMEA,Shared,Marketing,Opex,Contractors,11327,10893,9670
+2024-02-01,2024,Q1,EMEA,Shared,Marketing,Opex,Marketing Programs,62633,59889,54952
+2024-02-01,2024,Q1,EMEA,Shared,Marketing,Opex,Salaries & Benefits,58613,56444,46435
+2024-02-01,2024,Q1,EMEA,Shared,Marketing,Opex,Software & Tools,11456,10885,9710
+2024-02-01,2024,Q1,EMEA,Shared,R&D,Opex,Contractors,30827,27874,25839
+2024-02-01,2024,Q1,EMEA,Shared,R&D,Opex,Salaries & Benefits,311170,307910,284224
+2024-02-01,2024,Q1,EMEA,Shared,R&D,Opex,Software & Tools,38257,35985,32277
+2024-02-01,2024,Q1,EMEA,Shared,Sales,Opex,Contractors,34501,33097,28529
+2024-02-01,2024,Q1,EMEA,Shared,Sales,Opex,Salaries & Benefits,202148,184267,176074
+2024-02-01,2024,Q1,EMEA,Shared,Sales,Opex,Software & Tools,17669,16046,14783
+2024-02-01,2024,Q1,EMEA,Shared,Sales,Opex,Travel,30792,31661,25784
+2024-02-01,2024,Q1,LATAM,Shared,Customer Success,Opex,Salaries & Benefits,26341,24951,22202
+2024-02-01,2024,Q1,LATAM,Shared,Customer Success,Opex,Software & Tools,3347,2925,2708
+2024-02-01,2024,Q1,LATAM,Shared,Customer Success,Opex,Travel,2998,2946,2563
+2024-02-01,2024,Q1,LATAM,Shared,G&A,Opex,Contractors,5331,5129,4606
+2024-02-01,2024,Q1,LATAM,Shared,G&A,Opex,Facilities,9088,8382,7715
+2024-02-01,2024,Q1,LATAM,Shared,G&A,Opex,Salaries & Benefits,22862,21248,20018
+2024-02-01,2024,Q1,LATAM,Shared,G&A,Opex,Software & Tools,4181,3891,3325
+2024-02-01,2024,Q1,LATAM,Shared,Marketing,Opex,Contractors,3022,2898,2531
+2024-02-01,2024,Q1,LATAM,Shared,Marketing,Opex,Marketing Programs,16485,15933,14107
+2024-02-01,2024,Q1,LATAM,Shared,Marketing,Opex,Salaries & Benefits,14911,14058,12622
+2024-02-01,2024,Q1,LATAM,Shared,Marketing,Opex,Software & Tools,2999,2878,2467
+2024-02-01,2024,Q1,LATAM,Shared,R&D,Opex,Contractors,7959,7541,6838
+2024-02-01,2024,Q1,LATAM,Shared,R&D,Opex,Salaries & Benefits,82309,81289,68942
+2024-02-01,2024,Q1,LATAM,Shared,R&D,Opex,Software & Tools,10088,9569,8809
+2024-02-01,2024,Q1,LATAM,Shared,Sales,Opex,Contractors,8924,8808,7616
+2024-02-01,2024,Q1,LATAM,Shared,Sales,Opex,Salaries & Benefits,51824,52165,44822
+2024-02-01,2024,Q1,LATAM,Shared,Sales,Opex,Software & Tools,4478,4054,3771
+2024-02-01,2024,Q1,LATAM,Shared,Sales,Opex,Travel,8064,7934,7002
+2024-02-01,2024,Q1,North America,Shared,Customer Success,Opex,Salaries & Benefits,193974,177632,160073
+2024-02-01,2024,Q1,North America,Shared,Customer Success,Opex,Software & Tools,23712,23345,19831
+2024-02-01,2024,Q1,North America,Shared,Customer Success,Opex,Travel,20852,21329,17194
+2024-02-01,2024,Q1,North America,Shared,G&A,Opex,Contractors,38794,37603,32688
+2024-02-01,2024,Q1,North America,Shared,G&A,Opex,Facilities,65565,65162,54108
+2024-02-01,2024,Q1,North America,Shared,G&A,Opex,Salaries & Benefits,163242,164410,140537
+2024-02-01,2024,Q1,North America,Shared,G&A,Opex,Software & Tools,30341,28614,25608
+2024-02-01,2024,Q1,North America,Shared,Marketing,Opex,Contractors,21271,20074,18651
+2024-02-01,2024,Q1,North America,Shared,Marketing,Opex,Marketing Programs,116193,113594,95916
+2024-02-01,2024,Q1,North America,Shared,Marketing,Opex,Salaries & Benefits,107102,99885,89801
+2024-02-01,2024,Q1,North America,Shared,Marketing,Opex,Software & Tools,21123,20884,18939
+2024-02-01,2024,Q1,North America,Shared,R&D,Opex,Contractors,57498,54758,47337
+2024-02-01,2024,Q1,North America,Shared,R&D,Opex,Salaries & Benefits,582748,573483,518658
+2024-02-01,2024,Q1,North America,Shared,R&D,Opex,Software & Tools,69355,66122,58030
+2024-02-01,2024,Q1,North America,Shared,Sales,Opex,Contractors,64302,63757,55576
+2024-02-01,2024,Q1,North America,Shared,Sales,Opex,Salaries & Benefits,373039,336082,308936
+2024-02-01,2024,Q1,North America,Shared,Sales,Opex,Software & Tools,31643,30309,28041
+2024-02-01,2024,Q1,North America,Shared,Sales,Opex,Travel,57944,58313,46394
+2024-03-01,2024,Q1,APAC,Hardware,Not applicable,Revenue,Revenue - Hardware,473881,481627,452218
+2024-03-01,2024,Q1,APAC,Services,Not applicable,Revenue,Revenue - Services,271329,264136,246523
+2024-03-01,2024,Q1,APAC,Subscription,Not applicable,Revenue,Revenue - Subscription,739170,742787,607047
+2024-03-01,2024,Q1,EMEA,Hardware,Not applicable,Revenue,Revenue - Hardware,529707,526627,475230
+2024-03-01,2024,Q1,EMEA,Services,Not applicable,Revenue,Revenue - Services,434846,425720,392408
+2024-03-01,2024,Q1,EMEA,Subscription,Not applicable,Revenue,Revenue - Subscription,1254409,1402515,1007892
+2024-03-01,2024,Q1,LATAM,Hardware,Not applicable,Revenue,Revenue - Hardware,154601,149842,148758
+2024-03-01,2024,Q1,LATAM,Services,Not applicable,Revenue,Revenue - Services,109756,106184,98039
+2024-03-01,2024,Q1,LATAM,Subscription,Not applicable,Revenue,Revenue - Subscription,311450,288878,251419
+2024-03-01,2024,Q1,North America,Hardware,Not applicable,Revenue,Revenue - Hardware,828728,837802,781095
+2024-03-01,2024,Q1,North America,Services,Not applicable,Revenue,Revenue - Services,650476,646518,586224
+2024-03-01,2024,Q1,North America,Subscription,Not applicable,Revenue,Revenue - Subscription,1995416,2074458,1644866
+2024-03-01,2024,Q1,APAC,Services,Not applicable,COGS,COGS - Delivery Labor,168224,162124,147785
+2024-03-01,2024,Q1,APAC,Subscription,Not applicable,COGS,COGS - Hosting & Support,133051,132415,112411
+2024-03-01,2024,Q1,APAC,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,322239,323245,303362
+2024-03-01,2024,Q1,EMEA,Services,Not applicable,COGS,COGS - Delivery Labor,269605,263758,236652
+2024-03-01,2024,Q1,EMEA,Subscription,Not applicable,COGS,COGS - Hosting & Support,225794,253741,186321
+2024-03-01,2024,Q1,EMEA,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,360201,358116,332676
+2024-03-01,2024,Q1,LATAM,Services,Not applicable,COGS,COGS - Delivery Labor,68049,65632,62552
+2024-03-01,2024,Q1,LATAM,Subscription,Not applicable,COGS,COGS - Hosting & Support,56061,51390,45213
+2024-03-01,2024,Q1,LATAM,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,105129,100269,101766
+2024-03-01,2024,Q1,North America,Services,Not applicable,COGS,COGS - Delivery Labor,403295,412356,367307
+2024-03-01,2024,Q1,North America,Subscription,Not applicable,COGS,COGS - Hosting & Support,359175,366510,304728
+2024-03-01,2024,Q1,North America,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,563535,584558,540070
+2024-03-01,2024,Q1,APAC,Shared,Customer Success,Opex,Salaries & Benefits,62223,53888,51366
+2024-03-01,2024,Q1,APAC,Shared,Customer Success,Opex,Software & Tools,7665,7821,6534
+2024-03-01,2024,Q1,APAC,Shared,Customer Success,Opex,Travel,7690,7429,6549
+2024-03-01,2024,Q1,APAC,Shared,G&A,Opex,Contractors,12333,11601,10807
+2024-03-01,2024,Q1,APAC,Shared,G&A,Opex,Facilities,21176,19905,17902
+2024-03-01,2024,Q1,APAC,Shared,G&A,Opex,Salaries & Benefits,52081,51594,46078
+2024-03-01,2024,Q1,APAC,Shared,G&A,Opex,Software & Tools,9722,9167,8042
+2024-03-01,2024,Q1,APAC,Shared,Marketing,Opex,Contractors,6791,6719,5644
+2024-03-01,2024,Q1,APAC,Shared,Marketing,Opex,Marketing Programs,37205,37358,33070
+2024-03-01,2024,Q1,APAC,Shared,Marketing,Opex,Salaries & Benefits,34787,32565,27692
+2024-03-01,2024,Q1,APAC,Shared,Marketing,Opex,Software & Tools,6896,6542,5966
+2024-03-01,2024,Q1,APAC,Shared,R&D,Opex,Contractors,18449,17957,16160
+2024-03-01,2024,Q1,APAC,Shared,R&D,Opex,Salaries & Benefits,187023,180007,159246
+2024-03-01,2024,Q1,APAC,Shared,R&D,Opex,Software & Tools,22913,22131,19179
+2024-03-01,2024,Q1,APAC,Shared,Sales,Opex,Contractors,20715,20679,18064
+2024-03-01,2024,Q1,APAC,Shared,Sales,Opex,Salaries & Benefits,122329,114801,110001
+2024-03-01,2024,Q1,APAC,Shared,Sales,Opex,Software & Tools,10423,9524,8677
+2024-03-01,2024,Q1,APAC,Shared,Sales,Opex,Travel,20643,19068,17696
+2024-03-01,2024,Q1,EMEA,Shared,Customer Success,Opex,Salaries & Benefits,102289,100997,83238
+2024-03-01,2024,Q1,EMEA,Shared,Customer Success,Opex,Software & Tools,12659,12009,10582
+2024-03-01,2024,Q1,EMEA,Shared,Customer Success,Opex,Travel,12995,12478,10783
+2024-03-01,2024,Q1,EMEA,Shared,G&A,Opex,Contractors,20555,20498,18103
+2024-03-01,2024,Q1,EMEA,Shared,G&A,Opex,Facilities,35755,31601,30109
+2024-03-01,2024,Q1,EMEA,Shared,G&A,Opex,Salaries & Benefits,88790,82570,72140
+2024-03-01,2024,Q1,EMEA,Shared,G&A,Opex,Software & Tools,16494,15634,14044
+2024-03-01,2024,Q1,EMEA,Shared,Marketing,Opex,Contractors,11419,10906,9596
+2024-03-01,2024,Q1,EMEA,Shared,Marketing,Opex,Marketing Programs,64582,61321,55813
+2024-03-01,2024,Q1,EMEA,Shared,Marketing,Opex,Salaries & Benefits,57883,57678,49473
+2024-03-01,2024,Q1,EMEA,Shared,Marketing,Opex,Software & Tools,11558,10683,9918
+2024-03-01,2024,Q1,EMEA,Shared,R&D,Opex,Contractors,31290,28241,25814
+2024-03-01,2024,Q1,EMEA,Shared,R&D,Opex,Salaries & Benefits,317861,299591,265435
+2024-03-01,2024,Q1,EMEA,Shared,R&D,Opex,Software & Tools,38328,36552,32065
+2024-03-01,2024,Q1,EMEA,Shared,Sales,Opex,Contractors,34753,34755,28941
+2024-03-01,2024,Q1,EMEA,Shared,Sales,Opex,Salaries & Benefits,204088,198787,173393
+2024-03-01,2024,Q1,EMEA,Shared,Sales,Opex,Software & Tools,17743,17358,14827
+2024-03-01,2024,Q1,EMEA,Shared,Sales,Opex,Travel,34945,31732,29796
+2024-03-01,2024,Q1,LATAM,Shared,Customer Success,Opex,Salaries & Benefits,26376,25598,21971
+2024-03-01,2024,Q1,LATAM,Shared,Customer Success,Opex,Software & Tools,3327,3233,2818
+2024-03-01,2024,Q1,LATAM,Shared,Customer Success,Opex,Travel,3365,3123,2899
+2024-03-01,2024,Q1,LATAM,Shared,G&A,Opex,Contractors,5384,5444,4419
+2024-03-01,2024,Q1,LATAM,Shared,G&A,Opex,Facilities,9250,9192,8039
+2024-03-01,2024,Q1,LATAM,Shared,G&A,Opex,Salaries & Benefits,22976,22499,20060
+2024-03-01,2024,Q1,LATAM,Shared,G&A,Opex,Software & Tools,4124,3953,3567
+2024-03-01,2024,Q1,LATAM,Shared,Marketing,Opex,Contractors,2972,2978,2607
+2024-03-01,2024,Q1,LATAM,Shared,Marketing,Opex,Marketing Programs,16345,16349,13781
+2024-03-01,2024,Q1,LATAM,Shared,Marketing,Opex,Salaries & Benefits,15279,14282,13120
+2024-03-01,2024,Q1,LATAM,Shared,Marketing,Opex,Software & Tools,3071,2786,2585
+2024-03-01,2024,Q1,LATAM,Shared,R&D,Opex,Contractors,7932,7713,6647
+2024-03-01,2024,Q1,LATAM,Shared,R&D,Opex,Salaries & Benefits,82169,78394,70130
+2024-03-01,2024,Q1,LATAM,Shared,R&D,Opex,Software & Tools,10098,9469,8712
+2024-03-01,2024,Q1,LATAM,Shared,Sales,Opex,Contractors,8991,8868,7357
+2024-03-01,2024,Q1,LATAM,Shared,Sales,Opex,Salaries & Benefits,51700,48763,44561
+2024-03-01,2024,Q1,LATAM,Shared,Sales,Opex,Software & Tools,4519,4350,3911
+2024-03-01,2024,Q1,LATAM,Shared,Sales,Opex,Travel,9109,8917,7734
+2024-03-01,2024,Q1,North America,Shared,Customer Success,Opex,Salaries & Benefits,189838,193768,164675
+2024-03-01,2024,Q1,North America,Shared,Customer Success,Opex,Software & Tools,23778,23113,19798
+2024-03-01,2024,Q1,North America,Shared,Customer Success,Opex,Travel,23658,22987,20955
+2024-03-01,2024,Q1,North America,Shared,G&A,Opex,Contractors,38905,39028,32409
+2024-03-01,2024,Q1,North America,Shared,G&A,Opex,Facilities,65884,64310,58840
+2024-03-01,2024,Q1,North America,Shared,G&A,Opex,Salaries & Benefits,162632,161826,144903
+2024-03-01,2024,Q1,North America,Shared,G&A,Opex,Software & Tools,29382,28319,26009
+2024-03-01,2024,Q1,North America,Shared,Marketing,Opex,Contractors,21685,19694,18987
+2024-03-01,2024,Q1,North America,Shared,Marketing,Opex,Marketing Programs,119027,109600,100687
+2024-03-01,2024,Q1,North America,Shared,Marketing,Opex,Salaries & Benefits,107687,106544,90678
+2024-03-01,2024,Q1,North America,Shared,Marketing,Opex,Software & Tools,21136,21323,17904
+2024-03-01,2024,Q1,North America,Shared,R&D,Opex,Contractors,58734,55127,46883
+2024-03-01,2024,Q1,North America,Shared,R&D,Opex,Salaries & Benefits,596798,578886,477079
+2024-03-01,2024,Q1,North America,Shared,R&D,Opex,Software & Tools,70581,66138,62358
+2024-03-01,2024,Q1,North America,Shared,Sales,Opex,Contractors,63451,60697,59733
+2024-03-01,2024,Q1,North America,Shared,Sales,Opex,Salaries & Benefits,379407,359357,327253
+2024-03-01,2024,Q1,North America,Shared,Sales,Opex,Software & Tools,31822,30874,26397
+2024-03-01,2024,Q1,North America,Shared,Sales,Opex,Travel,63505,63421,57441
+2024-04-01,2024,Q2,APAC,Hardware,Not applicable,Revenue,Revenue - Hardware,474425,501515,436570
+2024-04-01,2024,Q2,APAC,Services,Not applicable,Revenue,Revenue - Services,275188,271036,245796
+2024-04-01,2024,Q2,APAC,Subscription,Not applicable,Revenue,Revenue - Subscription,756153,763514,624729
+2024-04-01,2024,Q2,EMEA,Hardware,Not applicable,Revenue,Revenue - Hardware,521267,523084,491960
+2024-04-01,2024,Q2,EMEA,Services,Not applicable,Revenue,Revenue - Services,437360,430989,407649
+2024-04-01,2024,Q2,EMEA,Subscription,Not applicable,Revenue,Revenue - Subscription,1282419,1448771,1065116
+2024-04-01,2024,Q2,LATAM,Hardware,Not applicable,Revenue,Revenue - Hardware,156338,147802,145703
+2024-04-01,2024,Q2,LATAM,Services,Not applicable,Revenue,Revenue - Services,108341,107239,100655
+2024-04-01,2024,Q2,LATAM,Subscription,Not applicable,Revenue,Revenue - Subscription,309077,298976,253444
+2024-04-01,2024,Q2,North America,Hardware,Not applicable,Revenue,Revenue - Hardware,846867,821435,790596
+2024-04-01,2024,Q2,North America,Services,Not applicable,Revenue,Revenue - Services,651867,642663,596552
+2024-04-01,2024,Q2,North America,Subscription,Not applicable,Revenue,Revenue - Subscription,2004404,2060318,1684049
+2024-04-01,2024,Q2,APAC,Services,Not applicable,COGS,COGS - Delivery Labor,170617,164530,149281
+2024-04-01,2024,Q2,APAC,Subscription,Not applicable,COGS,COGS - Hosting & Support,136108,134238,107691
+2024-04-01,2024,Q2,APAC,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,322609,336172,291646
+2024-04-01,2024,Q2,EMEA,Services,Not applicable,COGS,COGS - Delivery Labor,271163,265846,248991
+2024-04-01,2024,Q2,EMEA,Subscription,Not applicable,COGS,COGS - Hosting & Support,230835,260842,192499
+2024-04-01,2024,Q2,EMEA,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,354462,338262,325047
+2024-04-01,2024,Q2,LATAM,Services,Not applicable,COGS,COGS - Delivery Labor,67171,65881,63819
+2024-04-01,2024,Q2,LATAM,Subscription,Not applicable,COGS,COGS - Hosting & Support,55634,54116,44700
+2024-04-01,2024,Q2,LATAM,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,106310,99047,97833
+2024-04-01,2024,Q2,North America,Services,Not applicable,COGS,COGS - Delivery Labor,404158,409316,355950
+2024-04-01,2024,Q2,North America,Subscription,Not applicable,COGS,COGS - Hosting & Support,360793,372953,307781
+2024-04-01,2024,Q2,North America,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,575870,575192,534684
+2024-04-01,2024,Q2,APAC,Shared,Customer Success,Opex,Salaries & Benefits,63508,60495,51165
+2024-04-01,2024,Q2,APAC,Shared,Customer Success,Opex,Software & Tools,7788,7216,6839
+2024-04-01,2024,Q2,APAC,Shared,Customer Success,Opex,Travel,7837,7639,6707
+2024-04-01,2024,Q2,APAC,Shared,G&A,Opex,Contractors,12602,11989,11097
+2024-04-01,2024,Q2,APAC,Shared,G&A,Opex,Facilities,21201,21108,17561
+2024-04-01,2024,Q2,APAC,Shared,G&A,Opex,Salaries & Benefits,53135,53254,44609
+2024-04-01,2024,Q2,APAC,Shared,G&A,Opex,Software & Tools,9776,9451,8279
+2024-04-01,2024,Q2,APAC,Shared,Marketing,Opex,Contractors,7049,6307,6302
+2024-04-01,2024,Q2,APAC,Shared,Marketing,Opex,Marketing Programs,38491,37199,32813
+2024-04-01,2024,Q2,APAC,Shared,Marketing,Opex,Salaries & Benefits,34743,33641,30929
+2024-04-01,2024,Q2,APAC,Shared,Marketing,Opex,Software & Tools,6898,6772,5875
+2024-04-01,2024,Q2,APAC,Shared,R&D,Opex,Contractors,18886,17195,14985
+2024-04-01,2024,Q2,APAC,Shared,R&D,Opex,Salaries & Benefits,189662,180059,165898
+2024-04-01,2024,Q2,APAC,Shared,R&D,Opex,Software & Tools,23175,21325,19692
+2024-04-01,2024,Q2,APAC,Shared,Sales,Opex,Contractors,20968,20282,17833
+2024-04-01,2024,Q2,APAC,Shared,Sales,Opex,Salaries & Benefits,121310,118816,102006
+2024-04-01,2024,Q2,APAC,Shared,Sales,Opex,Software & Tools,10346,10064,8851
+2024-04-01,2024,Q2,APAC,Shared,Sales,Opex,Travel,20982,18496,17017
+2024-04-01,2024,Q2,EMEA,Shared,Customer Success,Opex,Salaries & Benefits,101510,104048,89075
+2024-04-01,2024,Q2,EMEA,Shared,Customer Success,Opex,Software & Tools,12829,12262,10856
+2024-04-01,2024,Q2,EMEA,Shared,Customer Success,Opex,Travel,12997,12507,10652
+2024-04-01,2024,Q2,EMEA,Shared,G&A,Opex,Contractors,21164,20302,19764
+2024-04-01,2024,Q2,EMEA,Shared,G&A,Opex,Facilities,35802,33983,31122
+2024-04-01,2024,Q2,EMEA,Shared,G&A,Opex,Salaries & Benefits,90347,89531,77660
+2024-04-01,2024,Q2,EMEA,Shared,G&A,Opex,Software & Tools,16200,14805,13743
+2024-04-01,2024,Q2,EMEA,Shared,Marketing,Opex,Contractors,11805,11488,9700
+2024-04-01,2024,Q2,EMEA,Shared,Marketing,Opex,Marketing Programs,65038,62311,55154
+2024-04-01,2024,Q2,EMEA,Shared,Marketing,Opex,Salaries & Benefits,59354,57341,49258
+2024-04-01,2024,Q2,EMEA,Shared,Marketing,Opex,Software & Tools,11824,11570,10249
+2024-04-01,2024,Q2,EMEA,Shared,R&D,Opex,Contractors,31769,29759,27601
+2024-04-01,2024,Q2,EMEA,Shared,R&D,Opex,Salaries & Benefits,321223,304298,278342
+2024-04-01,2024,Q2,EMEA,Shared,R&D,Opex,Software & Tools,38508,37863,32346
+2024-04-01,2024,Q2,EMEA,Shared,Sales,Opex,Contractors,34717,34811,29317
+2024-04-01,2024,Q2,EMEA,Shared,Sales,Opex,Salaries & Benefits,205978,206211,176186
+2024-04-01,2024,Q2,EMEA,Shared,Sales,Opex,Software & Tools,17643,16928,14708
+2024-04-01,2024,Q2,EMEA,Shared,Sales,Opex,Travel,35284,32813,29454
+2024-04-01,2024,Q2,LATAM,Shared,Customer Success,Opex,Salaries & Benefits,27345,26234,22668
+2024-04-01,2024,Q2,LATAM,Shared,Customer Success,Opex,Software & Tools,3419,3181,2933
+2024-04-01,2024,Q2,LATAM,Shared,Customer Success,Opex,Travel,3330,3055,2876
+2024-04-01,2024,Q2,LATAM,Shared,G&A,Opex,Contractors,5598,5267,4668
+2024-04-01,2024,Q2,LATAM,Shared,G&A,Opex,Facilities,9284,8985,7883
+2024-04-01,2024,Q2,LATAM,Shared,G&A,Opex,Salaries & Benefits,23202,22459,19457
+2024-04-01,2024,Q2,LATAM,Shared,G&A,Opex,Software & Tools,4225,4122,3576
+2024-04-01,2024,Q2,LATAM,Shared,Marketing,Opex,Contractors,3069,2854,2570
+2024-04-01,2024,Q2,LATAM,Shared,Marketing,Opex,Marketing Programs,16927,16069,14360
+2024-04-01,2024,Q2,LATAM,Shared,Marketing,Opex,Salaries & Benefits,15177,14789,13171
+2024-04-01,2024,Q2,LATAM,Shared,Marketing,Opex,Software & Tools,3052,2861,2594
+2024-04-01,2024,Q2,LATAM,Shared,R&D,Opex,Contractors,8058,8164,6827
+2024-04-01,2024,Q2,LATAM,Shared,R&D,Opex,Salaries & Benefits,83877,80522,70422
+2024-04-01,2024,Q2,LATAM,Shared,R&D,Opex,Software & Tools,10060,9574,8797
+2024-04-01,2024,Q2,LATAM,Shared,Sales,Opex,Contractors,8981,8953,7646
+2024-04-01,2024,Q2,LATAM,Shared,Sales,Opex,Salaries & Benefits,53122,50909,41688
+2024-04-01,2024,Q2,LATAM,Shared,Sales,Opex,Software & Tools,4475,4129,4007
+2024-04-01,2024,Q2,LATAM,Shared,Sales,Opex,Travel,8963,9183,7601
+2024-04-01,2024,Q2,North America,Shared,Customer Success,Opex,Salaries & Benefits,191875,188612,169234
+2024-04-01,2024,Q2,North America,Shared,Customer Success,Opex,Software & Tools,24221,24338,22372
+2024-04-01,2024,Q2,North America,Shared,Customer Success,Opex,Travel,24249,23323,21236
+2024-04-01,2024,Q2,North America,Shared,G&A,Opex,Contractors,39298,37513,32650
+2024-04-01,2024,Q2,North America,Shared,G&A,Opex,Facilities,66758,64455,56406
+2024-04-01,2024,Q2,North America,Shared,G&A,Opex,Salaries & Benefits,166541,165052,145459
+2024-04-01,2024,Q2,North America,Shared,G&A,Opex,Software & Tools,30307,25203,26707
+2024-04-01,2024,Q2,North America,Shared,Marketing,Opex,Contractors,21769,21386,18371
+2024-04-01,2024,Q2,North America,Shared,Marketing,Opex,Marketing Programs,120838,116615,103093
+2024-04-01,2024,Q2,North America,Shared,Marketing,Opex,Salaries & Benefits,106665,98479,91045
+2024-04-01,2024,Q2,North America,Shared,Marketing,Opex,Software & Tools,21961,20603,19191
+2024-04-01,2024,Q2,North America,Shared,R&D,Opex,Contractors,58187,55112,50025
+2024-04-01,2024,Q2,North America,Shared,R&D,Opex,Salaries & Benefits,597877,558079,506316
+2024-04-01,2024,Q2,North America,Shared,R&D,Opex,Software & Tools,71983,70329,65139
+2024-04-01,2024,Q2,North America,Shared,Sales,Opex,Contractors,64645,60666,54608
+2024-04-01,2024,Q2,North America,Shared,Sales,Opex,Salaries & Benefits,376544,379232,300392
+2024-04-01,2024,Q2,North America,Shared,Sales,Opex,Software & Tools,32723,31772,27209
+2024-04-01,2024,Q2,North America,Shared,Sales,Opex,Travel,64902,62883,58010
+2024-05-01,2024,Q2,APAC,Hardware,Not applicable,Revenue,Revenue - Hardware,496879,489902,456701
+2024-05-01,2024,Q2,APAC,Services,Not applicable,Revenue,Revenue - Services,275229,283894,255239
+2024-05-01,2024,Q2,APAC,Subscription,Not applicable,Revenue,Revenue - Subscription,780494,800545,634643
+2024-05-01,2024,Q2,EMEA,Hardware,Not applicable,Revenue,Revenue - Hardware,543887,505186,492854
+2024-05-01,2024,Q2,EMEA,Services,Not applicable,Revenue,Revenue - Services,447841,457188,413737
+2024-05-01,2024,Q2,EMEA,Subscription,Not applicable,Revenue,Revenue - Subscription,1347177,1454211,1117151
+2024-05-01,2024,Q2,LATAM,Hardware,Not applicable,Revenue,Revenue - Hardware,162276,156680,150861
+2024-05-01,2024,Q2,LATAM,Services,Not applicable,Revenue,Revenue - Services,111205,109432,102628
+2024-05-01,2024,Q2,LATAM,Subscription,Not applicable,Revenue,Revenue - Subscription,316009,305588,257386
+2024-05-01,2024,Q2,North America,Hardware,Not applicable,Revenue,Revenue - Hardware,847037,846079,831258
+2024-05-01,2024,Q2,North America,Services,Not applicable,Revenue,Revenue - Services,673826,664002,628448
+2024-05-01,2024,Q2,North America,Subscription,Not applicable,Revenue,Revenue - Subscription,2087709,2198003,1653290
+2024-05-01,2024,Q2,APAC,Services,Not applicable,COGS,COGS - Delivery Labor,170642,176198,157382
+2024-05-01,2024,Q2,APAC,Subscription,Not applicable,COGS,COGS - Hosting & Support,140489,138732,114302
+2024-05-01,2024,Q2,APAC,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,337878,348335,312404
+2024-05-01,2024,Q2,EMEA,Services,Not applicable,COGS,COGS - Delivery Labor,277662,288697,256695
+2024-05-01,2024,Q2,EMEA,Subscription,Not applicable,COGS,COGS - Hosting & Support,242492,256033,202684
+2024-05-01,2024,Q2,EMEA,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,369843,335371,332706
+2024-05-01,2024,Q2,LATAM,Services,Not applicable,COGS,COGS - Delivery Labor,68947,66973,63553
+2024-05-01,2024,Q2,LATAM,Subscription,Not applicable,COGS,COGS - Hosting & Support,56882,55803,46388
+2024-05-01,2024,Q2,LATAM,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,110347,108193,102507
+2024-05-01,2024,Q2,North America,Services,Not applicable,COGS,COGS - Delivery Labor,417772,409064,382881
+2024-05-01,2024,Q2,North America,Subscription,Not applicable,COGS,COGS - Hosting & Support,375788,386619,290929
+2024-05-01,2024,Q2,North America,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,575985,562075,562537
+2024-05-01,2024,Q2,APAC,Shared,Customer Success,Opex,Salaries & Benefits,62411,60158,51511
+2024-05-01,2024,Q2,APAC,Shared,Customer Success,Opex,Software & Tools,7797,7330,6557
+2024-05-01,2024,Q2,APAC,Shared,Customer Success,Opex,Travel,7713,7369,6674
+2024-05-01,2024,Q2,APAC,Shared,G&A,Opex,Contractors,12684,12335,11031
+2024-05-01,2024,Q2,APAC,Shared,G&A,Opex,Facilities,21276,20734,18029
+2024-05-01,2024,Q2,APAC,Shared,G&A,Opex,Salaries & Benefits,54084,54548,46896
+2024-05-01,2024,Q2,APAC,Shared,G&A,Opex,Software & Tools,9864,10095,8311
+2024-05-01,2024,Q2,APAC,Shared,Marketing,Opex,Contractors,7090,6441,6249
+2024-05-01,2024,Q2,APAC,Shared,Marketing,Opex,Marketing Programs,38054,36354,31990
+2024-05-01,2024,Q2,APAC,Shared,Marketing,Opex,Salaries & Benefits,34806,32764,31029
+2024-05-01,2024,Q2,APAC,Shared,Marketing,Opex,Software & Tools,6978,6620,5977
+2024-05-01,2024,Q2,APAC,Shared,R&D,Opex,Contractors,18923,18323,16717
+2024-05-01,2024,Q2,APAC,Shared,R&D,Opex,Salaries & Benefits,189553,186810,162855
+2024-05-01,2024,Q2,APAC,Shared,R&D,Opex,Software & Tools,23379,22402,19403
+2024-05-01,2024,Q2,APAC,Shared,Sales,Opex,Contractors,21158,21620,17826
+2024-05-01,2024,Q2,APAC,Shared,Sales,Opex,Salaries & Benefits,122438,123398,104562
+2024-05-01,2024,Q2,APAC,Shared,Sales,Opex,Software & Tools,10692,10285,8886
+2024-05-01,2024,Q2,APAC,Shared,Sales,Opex,Travel,20972,21057,18092
+2024-05-01,2024,Q2,EMEA,Shared,Customer Success,Opex,Salaries & Benefits,104500,104335,90277
+2024-05-01,2024,Q2,EMEA,Shared,Customer Success,Opex,Software & Tools,13036,13120,10559
+2024-05-01,2024,Q2,EMEA,Shared,Customer Success,Opex,Travel,13366,12846,11066
+2024-05-01,2024,Q2,EMEA,Shared,G&A,Opex,Contractors,21754,21181,18670
+2024-05-01,2024,Q2,EMEA,Shared,G&A,Opex,Facilities,36039,32607,31074
+2024-05-01,2024,Q2,EMEA,Shared,G&A,Opex,Salaries & Benefits,91386,90619,76025
+2024-05-01,2024,Q2,EMEA,Shared,G&A,Opex,Software & Tools,16651,16114,13931
+2024-05-01,2024,Q2,EMEA,Shared,Marketing,Opex,Contractors,11823,10762,9840
+2024-05-01,2024,Q2,EMEA,Shared,Marketing,Opex,Marketing Programs,64663,63128,53472
+2024-05-01,2024,Q2,EMEA,Shared,Marketing,Opex,Salaries & Benefits,59353,56688,50945
+2024-05-01,2024,Q2,EMEA,Shared,Marketing,Opex,Software & Tools,11889,11629,9647
+2024-05-01,2024,Q2,EMEA,Shared,R&D,Opex,Contractors,31963,29968,27209
+2024-05-01,2024,Q2,EMEA,Shared,R&D,Opex,Salaries & Benefits,324859,300197,267758
+2024-05-01,2024,Q2,EMEA,Shared,R&D,Opex,Software & Tools,40183,37230,33953
+2024-05-01,2024,Q2,EMEA,Shared,Sales,Opex,Contractors,35339,32569,30792
+2024-05-01,2024,Q2,EMEA,Shared,Sales,Opex,Salaries & Benefits,201487,197556,183517
+2024-05-01,2024,Q2,EMEA,Shared,Sales,Opex,Software & Tools,17656,17050,15300
+2024-05-01,2024,Q2,EMEA,Shared,Sales,Opex,Travel,35132,33899,31171
+2024-05-01,2024,Q2,LATAM,Shared,Customer Success,Opex,Salaries & Benefits,27113,26170,23495
+2024-05-01,2024,Q2,LATAM,Shared,Customer Success,Opex,Software & Tools,3421,3115,2965
+2024-05-01,2024,Q2,LATAM,Shared,Customer Success,Opex,Travel,3389,3369,2978
+2024-05-01,2024,Q2,LATAM,Shared,G&A,Opex,Contractors,5584,4907,4730
+2024-05-01,2024,Q2,LATAM,Shared,G&A,Opex,Facilities,9252,9228,8227
+2024-05-01,2024,Q2,LATAM,Shared,G&A,Opex,Salaries & Benefits,23591,22180,20180
+2024-05-01,2024,Q2,LATAM,Shared,G&A,Opex,Software & Tools,4299,4222,3799
+2024-05-01,2024,Q2,LATAM,Shared,Marketing,Opex,Contractors,3084,2941,2636
+2024-05-01,2024,Q2,LATAM,Shared,Marketing,Opex,Marketing Programs,17065,16071,13815
+2024-05-01,2024,Q2,LATAM,Shared,Marketing,Opex,Salaries & Benefits,15444,13988,13728
+2024-05-01,2024,Q2,LATAM,Shared,Marketing,Opex,Software & Tools,3024,3080,2625
+2024-05-01,2024,Q2,LATAM,Shared,R&D,Opex,Contractors,8299,7754,6976
+2024-05-01,2024,Q2,LATAM,Shared,R&D,Opex,Salaries & Benefits,83053,78423,72183
+2024-05-01,2024,Q2,LATAM,Shared,R&D,Opex,Software & Tools,10343,9641,9037
+2024-05-01,2024,Q2,LATAM,Shared,Sales,Opex,Contractors,9215,8343,8132
+2024-05-01,2024,Q2,LATAM,Shared,Sales,Opex,Salaries & Benefits,54359,53570,45306
+2024-05-01,2024,Q2,LATAM,Shared,Sales,Opex,Software & Tools,4609,4455,3966
+2024-05-01,2024,Q2,LATAM,Shared,Sales,Opex,Travel,9061,8675,7928
+2024-05-01,2024,Q2,North America,Shared,Customer Success,Opex,Salaries & Benefits,194109,191880,167784
+2024-05-01,2024,Q2,North America,Shared,Customer Success,Opex,Software & Tools,24479,22756,21565
+2024-05-01,2024,Q2,North America,Shared,Customer Success,Opex,Travel,24211,23474,21496
+2024-05-01,2024,Q2,North America,Shared,G&A,Opex,Contractors,38987,39722,33756
+2024-05-01,2024,Q2,North America,Shared,G&A,Opex,Facilities,67164,65366,57333
+2024-05-01,2024,Q2,North America,Shared,G&A,Opex,Salaries & Benefits,168015,161816,143890
+2024-05-01,2024,Q2,North America,Shared,G&A,Opex,Software & Tools,31072,27559,26541
+2024-05-01,2024,Q2,North America,Shared,Marketing,Opex,Contractors,22013,21477,19242
+2024-05-01,2024,Q2,North America,Shared,Marketing,Opex,Marketing Programs,120613,113178,103450
+2024-05-01,2024,Q2,North America,Shared,Marketing,Opex,Salaries & Benefits,108312,105043,90116
+2024-05-01,2024,Q2,North America,Shared,Marketing,Opex,Software & Tools,22115,21354,18637
+2024-05-01,2024,Q2,North America,Shared,R&D,Opex,Contractors,59777,57978,48859
+2024-05-01,2024,Q2,North America,Shared,R&D,Opex,Salaries & Benefits,597204,544843,503077
+2024-05-01,2024,Q2,North America,Shared,R&D,Opex,Software & Tools,73654,67142,63639
+2024-05-01,2024,Q2,North America,Shared,Sales,Opex,Contractors,65051,63956,55687
+2024-05-01,2024,Q2,North America,Shared,Sales,Opex,Salaries & Benefits,382802,356287,300472
+2024-05-01,2024,Q2,North America,Shared,Sales,Opex,Software & Tools,33005,33158,28367
+2024-05-01,2024,Q2,North America,Shared,Sales,Opex,Travel,66028,61299,52808
+2024-06-01,2024,Q2,APAC,Hardware,Not applicable,Revenue,Revenue - Hardware,500085,484543,483724
+2024-06-01,2024,Q2,APAC,Services,Not applicable,Revenue,Revenue - Services,286615,297052,264886
+2024-06-01,2024,Q2,APAC,Subscription,Not applicable,Revenue,Revenue - Subscription,809513,830691,666775
+2024-06-01,2024,Q2,EMEA,Hardware,Not applicable,Revenue,Revenue - Hardware,541800,545498,511479
+2024-06-01,2024,Q2,EMEA,Services,Not applicable,Revenue,Revenue - Services,459159,460429,434726
+2024-06-01,2024,Q2,EMEA,Subscription,Not applicable,Revenue,Revenue - Subscription,1393724,1557522,1164511
+2024-06-01,2024,Q2,LATAM,Hardware,Not applicable,Revenue,Revenue - Hardware,163951,165097,155661
+2024-06-01,2024,Q2,LATAM,Services,Not applicable,Revenue,Revenue - Services,115462,112171,103616
+2024-06-01,2024,Q2,LATAM,Subscription,Not applicable,Revenue,Revenue - Subscription,329558,312473,261103
+2024-06-01,2024,Q2,North America,Hardware,Not applicable,Revenue,Revenue - Hardware,855405,849248,784489
+2024-06-01,2024,Q2,North America,Services,Not applicable,Revenue,Revenue - Services,699071,686040,634644
+2024-06-01,2024,Q2,North America,Subscription,Not applicable,Revenue,Revenue - Subscription,2160351,2226526,1743311
+2024-06-01,2024,Q2,APAC,Services,Not applicable,COGS,COGS - Delivery Labor,177701,182932,166265
+2024-06-01,2024,Q2,APAC,Subscription,Not applicable,COGS,COGS - Hosting & Support,145712,149617,119737
+2024-06-01,2024,Q2,APAC,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,340058,335333,325715
+2024-06-01,2024,Q2,EMEA,Services,Not applicable,COGS,COGS - Delivery Labor,284679,283851,268958
+2024-06-01,2024,Q2,EMEA,Subscription,Not applicable,COGS,COGS - Hosting & Support,250870,280692,204151
+2024-06-01,2024,Q2,EMEA,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,368424,369050,337321
+2024-06-01,2024,Q2,LATAM,Services,Not applicable,COGS,COGS - Delivery Labor,71587,68055,64826
+2024-06-01,2024,Q2,LATAM,Subscription,Not applicable,COGS,COGS - Hosting & Support,59320,54117,45157
+2024-06-01,2024,Q2,LATAM,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,111487,116172,104829
+2024-06-01,2024,Q2,North America,Services,Not applicable,COGS,COGS - Delivery Labor,433424,426359,388982
+2024-06-01,2024,Q2,North America,Subscription,Not applicable,COGS,COGS - Hosting & Support,388863,404364,314162
+2024-06-01,2024,Q2,North America,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,581675,578667,534295
+2024-06-01,2024,Q2,APAC,Shared,Customer Success,Opex,Salaries & Benefits,64222,61343,55178
+2024-06-01,2024,Q2,APAC,Shared,Customer Success,Opex,Software & Tools,7911,7332,6827
+2024-06-01,2024,Q2,APAC,Shared,Customer Success,Opex,Travel,7112,6724,6014
+2024-06-01,2024,Q2,APAC,Shared,G&A,Opex,Contractors,13075,12103,10663
+2024-06-01,2024,Q2,APAC,Shared,G&A,Opex,Facilities,22034,21065,18775
+2024-06-01,2024,Q2,APAC,Shared,G&A,Opex,Salaries & Benefits,53659,50981,45268
+2024-06-01,2024,Q2,APAC,Shared,G&A,Opex,Software & Tools,9865,9523,8488
+2024-06-01,2024,Q2,APAC,Shared,Marketing,Opex,Contractors,7172,6934,5999
+2024-06-01,2024,Q2,APAC,Shared,Marketing,Opex,Marketing Programs,39289,35979,33860
+2024-06-01,2024,Q2,APAC,Shared,Marketing,Opex,Salaries & Benefits,35766,32746,30091
+2024-06-01,2024,Q2,APAC,Shared,Marketing,Opex,Software & Tools,7164,6838,5834
+2024-06-01,2024,Q2,APAC,Shared,R&D,Opex,Contractors,18947,17934,15729
+2024-06-01,2024,Q2,APAC,Shared,R&D,Opex,Salaries & Benefits,193054,190705,156601
+2024-06-01,2024,Q2,APAC,Shared,R&D,Opex,Software & Tools,23606,22780,19837
+2024-06-01,2024,Q2,APAC,Shared,Sales,Opex,Contractors,21373,21237,18014
+2024-06-01,2024,Q2,APAC,Shared,Sales,Opex,Salaries & Benefits,127008,119703,105579
+2024-06-01,2024,Q2,APAC,Shared,Sales,Opex,Software & Tools,10713,9995,8723
+2024-06-01,2024,Q2,APAC,Shared,Sales,Opex,Travel,19281,18199,16103
+2024-06-01,2024,Q2,EMEA,Shared,Customer Success,Opex,Salaries & Benefits,105684,103424,88962
+2024-06-01,2024,Q2,EMEA,Shared,Customer Success,Opex,Software & Tools,13327,12406,11488
+2024-06-01,2024,Q2,EMEA,Shared,Customer Success,Opex,Travel,12003,11540,10637
+2024-06-01,2024,Q2,EMEA,Shared,G&A,Opex,Contractors,21738,22388,17252
+2024-06-01,2024,Q2,EMEA,Shared,G&A,Opex,Facilities,36670,34843,32079
+2024-06-01,2024,Q2,EMEA,Shared,G&A,Opex,Salaries & Benefits,92012,90463,74190
+2024-06-01,2024,Q2,EMEA,Shared,G&A,Opex,Software & Tools,16462,16097,14197
+2024-06-01,2024,Q2,EMEA,Shared,Marketing,Opex,Contractors,12020,11796,10064
+2024-06-01,2024,Q2,EMEA,Shared,Marketing,Opex,Marketing Programs,66909,64794,58236
+2024-06-01,2024,Q2,EMEA,Shared,Marketing,Opex,Salaries & Benefits,59341,54757,52681
+2024-06-01,2024,Q2,EMEA,Shared,Marketing,Opex,Software & Tools,11973,11471,9900
+2024-06-01,2024,Q2,EMEA,Shared,R&D,Opex,Contractors,31711,30257,27951
+2024-06-01,2024,Q2,EMEA,Shared,R&D,Opex,Salaries & Benefits,335827,327391,282813
+2024-06-01,2024,Q2,EMEA,Shared,R&D,Opex,Software & Tools,40031,38079,34355
+2024-06-01,2024,Q2,EMEA,Shared,Sales,Opex,Contractors,35896,35742,29963
+2024-06-01,2024,Q2,EMEA,Shared,Sales,Opex,Salaries & Benefits,205837,202019,177894
+2024-06-01,2024,Q2,EMEA,Shared,Sales,Opex,Software & Tools,17982,17500,14589
+2024-06-01,2024,Q2,EMEA,Shared,Sales,Opex,Travel,32377,30484,27098
+2024-06-01,2024,Q2,LATAM,Shared,Customer Success,Opex,Salaries & Benefits,27787,26454,23798
+2024-06-01,2024,Q2,LATAM,Shared,Customer Success,Opex,Software & Tools,3399,3358,3111
+2024-06-01,2024,Q2,LATAM,Shared,Customer Success,Opex,Travel,3085,3037,2737
+2024-06-01,2024,Q2,LATAM,Shared,G&A,Opex,Contractors,5601,5629,4811
+2024-06-01,2024,Q2,LATAM,Shared,G&A,Opex,Facilities,9384,8549,8088
+2024-06-01,2024,Q2,LATAM,Shared,G&A,Opex,Salaries & Benefits,24095,24500,19417
+2024-06-01,2024,Q2,LATAM,Shared,G&A,Opex,Software & Tools,4335,4141,3838
+2024-06-01,2024,Q2,LATAM,Shared,Marketing,Opex,Contractors,3096,2926,2681
+2024-06-01,2024,Q2,LATAM,Shared,Marketing,Opex,Marketing Programs,16961,17224,14716
+2024-06-01,2024,Q2,LATAM,Shared,Marketing,Opex,Salaries & Benefits,15710,14823,13423
+2024-06-01,2024,Q2,LATAM,Shared,Marketing,Opex,Software & Tools,3167,2982,2594
+2024-06-01,2024,Q2,LATAM,Shared,R&D,Opex,Contractors,8272,7553,7115
+2024-06-01,2024,Q2,LATAM,Shared,R&D,Opex,Salaries & Benefits,84687,79679,77049
+2024-06-01,2024,Q2,LATAM,Shared,R&D,Opex,Software & Tools,10279,10167,8634
+2024-06-01,2024,Q2,LATAM,Shared,Sales,Opex,Contractors,9157,9036,8114
+2024-06-01,2024,Q2,LATAM,Shared,Sales,Opex,Salaries & Benefits,53157,53195,46113
+2024-06-01,2024,Q2,LATAM,Shared,Sales,Opex,Software & Tools,4687,4602,3918
+2024-06-01,2024,Q2,LATAM,Shared,Sales,Opex,Travel,8357,7934,7317
+2024-06-01,2024,Q2,North America,Shared,Customer Success,Opex,Salaries & Benefits,197493,189250,170126
+2024-06-01,2024,Q2,North America,Shared,Customer Success,Opex,Software & Tools,24264,24824,21688
+2024-06-01,2024,Q2,North America,Shared,Customer Success,Opex,Travel,22110,21068,18908
+2024-06-01,2024,Q2,North America,Shared,G&A,Opex,Contractors,40440,37772,33364
+2024-06-01,2024,Q2,North America,Shared,G&A,Opex,Facilities,67578,68473,57295
+2024-06-01,2024,Q2,North America,Shared,G&A,Opex,Salaries & Benefits,169219,159577,135764
+2024-06-01,2024,Q2,North America,Shared,G&A,Opex,Software & Tools,29938,30441,27473
+2024-06-01,2024,Q2,North America,Shared,Marketing,Opex,Contractors,22021,21150,18955
+2024-06-01,2024,Q2,North America,Shared,Marketing,Opex,Marketing Programs,123472,116827,103825
+2024-06-01,2024,Q2,North America,Shared,Marketing,Opex,Salaries & Benefits,110072,104112,91217
+2024-06-01,2024,Q2,North America,Shared,Marketing,Opex,Software & Tools,21811,21390,18695
+2024-06-01,2024,Q2,North America,Shared,R&D,Opex,Contractors,59461,55136,51692
+2024-06-01,2024,Q2,North America,Shared,R&D,Opex,Salaries & Benefits,613206,570418,530465
+2024-06-01,2024,Q2,North America,Shared,R&D,Opex,Software & Tools,72705,76273,62623
+2024-06-01,2024,Q2,North America,Shared,Sales,Opex,Contractors,66830,64927,56843
+2024-06-01,2024,Q2,North America,Shared,Sales,Opex,Salaries & Benefits,385359,377577,339059
+2024-06-01,2024,Q2,North America,Shared,Sales,Opex,Software & Tools,33237,33063,27468
+2024-06-01,2024,Q2,North America,Shared,Sales,Opex,Travel,58925,58495,51385
+2024-07-01,2024,Q3,APAC,Hardware,Not applicable,Revenue,Revenue - Hardware,483200,503538,447336
+2024-07-01,2024,Q3,APAC,Services,Not applicable,Revenue,Revenue - Services,280000,276816,256197
+2024-07-01,2024,Q3,APAC,Subscription,Not applicable,Revenue,Revenue - Subscription,786936,816005,658231
+2024-07-01,2024,Q3,EMEA,Hardware,Not applicable,Revenue,Revenue - Hardware,531571,523772,513623
+2024-07-01,2024,Q3,EMEA,Services,Not applicable,Revenue,Revenue - Services,443729,449413,409970
+2024-07-01,2024,Q3,EMEA,Subscription,Not applicable,Revenue,Revenue - Subscription,1363407,1530692,1120483
+2024-07-01,2024,Q3,LATAM,Hardware,Not applicable,Revenue,Revenue - Hardware,156906,156012,152021
+2024-07-01,2024,Q3,LATAM,Services,Not applicable,Revenue,Revenue - Services,111846,106854,100639
+2024-07-01,2024,Q3,LATAM,Subscription,Not applicable,Revenue,Revenue - Subscription,313972,310497,261812
+2024-07-01,2024,Q3,North America,Hardware,Not applicable,Revenue,Revenue - Hardware,859170,831232,793909
+2024-07-01,2024,Q3,North America,Services,Not applicable,Revenue,Revenue - Services,663428,702888,610766
+2024-07-01,2024,Q3,North America,Subscription,Not applicable,Revenue,Revenue - Subscription,2126035,2263744,1758613
+2024-07-01,2024,Q3,APAC,Services,Not applicable,COGS,COGS - Delivery Labor,173600,172792,159846
+2024-07-01,2024,Q3,APAC,Subscription,Not applicable,COGS,COGS - Hosting & Support,141649,150448,112148
+2024-07-01,2024,Q3,APAC,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,328576,341132,299847
+2024-07-01,2024,Q3,EMEA,Services,Not applicable,COGS,COGS - Delivery Labor,275112,279879,257317
+2024-07-01,2024,Q3,EMEA,Subscription,Not applicable,COGS,COGS - Hosting & Support,245413,275243,201365
+2024-07-01,2024,Q3,EMEA,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,361468,349148,343251
+2024-07-01,2024,Q3,LATAM,Services,Not applicable,COGS,COGS - Delivery Labor,69345,68164,62299
+2024-07-01,2024,Q3,LATAM,Subscription,Not applicable,COGS,COGS - Hosting & Support,56515,55876,46918
+2024-07-01,2024,Q3,LATAM,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,106696,108208,103576
+2024-07-01,2024,Q3,North America,Services,Not applicable,COGS,COGS - Delivery Labor,411325,434342,392929
+2024-07-01,2024,Q3,North America,Subscription,Not applicable,COGS,COGS - Hosting & Support,382686,411946,315362
+2024-07-01,2024,Q3,North America,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,584235,578054,535957
+2024-07-01,2024,Q3,APAC,Shared,Customer Success,Opex,Salaries & Benefits,64194,59960,53470
+2024-07-01,2024,Q3,APAC,Shared,Customer Success,Opex,Software & Tools,7970,7258,7038
+2024-07-01,2024,Q3,APAC,Shared,Customer Success,Opex,Travel,5507,5093,4622
+2024-07-01,2024,Q3,APAC,Shared,G&A,Opex,Contractors,12913,12741,11555
+2024-07-01,2024,Q3,APAC,Shared,G&A,Opex,Facilities,22052,20324,19044
+2024-07-01,2024,Q3,APAC,Shared,G&A,Opex,Salaries & Benefits,53447,52303,46350
+2024-07-01,2024,Q3,APAC,Shared,G&A,Opex,Software & Tools,9892,9489,8826
+2024-07-01,2024,Q3,APAC,Shared,Marketing,Opex,Contractors,7209,6448,5874
+2024-07-01,2024,Q3,APAC,Shared,Marketing,Opex,Marketing Programs,39125,37488,32639
+2024-07-01,2024,Q3,APAC,Shared,Marketing,Opex,Salaries & Benefits,36122,33826,29042
+2024-07-01,2024,Q3,APAC,Shared,Marketing,Opex,Software & Tools,7223,6774,5956
+2024-07-01,2024,Q3,APAC,Shared,R&D,Opex,Contractors,19060,17249,16319
+2024-07-01,2024,Q3,APAC,Shared,R&D,Opex,Salaries & Benefits,197010,187954,168645
+2024-07-01,2024,Q3,APAC,Shared,R&D,Opex,Software & Tools,23861,23241,20925
+2024-07-01,2024,Q3,APAC,Shared,Sales,Opex,Contractors,21499,19192,18971
+2024-07-01,2024,Q3,APAC,Shared,Sales,Opex,Salaries & Benefits,125843,124055,112732
+2024-07-01,2024,Q3,APAC,Shared,Sales,Opex,Software & Tools,10782,10182,9013
+2024-07-01,2024,Q3,APAC,Shared,Sales,Opex,Travel,15158,14268,12884
+2024-07-01,2024,Q3,EMEA,Shared,Customer Success,Opex,Salaries & Benefits,109226,104462,96616
+2024-07-01,2024,Q3,EMEA,Shared,Customer Success,Opex,Software & Tools,13282,12902,10936
+2024-07-01,2024,Q3,EMEA,Shared,Customer Success,Opex,Travel,9406,9046,7800
+2024-07-01,2024,Q3,EMEA,Shared,G&A,Opex,Contractors,21580,21170,18978
+2024-07-01,2024,Q3,EMEA,Shared,G&A,Opex,Facilities,36404,35764,30613
+2024-07-01,2024,Q3,EMEA,Shared,G&A,Opex,Salaries & Benefits,91248,91326,78206
+2024-07-01,2024,Q3,EMEA,Shared,G&A,Opex,Software & Tools,16866,16229,14766
+2024-07-01,2024,Q3,EMEA,Shared,Marketing,Opex,Contractors,12219,11098,10097
+2024-07-01,2024,Q3,EMEA,Shared,Marketing,Opex,Marketing Programs,67002,62667,57238
+2024-07-01,2024,Q3,EMEA,Shared,Marketing,Opex,Salaries & Benefits,60840,58970,52541
+2024-07-01,2024,Q3,EMEA,Shared,Marketing,Opex,Software & Tools,12324,11046,10888
+2024-07-01,2024,Q3,EMEA,Shared,R&D,Opex,Contractors,32355,32081,26855
+2024-07-01,2024,Q3,EMEA,Shared,R&D,Opex,Salaries & Benefits,330221,299309,288102
+2024-07-01,2024,Q3,EMEA,Shared,R&D,Opex,Software & Tools,40618,39136,35161
+2024-07-01,2024,Q3,EMEA,Shared,Sales,Opex,Contractors,36244,35586,29991
+2024-07-01,2024,Q3,EMEA,Shared,Sales,Opex,Salaries & Benefits,209304,205518,187329
+2024-07-01,2024,Q3,EMEA,Shared,Sales,Opex,Software & Tools,17844,17957,15371
+2024-07-01,2024,Q3,EMEA,Shared,Sales,Opex,Travel,25332,23878,21492
+2024-07-01,2024,Q3,LATAM,Shared,Customer Success,Opex,Salaries & Benefits,27868,27431,24548
+2024-07-01,2024,Q3,LATAM,Shared,Customer Success,Opex,Software & Tools,3493,3300,3007
+2024-07-01,2024,Q3,LATAM,Shared,Customer Success,Opex,Travel,2393,2353,2039
+2024-07-01,2024,Q3,LATAM,Shared,G&A,Opex,Contractors,5596,5645,4970
+2024-07-01,2024,Q3,LATAM,Shared,G&A,Opex,Facilities,9717,9673,8140
+2024-07-01,2024,Q3,LATAM,Shared,G&A,Opex,Salaries & Benefits,23630,22492,20709
+2024-07-01,2024,Q3,LATAM,Shared,G&A,Opex,Software & Tools,4401,4268,3828
+2024-07-01,2024,Q3,LATAM,Shared,Marketing,Opex,Contractors,3168,2945,2804
+2024-07-01,2024,Q3,LATAM,Shared,Marketing,Opex,Marketing Programs,17184,16632,14326
+2024-07-01,2024,Q3,LATAM,Shared,Marketing,Opex,Salaries & Benefits,15566,14400,13775
+2024-07-01,2024,Q3,LATAM,Shared,Marketing,Opex,Software & Tools,3133,3012,2758
+2024-07-01,2024,Q3,LATAM,Shared,R&D,Opex,Contractors,8348,8218,7439
+2024-07-01,2024,Q3,LATAM,Shared,R&D,Opex,Salaries & Benefits,85928,83820,76257
+2024-07-01,2024,Q3,LATAM,Shared,R&D,Opex,Software & Tools,10487,10273,8649
+2024-07-01,2024,Q3,LATAM,Shared,Sales,Opex,Contractors,9296,8923,7811
+2024-07-01,2024,Q3,LATAM,Shared,Sales,Opex,Salaries & Benefits,55030,54303,47593
+2024-07-01,2024,Q3,LATAM,Shared,Sales,Opex,Software & Tools,4690,4236,4071
+2024-07-01,2024,Q3,LATAM,Shared,Sales,Opex,Travel,6514,6178,5854
+2024-07-01,2024,Q3,North America,Shared,Customer Success,Opex,Salaries & Benefits,199496,191723,172040
+2024-07-01,2024,Q3,North America,Shared,Customer Success,Opex,Software & Tools,24220,23679,21358
+2024-07-01,2024,Q3,North America,Shared,Customer Success,Opex,Travel,17422,16219,14894
+2024-07-01,2024,Q3,North America,Shared,G&A,Opex,Contractors,40920,40034,33852
+2024-07-01,2024,Q3,North America,Shared,G&A,Opex,Facilities,67596,63302,63131
+2024-07-01,2024,Q3,North America,Shared,G&A,Opex,Salaries & Benefits,173502,166958,140764
+2024-07-01,2024,Q3,North America,Shared,G&A,Opex,Software & Tools,30369,30304,26531
+2024-07-01,2024,Q3,North America,Shared,Marketing,Opex,Contractors,22384,20313,19118
+2024-07-01,2024,Q3,North America,Shared,Marketing,Opex,Marketing Programs,122549,119132,102285
+2024-07-01,2024,Q3,North America,Shared,Marketing,Opex,Salaries & Benefits,113440,109791,94274
+2024-07-01,2024,Q3,North America,Shared,Marketing,Opex,Software & Tools,22124,21943,19726
+2024-07-01,2024,Q3,North America,Shared,R&D,Opex,Contractors,59208,57903,52906
+2024-07-01,2024,Q3,North America,Shared,R&D,Opex,Salaries & Benefits,610420,594300,527724
+2024-07-01,2024,Q3,North America,Shared,R&D,Opex,Software & Tools,73857,69528,60644
+2024-07-01,2024,Q3,North America,Shared,Sales,Opex,Contractors,66925,68702,58359
+2024-07-01,2024,Q3,North America,Shared,Sales,Opex,Salaries & Benefits,399053,374492,340051
+2024-07-01,2024,Q3,North America,Shared,Sales,Opex,Software & Tools,33110,31993,29748
+2024-07-01,2024,Q3,North America,Shared,Sales,Opex,Travel,46655,43672,41359
+2024-08-01,2024,Q3,APAC,Hardware,Not applicable,Revenue,Revenue - Hardware,478481,481356,444716
+2024-08-01,2024,Q3,APAC,Services,Not applicable,Revenue,Revenue - Services,277180,276603,249188
+2024-08-01,2024,Q3,APAC,Subscription,Not applicable,Revenue,Revenue - Subscription,802595,809821,650993
+2024-08-01,2024,Q3,EMEA,Hardware,Not applicable,Revenue,Revenue - Hardware,526845,524055,501758
+2024-08-01,2024,Q3,EMEA,Services,Not applicable,Revenue,Revenue - Services,444309,446966,397559
+2024-08-01,2024,Q3,EMEA,Subscription,Not applicable,Revenue,Revenue - Subscription,1377780,1549177,1158589
+2024-08-01,2024,Q3,LATAM,Hardware,Not applicable,Revenue,Revenue - Hardware,157461,156543,147462
+2024-08-01,2024,Q3,LATAM,Services,Not applicable,Revenue,Revenue - Services,111021,108640,97715
+2024-08-01,2024,Q3,LATAM,Subscription,Not applicable,Revenue,Revenue - Subscription,318534,294989,259099
+2024-08-01,2024,Q3,North America,Hardware,Not applicable,Revenue,Revenue - Hardware,861689,853226,795504
+2024-08-01,2024,Q3,North America,Services,Not applicable,Revenue,Revenue - Services,676727,661597,598647
+2024-08-01,2024,Q3,North America,Subscription,Not applicable,Revenue,Revenue - Subscription,2169808,2243755,1759753
+2024-08-01,2024,Q3,APAC,Services,Not applicable,COGS,COGS - Delivery Labor,171851,172899,156400
+2024-08-01,2024,Q3,APAC,Subscription,Not applicable,COGS,COGS - Hosting & Support,144467,146922,120838
+2024-08-01,2024,Q3,APAC,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,325367,309963,294073
+2024-08-01,2024,Q3,EMEA,Services,Not applicable,COGS,COGS - Delivery Labor,275472,271578,241352
+2024-08-01,2024,Q3,EMEA,Subscription,Not applicable,COGS,COGS - Hosting & Support,248000,288877,212276
+2024-08-01,2024,Q3,EMEA,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,358255,373872,353491
+2024-08-01,2024,Q3,LATAM,Services,Not applicable,COGS,COGS - Delivery Labor,68833,67091,59233
+2024-08-01,2024,Q3,LATAM,Subscription,Not applicable,COGS,COGS - Hosting & Support,57336,52988,46612
+2024-08-01,2024,Q3,LATAM,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,107073,108143,99377
+2024-08-01,2024,Q3,North America,Services,Not applicable,COGS,COGS - Delivery Labor,419571,408798,374233
+2024-08-01,2024,Q3,North America,Subscription,Not applicable,COGS,COGS - Hosting & Support,390566,406123,317757
+2024-08-01,2024,Q3,North America,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,585949,584279,530247
+2024-08-01,2024,Q3,APAC,Shared,Customer Success,Opex,Salaries & Benefits,63197,58951,53192
+2024-08-01,2024,Q3,APAC,Shared,Customer Success,Opex,Software & Tools,8064,7958,6851
+2024-08-01,2024,Q3,APAC,Shared,Customer Success,Opex,Travel,5546,5250,4769
+2024-08-01,2024,Q3,APAC,Shared,G&A,Opex,Contractors,13217,12247,11396
+2024-08-01,2024,Q3,APAC,Shared,G&A,Opex,Facilities,21874,20413,18324
+2024-08-01,2024,Q3,APAC,Shared,G&A,Opex,Salaries & Benefits,55716,53719,46403
+2024-08-01,2024,Q3,APAC,Shared,G&A,Opex,Software & Tools,9932,9515,8181
+2024-08-01,2024,Q3,APAC,Shared,Marketing,Opex,Contractors,7319,6963,6134
+2024-08-01,2024,Q3,APAC,Shared,Marketing,Opex,Marketing Programs,39238,37329,32577
+2024-08-01,2024,Q3,APAC,Shared,Marketing,Opex,Salaries & Benefits,35513,34085,30514
+2024-08-01,2024,Q3,APAC,Shared,Marketing,Opex,Software & Tools,7311,6847,5915
+2024-08-01,2024,Q3,APAC,Shared,R&D,Opex,Contractors,19283,18287,17022
+2024-08-01,2024,Q3,APAC,Shared,R&D,Opex,Salaries & Benefits,199642,192750,174720
+2024-08-01,2024,Q3,APAC,Shared,R&D,Opex,Software & Tools,24262,23457,20251
+2024-08-01,2024,Q3,APAC,Shared,Sales,Opex,Contractors,21229,21797,18814
+2024-08-01,2024,Q3,APAC,Shared,Sales,Opex,Salaries & Benefits,125567,123457,105722
+2024-08-01,2024,Q3,APAC,Shared,Sales,Opex,Software & Tools,10772,10244,9511
+2024-08-01,2024,Q3,APAC,Shared,Sales,Opex,Travel,15047,14742,13356
+2024-08-01,2024,Q3,EMEA,Shared,Customer Success,Opex,Salaries & Benefits,109415,100444,93917
+2024-08-01,2024,Q3,EMEA,Shared,Customer Success,Opex,Software & Tools,13692,13294,11881
+2024-08-01,2024,Q3,EMEA,Shared,Customer Success,Opex,Travel,9447,9045,7773
+2024-08-01,2024,Q3,EMEA,Shared,G&A,Opex,Contractors,22322,20594,18093
+2024-08-01,2024,Q3,EMEA,Shared,G&A,Opex,Facilities,37392,34392,33384
+2024-08-01,2024,Q3,EMEA,Shared,G&A,Opex,Salaries & Benefits,93124,89594,76741
+2024-08-01,2024,Q3,EMEA,Shared,G&A,Opex,Software & Tools,17109,14777,14128
+2024-08-01,2024,Q3,EMEA,Shared,Marketing,Opex,Contractors,12299,12332,10031
+2024-08-01,2024,Q3,EMEA,Shared,Marketing,Opex,Marketing Programs,66615,62166,57053
+2024-08-01,2024,Q3,EMEA,Shared,Marketing,Opex,Salaries & Benefits,60867,60101,52743
+2024-08-01,2024,Q3,EMEA,Shared,Marketing,Opex,Software & Tools,12101,12088,11201
+2024-08-01,2024,Q3,EMEA,Shared,R&D,Opex,Contractors,32153,30297,27636
+2024-08-01,2024,Q3,EMEA,Shared,R&D,Opex,Salaries & Benefits,338091,313366,273546
+2024-08-01,2024,Q3,EMEA,Shared,R&D,Opex,Software & Tools,40563,37537,34471
+2024-08-01,2024,Q3,EMEA,Shared,Sales,Opex,Contractors,37016,33979,29030
+2024-08-01,2024,Q3,EMEA,Shared,Sales,Opex,Salaries & Benefits,212283,214607,177360
+2024-08-01,2024,Q3,EMEA,Shared,Sales,Opex,Software & Tools,18186,17466,15803
+2024-08-01,2024,Q3,EMEA,Shared,Sales,Opex,Travel,25707,24594,22203
+2024-08-01,2024,Q3,LATAM,Shared,Customer Success,Opex,Salaries & Benefits,27634,27280,23663
+2024-08-01,2024,Q3,LATAM,Shared,Customer Success,Opex,Software & Tools,3463,3376,3076
+2024-08-01,2024,Q3,LATAM,Shared,Customer Success,Opex,Travel,2452,2508,2072
+2024-08-01,2024,Q3,LATAM,Shared,G&A,Opex,Contractors,5665,5529,4840
+2024-08-01,2024,Q3,LATAM,Shared,G&A,Opex,Facilities,9864,9290,8343
+2024-08-01,2024,Q3,LATAM,Shared,G&A,Opex,Salaries & Benefits,24511,22410,20954
+2024-08-01,2024,Q3,LATAM,Shared,G&A,Opex,Software & Tools,4361,4194,3589
+2024-08-01,2024,Q3,LATAM,Shared,Marketing,Opex,Contractors,3143,2936,2748
+2024-08-01,2024,Q3,LATAM,Shared,Marketing,Opex,Marketing Programs,17472,17554,14373
+2024-08-01,2024,Q3,LATAM,Shared,Marketing,Opex,Salaries & Benefits,15553,15113,13566
+2024-08-01,2024,Q3,LATAM,Shared,Marketing,Opex,Software & Tools,3170,3073,2654
+2024-08-01,2024,Q3,LATAM,Shared,R&D,Opex,Contractors,8429,7907,7042
+2024-08-01,2024,Q3,LATAM,Shared,R&D,Opex,Salaries & Benefits,86267,82791,73543
+2024-08-01,2024,Q3,LATAM,Shared,R&D,Opex,Software & Tools,10661,10055,8982
+2024-08-01,2024,Q3,LATAM,Shared,Sales,Opex,Contractors,9437,9295,8061
+2024-08-01,2024,Q3,LATAM,Shared,Sales,Opex,Salaries & Benefits,56522,51744,45629
+2024-08-01,2024,Q3,LATAM,Shared,Sales,Opex,Software & Tools,4807,4655,4146
+2024-08-01,2024,Q3,LATAM,Shared,Sales,Opex,Travel,6675,6489,5710
+2024-08-01,2024,Q3,North America,Shared,Customer Success,Opex,Salaries & Benefits,204434,187206,168243
+2024-08-01,2024,Q3,North America,Shared,Customer Success,Opex,Software & Tools,25069,24680,21863
+2024-08-01,2024,Q3,North America,Shared,Customer Success,Opex,Travel,17418,16803,15371
+2024-08-01,2024,Q3,North America,Shared,G&A,Opex,Contractors,41145,38924,35063
+2024-08-01,2024,Q3,North America,Shared,G&A,Opex,Facilities,69032,68232,57274
+2024-08-01,2024,Q3,North America,Shared,G&A,Opex,Salaries & Benefits,171784,167591,147287
+2024-08-01,2024,Q3,North America,Shared,G&A,Opex,Software & Tools,31525,30733,27729
+2024-08-01,2024,Q3,North America,Shared,Marketing,Opex,Contractors,22629,21562,19068
+2024-08-01,2024,Q3,North America,Shared,Marketing,Opex,Marketing Programs,124991,121479,104952
+2024-08-01,2024,Q3,North America,Shared,Marketing,Opex,Salaries & Benefits,112558,107317,96539
+2024-08-01,2024,Q3,North America,Shared,Marketing,Opex,Software & Tools,22785,22315,19490
+2024-08-01,2024,Q3,North America,Shared,R&D,Opex,Contractors,59078,58543,48931
+2024-08-01,2024,Q3,North America,Shared,R&D,Opex,Salaries & Benefits,612704,613150,517559
+2024-08-01,2024,Q3,North America,Shared,R&D,Opex,Software & Tools,76406,77754,61440
+2024-08-01,2024,Q3,North America,Shared,Sales,Opex,Contractors,66584,63276,58302
+2024-08-01,2024,Q3,North America,Shared,Sales,Opex,Salaries & Benefits,389899,394145,341533
+2024-08-01,2024,Q3,North America,Shared,Sales,Opex,Software & Tools,34096,32810,30127
+2024-08-01,2024,Q3,North America,Shared,Sales,Opex,Travel,47367,44870,37905
+2024-09-01,2024,Q3,APAC,Hardware,Not applicable,Revenue,Revenue - Hardware,516163,520067,484955
+2024-09-01,2024,Q3,APAC,Services,Not applicable,Revenue,Revenue - Services,302037,287104,273125
+2024-09-01,2024,Q3,APAC,Subscription,Not applicable,Revenue,Revenue - Subscription,856507,869693,714553
+2024-09-01,2024,Q3,EMEA,Hardware,Not applicable,Revenue,Revenue - Hardware,555017,572021,520808
+2024-09-01,2024,Q3,EMEA,Services,Not applicable,Revenue,Revenue - Services,479492,483219,424274
+2024-09-01,2024,Q3,EMEA,Subscription,Not applicable,Revenue,Revenue - Subscription,1515689,1700209,1259339
+2024-09-01,2024,Q3,LATAM,Hardware,Not applicable,Revenue,Revenue - Hardware,169727,169854,160109
+2024-09-01,2024,Q3,LATAM,Services,Not applicable,Revenue,Revenue - Services,116077,115097,106822
+2024-09-01,2024,Q3,LATAM,Subscription,Not applicable,Revenue,Revenue - Subscription,343659,320560,282717
+2024-09-01,2024,Q3,North America,Hardware,Not applicable,Revenue,Revenue - Hardware,892182,896907,850109
+2024-09-01,2024,Q3,North America,Services,Not applicable,Revenue,Revenue - Services,715869,732042,632400
+2024-09-01,2024,Q3,North America,Subscription,Not applicable,Revenue,Revenue - Subscription,2335662,2423630,1917463
+2024-09-01,2024,Q3,APAC,Services,Not applicable,COGS,COGS - Delivery Labor,187263,170500,168103
+2024-09-01,2024,Q3,APAC,Subscription,Not applicable,COGS,COGS - Hosting & Support,154171,153014,127643
+2024-09-01,2024,Q3,APAC,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,350991,340840,314931
+2024-09-01,2024,Q3,EMEA,Services,Not applicable,COGS,COGS - Delivery Labor,297285,306215,260881
+2024-09-01,2024,Q3,EMEA,Subscription,Not applicable,COGS,COGS - Hosting & Support,272824,306108,227809
+2024-09-01,2024,Q3,EMEA,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,377412,385771,351574
+2024-09-01,2024,Q3,LATAM,Services,Not applicable,COGS,COGS - Delivery Labor,71968,71033,64120
+2024-09-01,2024,Q3,LATAM,Subscription,Not applicable,COGS,COGS - Hosting & Support,61859,57961,51854
+2024-09-01,2024,Q3,LATAM,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,115414,115386,108623
+2024-09-01,2024,Q3,North America,Services,Not applicable,COGS,COGS - Delivery Labor,443839,451758,392682
+2024-09-01,2024,Q3,North America,Subscription,Not applicable,COGS,COGS - Hosting & Support,420419,443039,350714
+2024-09-01,2024,Q3,North America,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,606684,615390,578110
+2024-09-01,2024,Q3,APAC,Shared,Customer Success,Opex,Salaries & Benefits,64207,63061,53951
+2024-09-01,2024,Q3,APAC,Shared,Customer Success,Opex,Software & Tools,8189,7853,6860
+2024-09-01,2024,Q3,APAC,Shared,Customer Success,Opex,Travel,9616,9478,8218
+2024-09-01,2024,Q3,APAC,Shared,G&A,Opex,Contractors,13441,12591,11625
+2024-09-01,2024,Q3,APAC,Shared,G&A,Opex,Facilities,22399,21527,19513
+2024-09-01,2024,Q3,APAC,Shared,G&A,Opex,Salaries & Benefits,56165,54853,46787
+2024-09-01,2024,Q3,APAC,Shared,G&A,Opex,Software & Tools,10332,9918,8648
+2024-09-01,2024,Q3,APAC,Shared,Marketing,Opex,Contractors,7374,7234,6144
+2024-09-01,2024,Q3,APAC,Shared,Marketing,Opex,Marketing Programs,39727,38521,34394
+2024-09-01,2024,Q3,APAC,Shared,Marketing,Opex,Salaries & Benefits,36887,34328,31179
+2024-09-01,2024,Q3,APAC,Shared,Marketing,Opex,Software & Tools,7312,7269,6161
+2024-09-01,2024,Q3,APAC,Shared,R&D,Opex,Contractors,19562,18240,16353
+2024-09-01,2024,Q3,APAC,Shared,R&D,Opex,Salaries & Benefits,201290,189574,175229
+2024-09-01,2024,Q3,APAC,Shared,R&D,Opex,Software & Tools,24539,23841,21331
+2024-09-01,2024,Q3,APAC,Shared,Sales,Opex,Contractors,22147,20514,18807
+2024-09-01,2024,Q3,APAC,Shared,Sales,Opex,Salaries & Benefits,127966,118249,112389
+2024-09-01,2024,Q3,APAC,Shared,Sales,Opex,Software & Tools,10902,10890,9172
+2024-09-01,2024,Q3,APAC,Shared,Sales,Opex,Travel,26488,26757,23076
+2024-09-01,2024,Q3,EMEA,Shared,Customer Success,Opex,Salaries & Benefits,108837,106432,95367
+2024-09-01,2024,Q3,EMEA,Shared,Customer Success,Opex,Software & Tools,13709,13051,11436
+2024-09-01,2024,Q3,EMEA,Shared,Customer Success,Opex,Travel,16522,15538,14208
+2024-09-01,2024,Q3,EMEA,Shared,G&A,Opex,Contractors,22080,21063,19046
+2024-09-01,2024,Q3,EMEA,Shared,G&A,Opex,Facilities,37669,37179,32378
+2024-09-01,2024,Q3,EMEA,Shared,G&A,Opex,Salaries & Benefits,93633,88738,82128
+2024-09-01,2024,Q3,EMEA,Shared,G&A,Opex,Software & Tools,17572,15727,14786
+2024-09-01,2024,Q3,EMEA,Shared,Marketing,Opex,Contractors,12330,11079,10681
+2024-09-01,2024,Q3,EMEA,Shared,Marketing,Opex,Marketing Programs,67966,66577,58469
+2024-09-01,2024,Q3,EMEA,Shared,Marketing,Opex,Salaries & Benefits,61373,58746,52555
+2024-09-01,2024,Q3,EMEA,Shared,Marketing,Opex,Software & Tools,12212,12036,10832
+2024-09-01,2024,Q3,EMEA,Shared,R&D,Opex,Contractors,33499,32001,28400
+2024-09-01,2024,Q3,EMEA,Shared,R&D,Opex,Salaries & Benefits,336589,313851,281658
+2024-09-01,2024,Q3,EMEA,Shared,R&D,Opex,Software & Tools,40860,38201,34236
+2024-09-01,2024,Q3,EMEA,Shared,Sales,Opex,Contractors,37095,36738,31891
+2024-09-01,2024,Q3,EMEA,Shared,Sales,Opex,Salaries & Benefits,216854,195903,181196
+2024-09-01,2024,Q3,EMEA,Shared,Sales,Opex,Software & Tools,18312,17503,15077
+2024-09-01,2024,Q3,EMEA,Shared,Sales,Opex,Travel,44758,42395,37402
+2024-09-01,2024,Q3,LATAM,Shared,Customer Success,Opex,Salaries & Benefits,28589,27678,24784
+2024-09-01,2024,Q3,LATAM,Shared,Customer Success,Opex,Software & Tools,3529,3460,2981
+2024-09-01,2024,Q3,LATAM,Shared,Customer Success,Opex,Travel,4280,3977,3472
+2024-09-01,2024,Q3,LATAM,Shared,G&A,Opex,Contractors,5863,5609,4897
+2024-09-01,2024,Q3,LATAM,Shared,G&A,Opex,Facilities,9727,9250,8576
+2024-09-01,2024,Q3,LATAM,Shared,G&A,Opex,Salaries & Benefits,24476,24098,20767
+2024-09-01,2024,Q3,LATAM,Shared,G&A,Opex,Software & Tools,4441,4416,3879
+2024-09-01,2024,Q3,LATAM,Shared,Marketing,Opex,Contractors,3143,3160,2813
+2024-09-01,2024,Q3,LATAM,Shared,Marketing,Opex,Marketing Programs,17658,15517,14788
+2024-09-01,2024,Q3,LATAM,Shared,Marketing,Opex,Salaries & Benefits,15684,14784,14171
+2024-09-01,2024,Q3,LATAM,Shared,Marketing,Opex,Software & Tools,3194,3019,2665
+2024-09-01,2024,Q3,LATAM,Shared,R&D,Opex,Contractors,8554,8290,7547
+2024-09-01,2024,Q3,LATAM,Shared,R&D,Opex,Salaries & Benefits,87332,84793,71493
+2024-09-01,2024,Q3,LATAM,Shared,R&D,Opex,Software & Tools,10555,10562,9038
+2024-09-01,2024,Q3,LATAM,Shared,Sales,Opex,Contractors,9688,9302,8077
+2024-09-01,2024,Q3,LATAM,Shared,Sales,Opex,Salaries & Benefits,55019,52309,48827
+2024-09-01,2024,Q3,LATAM,Shared,Sales,Opex,Software & Tools,4829,4731,3985
+2024-09-01,2024,Q3,LATAM,Shared,Sales,Opex,Travel,11535,11232,10092
+2024-09-01,2024,Q3,North America,Shared,Customer Success,Opex,Salaries & Benefits,202389,205536,175480
+2024-09-01,2024,Q3,North America,Shared,Customer Success,Opex,Software & Tools,25048,24351,21105
+2024-09-01,2024,Q3,North America,Shared,Customer Success,Opex,Travel,30565,27423,25758
+2024-09-01,2024,Q3,North America,Shared,G&A,Opex,Contractors,40970,40732,35184
+2024-09-01,2024,Q3,North America,Shared,G&A,Opex,Facilities,69915,68175,60614
+2024-09-01,2024,Q3,North America,Shared,G&A,Opex,Salaries & Benefits,173044,167752,153321
+2024-09-01,2024,Q3,North America,Shared,G&A,Opex,Software & Tools,31134,31138,26737
+2024-09-01,2024,Q3,North America,Shared,Marketing,Opex,Contractors,22953,21252,19347
+2024-09-01,2024,Q3,North America,Shared,Marketing,Opex,Marketing Programs,127419,124408,110062
+2024-09-01,2024,Q3,North America,Shared,Marketing,Opex,Salaries & Benefits,114877,106827,98415
+2024-09-01,2024,Q3,North America,Shared,Marketing,Opex,Software & Tools,22473,21612,19085
+2024-09-01,2024,Q3,North America,Shared,R&D,Opex,Contractors,59700,59519,50715
+2024-09-01,2024,Q3,North America,Shared,R&D,Opex,Salaries & Benefits,636972,601168,531745
+2024-09-01,2024,Q3,North America,Shared,R&D,Opex,Software & Tools,75134,68298,64044
+2024-09-01,2024,Q3,North America,Shared,Sales,Opex,Contractors,68538,65649,55421
+2024-09-01,2024,Q3,North America,Shared,Sales,Opex,Salaries & Benefits,397493,384103,333318
+2024-09-01,2024,Q3,North America,Shared,Sales,Opex,Software & Tools,34131,33230,29046
+2024-09-01,2024,Q3,North America,Shared,Sales,Opex,Travel,82604,78001,66904
+2024-10-01,2024,Q4,APAC,Hardware,Not applicable,Revenue,Revenue - Hardware,528336,546137,503699
+2024-10-01,2024,Q4,APAC,Services,Not applicable,Revenue,Revenue - Services,314318,307255,281427
+2024-10-01,2024,Q4,APAC,Subscription,Not applicable,Revenue,Revenue - Subscription,902455,908794,725099
+2024-10-01,2024,Q4,EMEA,Hardware,Not applicable,Revenue,Revenue - Hardware,574054,543726,529641
+2024-10-01,2024,Q4,EMEA,Services,Not applicable,Revenue,Revenue - Services,494710,507097,463038
+2024-10-01,2024,Q4,EMEA,Subscription,Not applicable,Revenue,Revenue - Subscription,1595854,1841589,1319852
+2024-10-01,2024,Q4,LATAM,Hardware,Not applicable,Revenue,Revenue - Hardware,170233,174656,161318
+2024-10-01,2024,Q4,LATAM,Services,Not applicable,Revenue,Revenue - Services,121733,123217,109488
+2024-10-01,2024,Q4,LATAM,Subscription,Not applicable,Revenue,Revenue - Subscription,353878,328784,290441
+2024-10-01,2024,Q4,North America,Hardware,Not applicable,Revenue,Revenue - Hardware,899102,938844,858528
+2024-10-01,2024,Q4,North America,Services,Not applicable,Revenue,Revenue - Services,748081,726460,665817
+2024-10-01,2024,Q4,North America,Subscription,Not applicable,Revenue,Revenue - Subscription,2441237,2495009,1960432
+2024-10-01,2024,Q4,APAC,Services,Not applicable,COGS,COGS - Delivery Labor,194877,182192,174611
+2024-10-01,2024,Q4,APAC,Subscription,Not applicable,COGS,COGS - Hosting & Support,162442,161120,128183
+2024-10-01,2024,Q4,APAC,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,359268,362495,351592
+2024-10-01,2024,Q4,EMEA,Services,Not applicable,COGS,COGS - Delivery Labor,306720,305491,289632
+2024-10-01,2024,Q4,EMEA,Subscription,Not applicable,COGS,COGS - Hosting & Support,287254,331779,236609
+2024-10-01,2024,Q4,EMEA,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,390357,361236,346411
+2024-10-01,2024,Q4,LATAM,Services,Not applicable,COGS,COGS - Delivery Labor,75474,75000,68190
+2024-10-01,2024,Q4,LATAM,Subscription,Not applicable,COGS,COGS - Hosting & Support,63698,57866,51054
+2024-10-01,2024,Q4,LATAM,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,115759,116780,111149
+2024-10-01,2024,Q4,North America,Services,Not applicable,COGS,COGS - Delivery Labor,463810,450459,416508
+2024-10-01,2024,Q4,North America,Subscription,Not applicable,COGS,COGS - Hosting & Support,439423,434552,337018
+2024-10-01,2024,Q4,North America,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,611389,628840,581046
+2024-10-01,2024,Q4,APAC,Shared,Customer Success,Opex,Salaries & Benefits,63559,61122,53982
+2024-10-01,2024,Q4,APAC,Shared,Customer Success,Opex,Software & Tools,8087,8153,6723
+2024-10-01,2024,Q4,APAC,Shared,Customer Success,Opex,Travel,10605,10119,9302
+2024-10-01,2024,Q4,APAC,Shared,G&A,Opex,Contractors,13260,12684,11386
+2024-10-01,2024,Q4,APAC,Shared,G&A,Opex,Facilities,23021,21108,17752
+2024-10-01,2024,Q4,APAC,Shared,G&A,Opex,Salaries & Benefits,56116,50605,47013
+2024-10-01,2024,Q4,APAC,Shared,G&A,Opex,Software & Tools,10179,10266,8510
+2024-10-01,2024,Q4,APAC,Shared,Marketing,Opex,Contractors,7447,7329,6547
+2024-10-01,2024,Q4,APAC,Shared,Marketing,Opex,Marketing Programs,40075,38800,35748
+2024-10-01,2024,Q4,APAC,Shared,Marketing,Opex,Salaries & Benefits,36660,34766,33064
+2024-10-01,2024,Q4,APAC,Shared,Marketing,Opex,Software & Tools,7294,7214,6303
+2024-10-01,2024,Q4,APAC,Shared,R&D,Opex,Contractors,19767,19224,15662
+2024-10-01,2024,Q4,APAC,Shared,R&D,Opex,Salaries & Benefits,202637,197206,165248
+2024-10-01,2024,Q4,APAC,Shared,R&D,Opex,Software & Tools,24669,24417,20937
+2024-10-01,2024,Q4,APAC,Shared,Sales,Opex,Contractors,22205,21274,18019
+2024-10-01,2024,Q4,APAC,Shared,Sales,Opex,Salaries & Benefits,127350,117638,105745
+2024-10-01,2024,Q4,APAC,Shared,Sales,Opex,Software & Tools,11263,11372,9628
+2024-10-01,2024,Q4,APAC,Shared,Sales,Opex,Travel,28395,26859,24006
+2024-10-01,2024,Q4,EMEA,Shared,Customer Success,Opex,Salaries & Benefits,111293,106856,93850
+2024-10-01,2024,Q4,EMEA,Shared,Customer Success,Opex,Software & Tools,14124,12606,11741
+2024-10-01,2024,Q4,EMEA,Shared,Customer Success,Opex,Travel,17962,15813,15571
+2024-10-01,2024,Q4,EMEA,Shared,G&A,Opex,Contractors,22517,21266,20050
+2024-10-01,2024,Q4,EMEA,Shared,G&A,Opex,Facilities,36930,37201,33074
+2024-10-01,2024,Q4,EMEA,Shared,G&A,Opex,Salaries & Benefits,96123,97785,81447
+2024-10-01,2024,Q4,EMEA,Shared,G&A,Opex,Software & Tools,17301,16406,14658
+2024-10-01,2024,Q4,EMEA,Shared,Marketing,Opex,Contractors,12474,11850,9986
+2024-10-01,2024,Q4,EMEA,Shared,Marketing,Opex,Marketing Programs,68685,66984,59426
+2024-10-01,2024,Q4,EMEA,Shared,Marketing,Opex,Salaries & Benefits,61209,60792,56375
+2024-10-01,2024,Q4,EMEA,Shared,Marketing,Opex,Software & Tools,12527,12062,10596
+2024-10-01,2024,Q4,EMEA,Shared,R&D,Opex,Contractors,33476,31714,28019
+2024-10-01,2024,Q4,EMEA,Shared,R&D,Opex,Salaries & Benefits,340347,318665,279876
+2024-10-01,2024,Q4,EMEA,Shared,R&D,Opex,Software & Tools,42024,38842,35903
+2024-10-01,2024,Q4,EMEA,Shared,Sales,Opex,Contractors,36486,35090,32419
+2024-10-01,2024,Q4,EMEA,Shared,Sales,Opex,Salaries & Benefits,219329,208482,196430
+2024-10-01,2024,Q4,EMEA,Shared,Sales,Opex,Software & Tools,18568,18313,16534
+2024-10-01,2024,Q4,EMEA,Shared,Sales,Opex,Travel,48637,49095,41078
+2024-10-01,2024,Q4,LATAM,Shared,Customer Success,Opex,Salaries & Benefits,28478,28063,24242
+2024-10-01,2024,Q4,LATAM,Shared,Customer Success,Opex,Software & Tools,3576,3532,3161
+2024-10-01,2024,Q4,LATAM,Shared,Customer Success,Opex,Travel,4679,4537,4089
+2024-10-01,2024,Q4,LATAM,Shared,G&A,Opex,Contractors,5884,5791,5007
+2024-10-01,2024,Q4,LATAM,Shared,G&A,Opex,Facilities,9666,9856,8250
+2024-10-01,2024,Q4,LATAM,Shared,G&A,Opex,Salaries & Benefits,24287,24166,20836
+2024-10-01,2024,Q4,LATAM,Shared,G&A,Opex,Software & Tools,4540,4469,3979
+2024-10-01,2024,Q4,LATAM,Shared,Marketing,Opex,Contractors,3223,3144,2735
+2024-10-01,2024,Q4,LATAM,Shared,Marketing,Opex,Marketing Programs,17709,16662,15141
+2024-10-01,2024,Q4,LATAM,Shared,Marketing,Opex,Salaries & Benefits,16139,15358,13354
+2024-10-01,2024,Q4,LATAM,Shared,Marketing,Opex,Software & Tools,3227,3250,2946
+2024-10-01,2024,Q4,LATAM,Shared,R&D,Opex,Contractors,8713,8472,7649
+2024-10-01,2024,Q4,LATAM,Shared,R&D,Opex,Salaries & Benefits,88359,78943,79515
+2024-10-01,2024,Q4,LATAM,Shared,R&D,Opex,Software & Tools,10804,10330,8976
+2024-10-01,2024,Q4,LATAM,Shared,Sales,Opex,Contractors,9606,8856,8095
+2024-10-01,2024,Q4,LATAM,Shared,Sales,Opex,Salaries & Benefits,56375,55718,50426
+2024-10-01,2024,Q4,LATAM,Shared,Sales,Opex,Software & Tools,4802,4627,4327
+2024-10-01,2024,Q4,LATAM,Shared,Sales,Opex,Travel,12604,12151,10665
+2024-10-01,2024,Q4,North America,Shared,Customer Success,Opex,Salaries & Benefits,203562,191446,170247
+2024-10-01,2024,Q4,North America,Shared,Customer Success,Opex,Software & Tools,25544,25555,21894
+2024-10-01,2024,Q4,North America,Shared,Customer Success,Opex,Travel,33098,33215,29196
+2024-10-01,2024,Q4,North America,Shared,G&A,Opex,Contractors,42273,39673,34805
+2024-10-01,2024,Q4,North America,Shared,G&A,Opex,Facilities,70321,67741,58904
+2024-10-01,2024,Q4,North America,Shared,G&A,Opex,Salaries & Benefits,172820,169161,154298
+2024-10-01,2024,Q4,North America,Shared,G&A,Opex,Software & Tools,32404,28972,28777
+2024-10-01,2024,Q4,North America,Shared,Marketing,Opex,Contractors,22990,22692,18725
+2024-10-01,2024,Q4,North America,Shared,Marketing,Opex,Marketing Programs,125741,121729,105240
+2024-10-01,2024,Q4,North America,Shared,Marketing,Opex,Salaries & Benefits,113008,111620,98539
+2024-10-01,2024,Q4,North America,Shared,Marketing,Opex,Software & Tools,22945,21721,20211
+2024-10-01,2024,Q4,North America,Shared,R&D,Opex,Contractors,62376,58698,55836
+2024-10-01,2024,Q4,North America,Shared,R&D,Opex,Salaries & Benefits,638327,617811,523144
+2024-10-01,2024,Q4,North America,Shared,R&D,Opex,Software & Tools,76658,72499,65141
+2024-10-01,2024,Q4,North America,Shared,Sales,Opex,Contractors,70603,67645,58229
+2024-10-01,2024,Q4,North America,Shared,Sales,Opex,Salaries & Benefits,404655,399471,328358
+2024-10-01,2024,Q4,North America,Shared,Sales,Opex,Software & Tools,34591,33353,29306
+2024-10-01,2024,Q4,North America,Shared,Sales,Opex,Travel,89475,89294,74299
+2024-11-01,2024,Q4,APAC,Hardware,Not applicable,Revenue,Revenue - Hardware,550096,533042,512660
+2024-11-01,2024,Q4,APAC,Services,Not applicable,Revenue,Revenue - Services,315745,312811,305082
+2024-11-01,2024,Q4,APAC,Subscription,Not applicable,Revenue,Revenue - Subscription,948888,920940,763840
+2024-11-01,2024,Q4,EMEA,Hardware,Not applicable,Revenue,Revenue - Hardware,598943,578742,558637
+2024-11-01,2024,Q4,EMEA,Services,Not applicable,Revenue,Revenue - Services,511468,512290,480754
+2024-11-01,2024,Q4,EMEA,Subscription,Not applicable,Revenue,Revenue - Subscription,1686927,1854358,1410963
+2024-11-01,2024,Q4,LATAM,Hardware,Not applicable,Revenue,Revenue - Hardware,175914,175457,167088
+2024-11-01,2024,Q4,LATAM,Services,Not applicable,Revenue,Revenue - Services,123992,126226,114427
+2024-11-01,2024,Q4,LATAM,Subscription,Not applicable,Revenue,Revenue - Subscription,371590,345979,311873
+2024-11-01,2024,Q4,North America,Hardware,Not applicable,Revenue,Revenue - Hardware,943888,959131,861851
+2024-11-01,2024,Q4,North America,Services,Not applicable,Revenue,Revenue - Services,748450,781336,696349
+2024-11-01,2024,Q4,North America,Subscription,Not applicable,Revenue,Revenue - Subscription,2562056,2718648,2129275
+2024-11-01,2024,Q4,APAC,Services,Not applicable,COGS,COGS - Delivery Labor,195762,193925,193106
+2024-11-01,2024,Q4,APAC,Subscription,Not applicable,COGS,COGS - Hosting & Support,170800,164688,141416
+2024-11-01,2024,Q4,APAC,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,374065,362146,357607
+2024-11-01,2024,Q4,EMEA,Services,Not applicable,COGS,COGS - Delivery Labor,317110,320563,288942
+2024-11-01,2024,Q4,EMEA,Subscription,Not applicable,COGS,COGS - Hosting & Support,303647,326559,253206
+2024-11-01,2024,Q4,EMEA,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,407281,392625,372292
+2024-11-01,2024,Q4,LATAM,Services,Not applicable,COGS,COGS - Delivery Labor,76875,80325,74931
+2024-11-01,2024,Q4,LATAM,Subscription,Not applicable,COGS,COGS - Hosting & Support,66886,60915,56462
+2024-11-01,2024,Q4,LATAM,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,119621,120862,114968
+2024-11-01,2024,Q4,North America,Services,Not applicable,COGS,COGS - Delivery Labor,464039,495719,445961
+2024-11-01,2024,Q4,North America,Subscription,Not applicable,COGS,COGS - Hosting & Support,461170,499161,392374
+2024-11-01,2024,Q4,North America,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,641844,649807,582892
+2024-11-01,2024,Q4,APAC,Shared,Customer Success,Opex,Salaries & Benefits,65877,66635,55756
+2024-11-01,2024,Q4,APAC,Shared,Customer Success,Opex,Software & Tools,8312,8324,7323
+2024-11-01,2024,Q4,APAC,Shared,Customer Success,Opex,Travel,9871,9335,8620
+2024-11-01,2024,Q4,APAC,Shared,G&A,Opex,Contractors,13328,12579,12078
+2024-11-01,2024,Q4,APAC,Shared,G&A,Opex,Facilities,22453,21373,20638
+2024-11-01,2024,Q4,APAC,Shared,G&A,Opex,Salaries & Benefits,56535,54889,47013
+2024-11-01,2024,Q4,APAC,Shared,G&A,Opex,Software & Tools,10359,9826,9136
+2024-11-01,2024,Q4,APAC,Shared,Marketing,Opex,Contractors,7476,7189,6503
+2024-11-01,2024,Q4,APAC,Shared,Marketing,Opex,Marketing Programs,40838,38754,36070
+2024-11-01,2024,Q4,APAC,Shared,Marketing,Opex,Salaries & Benefits,37361,35254,33280
+2024-11-01,2024,Q4,APAC,Shared,Marketing,Opex,Software & Tools,7597,7169,6270
+2024-11-01,2024,Q4,APAC,Shared,R&D,Opex,Contractors,19655,19170,16865
+2024-11-01,2024,Q4,APAC,Shared,R&D,Opex,Salaries & Benefits,201899,190639,179601
+2024-11-01,2024,Q4,APAC,Shared,R&D,Opex,Software & Tools,24698,24029,20794
+2024-11-01,2024,Q4,APAC,Shared,Sales,Opex,Contractors,22388,23294,18806
+2024-11-01,2024,Q4,APAC,Shared,Sales,Opex,Salaries & Benefits,131954,125417,111712
+2024-11-01,2024,Q4,APAC,Shared,Sales,Opex,Software & Tools,11192,10375,9249
+2024-11-01,2024,Q4,APAC,Shared,Sales,Opex,Travel,26977,25890,23359
+2024-11-01,2024,Q4,EMEA,Shared,Customer Success,Opex,Salaries & Benefits,112045,109615,86641
+2024-11-01,2024,Q4,EMEA,Shared,Customer Success,Opex,Software & Tools,14150,12852,11846
+2024-11-01,2024,Q4,EMEA,Shared,Customer Success,Opex,Travel,16958,15318,14108
+2024-11-01,2024,Q4,EMEA,Shared,G&A,Opex,Contractors,22293,21025,18720
+2024-11-01,2024,Q4,EMEA,Shared,G&A,Opex,Facilities,37900,36759,31820
+2024-11-01,2024,Q4,EMEA,Shared,G&A,Opex,Salaries & Benefits,96420,89408,78309
+2024-11-01,2024,Q4,EMEA,Shared,G&A,Opex,Software & Tools,17558,16880,15376
+2024-11-01,2024,Q4,EMEA,Shared,Marketing,Opex,Contractors,12591,12140,10381
+2024-11-01,2024,Q4,EMEA,Shared,Marketing,Opex,Marketing Programs,69490,65093,58977
+2024-11-01,2024,Q4,EMEA,Shared,Marketing,Opex,Salaries & Benefits,62845,59706,50980
+2024-11-01,2024,Q4,EMEA,Shared,Marketing,Opex,Software & Tools,12592,12038,11122
+2024-11-01,2024,Q4,EMEA,Shared,R&D,Opex,Contractors,33232,33626,28307
+2024-11-01,2024,Q4,EMEA,Shared,R&D,Opex,Salaries & Benefits,341237,335878,286952
+2024-11-01,2024,Q4,EMEA,Shared,R&D,Opex,Software & Tools,41508,39960,36094
+2024-11-01,2024,Q4,EMEA,Shared,Sales,Opex,Contractors,37674,36816,32344
+2024-11-01,2024,Q4,EMEA,Shared,Sales,Opex,Salaries & Benefits,217091,219237,191141
+2024-11-01,2024,Q4,EMEA,Shared,Sales,Opex,Software & Tools,18921,18071,15845
+2024-11-01,2024,Q4,EMEA,Shared,Sales,Opex,Travel,45646,41081,37099
+2024-11-01,2024,Q4,LATAM,Shared,Customer Success,Opex,Salaries & Benefits,28834,28810,25060
+2024-11-01,2024,Q4,LATAM,Shared,Customer Success,Opex,Software & Tools,3592,3458,3098
+2024-11-01,2024,Q4,LATAM,Shared,Customer Success,Opex,Travel,4316,4299,3606
+2024-11-01,2024,Q4,LATAM,Shared,G&A,Opex,Contractors,5974,5767,5144
+2024-11-01,2024,Q4,LATAM,Shared,G&A,Opex,Facilities,9888,9245,8342
+2024-11-01,2024,Q4,LATAM,Shared,G&A,Opex,Salaries & Benefits,24899,24252,21982
+2024-11-01,2024,Q4,LATAM,Shared,G&A,Opex,Software & Tools,4553,4277,3746
+2024-11-01,2024,Q4,LATAM,Shared,Marketing,Opex,Contractors,3235,3204,2832
+2024-11-01,2024,Q4,LATAM,Shared,Marketing,Opex,Marketing Programs,17883,17160,15807
+2024-11-01,2024,Q4,LATAM,Shared,Marketing,Opex,Salaries & Benefits,16466,15916,14502
+2024-11-01,2024,Q4,LATAM,Shared,Marketing,Opex,Software & Tools,3271,3012,2767
+2024-11-01,2024,Q4,LATAM,Shared,R&D,Opex,Contractors,8639,8113,7106
+2024-11-01,2024,Q4,LATAM,Shared,R&D,Opex,Salaries & Benefits,91608,87964,75872
+2024-11-01,2024,Q4,LATAM,Shared,R&D,Opex,Software & Tools,10808,10889,8986
+2024-11-01,2024,Q4,LATAM,Shared,Sales,Opex,Contractors,9752,8740,8424
+2024-11-01,2024,Q4,LATAM,Shared,Sales,Opex,Salaries & Benefits,57028,57138,49060
+2024-11-01,2024,Q4,LATAM,Shared,Sales,Opex,Software & Tools,4896,4547,4269
+2024-11-01,2024,Q4,LATAM,Shared,Sales,Opex,Travel,11834,11480,10086
+2024-11-01,2024,Q4,North America,Shared,Customer Success,Opex,Salaries & Benefits,204277,196296,178455
+2024-11-01,2024,Q4,North America,Shared,Customer Success,Opex,Software & Tools,25971,24945,21529
+2024-11-01,2024,Q4,North America,Shared,Customer Success,Opex,Travel,31053,31588,26131
+2024-11-01,2024,Q4,North America,Shared,G&A,Opex,Contractors,42391,40482,35922
+2024-11-01,2024,Q4,North America,Shared,G&A,Opex,Facilities,70371,66156,57867
+2024-11-01,2024,Q4,North America,Shared,G&A,Opex,Salaries & Benefits,177756,168573,149929
+2024-11-01,2024,Q4,North America,Shared,G&A,Opex,Software & Tools,32089,29631,26361
+2024-11-01,2024,Q4,North America,Shared,Marketing,Opex,Contractors,23483,21418,20890
+2024-11-01,2024,Q4,North America,Shared,Marketing,Opex,Marketing Programs,126697,121594,107877
+2024-11-01,2024,Q4,North America,Shared,Marketing,Opex,Salaries & Benefits,116179,118129,101689
+2024-11-01,2024,Q4,North America,Shared,Marketing,Opex,Software & Tools,23709,22960,18797
+2024-11-01,2024,Q4,North America,Shared,R&D,Opex,Contractors,62688,61758,53036
+2024-11-01,2024,Q4,North America,Shared,R&D,Opex,Salaries & Benefits,644479,600407,555325
+2024-11-01,2024,Q4,North America,Shared,R&D,Opex,Software & Tools,77977,75407,66717
+2024-11-01,2024,Q4,North America,Shared,Sales,Opex,Contractors,69252,65200,60949
+2024-11-01,2024,Q4,North America,Shared,Sales,Opex,Salaries & Benefits,401290,390629,351014
+2024-11-01,2024,Q4,North America,Shared,Sales,Opex,Software & Tools,35138,36546,29218
+2024-11-01,2024,Q4,North America,Shared,Sales,Opex,Travel,83775,82156,72874
+2024-12-01,2024,Q4,APAC,Hardware,Not applicable,Revenue,Revenue - Hardware,573912,570132,558730
+2024-12-01,2024,Q4,APAC,Services,Not applicable,Revenue,Revenue - Services,337105,336456,320648
+2024-12-01,2024,Q4,APAC,Subscription,Not applicable,Revenue,Revenue - Subscription,1012383,994522,820479
+2024-12-01,2024,Q4,EMEA,Hardware,Not applicable,Revenue,Revenue - Hardware,625111,628011,577248
+2024-12-01,2024,Q4,EMEA,Services,Not applicable,Revenue,Revenue - Services,539759,551098,492700
+2024-12-01,2024,Q4,EMEA,Subscription,Not applicable,Revenue,Revenue - Subscription,1867810,2083236,1508613
+2024-12-01,2024,Q4,LATAM,Hardware,Not applicable,Revenue,Revenue - Hardware,189193,191243,180438
+2024-12-01,2024,Q4,LATAM,Services,Not applicable,Revenue,Revenue - Services,133355,130952,119604
+2024-12-01,2024,Q4,LATAM,Subscription,Not applicable,Revenue,Revenue - Subscription,395184,362231,321263
+2024-12-01,2024,Q4,North America,Hardware,Not applicable,Revenue,Revenue - Hardware,1000555,1001802,952839
+2024-12-01,2024,Q4,North America,Services,Not applicable,Revenue,Revenue - Services,809468,822420,767940
+2024-12-01,2024,Q4,North America,Subscription,Not applicable,Revenue,Revenue - Subscription,2784831,2848386,2287941
+2024-12-01,2024,Q4,APAC,Services,Not applicable,COGS,COGS - Delivery Labor,209005,213558,199608
+2024-12-01,2024,Q4,APAC,Subscription,Not applicable,COGS,COGS - Hosting & Support,182229,185592,146694
+2024-12-01,2024,Q4,APAC,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,390260,390876,385883
+2024-12-01,2024,Q4,EMEA,Services,Not applicable,COGS,COGS - Delivery Labor,334651,343249,309968
+2024-12-01,2024,Q4,EMEA,Subscription,Not applicable,COGS,COGS - Hosting & Support,336206,369387,264760
+2024-12-01,2024,Q4,EMEA,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,425076,426323,379966
+2024-12-01,2024,Q4,LATAM,Services,Not applicable,COGS,COGS - Delivery Labor,82680,80238,76283
+2024-12-01,2024,Q4,LATAM,Subscription,Not applicable,COGS,COGS - Hosting & Support,71133,66825,57328
+2024-12-01,2024,Q4,LATAM,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,128652,134043,126254
+2024-12-01,2024,Q4,North America,Services,Not applicable,COGS,COGS - Delivery Labor,501870,513058,481736
+2024-12-01,2024,Q4,North America,Subscription,Not applicable,COGS,COGS - Hosting & Support,501270,502244,396511
+2024-12-01,2024,Q4,North America,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,680377,705359,646655
+2024-12-01,2024,Q4,APAC,Shared,Customer Success,Opex,Salaries & Benefits,67531,64330,56071
+2024-12-01,2024,Q4,APAC,Shared,Customer Success,Opex,Software & Tools,8425,7826,7367
+2024-12-01,2024,Q4,APAC,Shared,Customer Success,Opex,Travel,6753,6553,5917
+2024-12-01,2024,Q4,APAC,Shared,G&A,Opex,Contractors,13682,13906,12164
+2024-12-01,2024,Q4,APAC,Shared,G&A,Opex,Facilities,23094,21395,18338
+2024-12-01,2024,Q4,APAC,Shared,G&A,Opex,Salaries & Benefits,57232,53282,47697
+2024-12-01,2024,Q4,APAC,Shared,G&A,Opex,Software & Tools,10356,10176,9227
+2024-12-01,2024,Q4,APAC,Shared,Marketing,Opex,Contractors,7440,7034,6381
+2024-12-01,2024,Q4,APAC,Shared,Marketing,Opex,Marketing Programs,41293,41147,36578
+2024-12-01,2024,Q4,APAC,Shared,Marketing,Opex,Salaries & Benefits,38164,37799,31982
+2024-12-01,2024,Q4,APAC,Shared,Marketing,Opex,Software & Tools,7558,7664,5995
+2024-12-01,2024,Q4,APAC,Shared,R&D,Opex,Contractors,19876,18875,16384
+2024-12-01,2024,Q4,APAC,Shared,R&D,Opex,Salaries & Benefits,205698,186730,178074
+2024-12-01,2024,Q4,APAC,Shared,R&D,Opex,Software & Tools,24896,24083,21688
+2024-12-01,2024,Q4,APAC,Shared,Sales,Opex,Contractors,22830,22274,19761
+2024-12-01,2024,Q4,APAC,Shared,Sales,Opex,Salaries & Benefits,131540,126103,104833
+2024-12-01,2024,Q4,APAC,Shared,Sales,Opex,Software & Tools,11225,10517,9415
+2024-12-01,2024,Q4,APAC,Shared,Sales,Opex,Travel,18213,16740,14903
+2024-12-01,2024,Q4,EMEA,Shared,Customer Success,Opex,Salaries & Benefits,112848,113970,97683
+2024-12-01,2024,Q4,EMEA,Shared,Customer Success,Opex,Software & Tools,14046,13486,11817
+2024-12-01,2024,Q4,EMEA,Shared,Customer Success,Opex,Travel,11475,10614,9672
+2024-12-01,2024,Q4,EMEA,Shared,G&A,Opex,Contractors,23171,21692,19646
+2024-12-01,2024,Q4,EMEA,Shared,G&A,Opex,Facilities,38194,38127,33544
+2024-12-01,2024,Q4,EMEA,Shared,G&A,Opex,Salaries & Benefits,96167,91455,85370
+2024-12-01,2024,Q4,EMEA,Shared,G&A,Opex,Software & Tools,17654,18591,15422
+2024-12-01,2024,Q4,EMEA,Shared,Marketing,Opex,Contractors,12726,12670,11152
+2024-12-01,2024,Q4,EMEA,Shared,Marketing,Opex,Marketing Programs,70363,65858,60305
+2024-12-01,2024,Q4,EMEA,Shared,Marketing,Opex,Salaries & Benefits,63789,60402,50830
+2024-12-01,2024,Q4,EMEA,Shared,Marketing,Opex,Software & Tools,12782,12488,11201
+2024-12-01,2024,Q4,EMEA,Shared,R&D,Opex,Contractors,34159,32132,26715
+2024-12-01,2024,Q4,EMEA,Shared,R&D,Opex,Salaries & Benefits,346743,339985,294347
+2024-12-01,2024,Q4,EMEA,Shared,R&D,Opex,Software & Tools,42616,39903,35399
+2024-12-01,2024,Q4,EMEA,Shared,Sales,Opex,Contractors,38357,36423,33303
+2024-12-01,2024,Q4,EMEA,Shared,Sales,Opex,Salaries & Benefits,221943,210689,187931
+2024-12-01,2024,Q4,EMEA,Shared,Sales,Opex,Software & Tools,18961,17465,16692
+2024-12-01,2024,Q4,EMEA,Shared,Sales,Opex,Travel,30981,29757,26196
+2024-12-01,2024,Q4,LATAM,Shared,Customer Success,Opex,Salaries & Benefits,29116,29543,24329
+2024-12-01,2024,Q4,LATAM,Shared,Customer Success,Opex,Software & Tools,3635,3565,3096
+2024-12-01,2024,Q4,LATAM,Shared,Customer Success,Opex,Travel,2943,2740,2632
+2024-12-01,2024,Q4,LATAM,Shared,G&A,Opex,Contractors,6023,5704,5102
+2024-12-01,2024,Q4,LATAM,Shared,G&A,Opex,Facilities,10245,10288,8538
+2024-12-01,2024,Q4,LATAM,Shared,G&A,Opex,Salaries & Benefits,24956,24946,21171
+2024-12-01,2024,Q4,LATAM,Shared,G&A,Opex,Software & Tools,4563,4575,3712
+2024-12-01,2024,Q4,LATAM,Shared,Marketing,Opex,Contractors,3253,3152,2821
+2024-12-01,2024,Q4,LATAM,Shared,Marketing,Opex,Marketing Programs,17774,16833,15288
+2024-12-01,2024,Q4,LATAM,Shared,Marketing,Opex,Salaries & Benefits,16539,15431,14119
+2024-12-01,2024,Q4,LATAM,Shared,Marketing,Opex,Software & Tools,3302,3319,2774
+2024-12-01,2024,Q4,LATAM,Shared,R&D,Opex,Contractors,8801,8096,7661
+2024-12-01,2024,Q4,LATAM,Shared,R&D,Opex,Salaries & Benefits,90589,84666,74978
+2024-12-01,2024,Q4,LATAM,Shared,R&D,Opex,Software & Tools,10872,10657,9428
+2024-12-01,2024,Q4,LATAM,Shared,Sales,Opex,Contractors,9795,9953,8299
+2024-12-01,2024,Q4,LATAM,Shared,Sales,Opex,Salaries & Benefits,56632,54105,48852
+2024-12-01,2024,Q4,LATAM,Shared,Sales,Opex,Software & Tools,4971,4765,4270
+2024-12-01,2024,Q4,LATAM,Shared,Sales,Opex,Travel,7843,7619,6757
+2024-12-01,2024,Q4,North America,Shared,Customer Success,Opex,Salaries & Benefits,209695,198128,166981
+2024-12-01,2024,Q4,North America,Shared,Customer Success,Opex,Software & Tools,25804,25152,21271
+2024-12-01,2024,Q4,North America,Shared,Customer Success,Opex,Travel,21178,20138,17702
+2024-12-01,2024,Q4,North America,Shared,G&A,Opex,Contractors,42479,41953,35935
+2024-12-01,2024,Q4,North America,Shared,G&A,Opex,Facilities,72086,70412,62768
+2024-12-01,2024,Q4,North America,Shared,G&A,Opex,Salaries & Benefits,183232,171180,154038
+2024-12-01,2024,Q4,North America,Shared,G&A,Opex,Software & Tools,32815,30081,27929
+2024-12-01,2024,Q4,North America,Shared,Marketing,Opex,Contractors,23594,22749,19942
+2024-12-01,2024,Q4,North America,Shared,Marketing,Opex,Marketing Programs,128568,123280,108879
+2024-12-01,2024,Q4,North America,Shared,Marketing,Opex,Salaries & Benefits,117926,113023,97756
+2024-12-01,2024,Q4,North America,Shared,Marketing,Opex,Software & Tools,23762,23020,20546
+2024-12-01,2024,Q4,North America,Shared,R&D,Opex,Contractors,62779,60888,53000
+2024-12-01,2024,Q4,North America,Shared,R&D,Opex,Salaries & Benefits,642162,594573,546813
+2024-12-01,2024,Q4,North America,Shared,R&D,Opex,Software & Tools,77583,76936,66305
+2024-12-01,2024,Q4,North America,Shared,Sales,Opex,Contractors,70724,64106,60313
+2024-12-01,2024,Q4,North America,Shared,Sales,Opex,Salaries & Benefits,404112,383238,359259
+2024-12-01,2024,Q4,North America,Shared,Sales,Opex,Software & Tools,35416,33169,28517
+2024-12-01,2024,Q4,North America,Shared,Sales,Opex,Travel,56500,54549,46518
+2025-01-01,2025,Q1,APAC,Hardware,Not applicable,Revenue,Revenue - Hardware,466338,459547,449438
+2025-01-01,2025,Q1,APAC,Services,Not applicable,Revenue,Revenue - Services,277193,271776,247112
+2025-01-01,2025,Q1,APAC,Subscription,Not applicable,Revenue,Revenue - Subscription,826307,819137,663000
+2025-01-01,2025,Q1,EMEA,Hardware,Not applicable,Revenue,Revenue - Hardware,499542,486992,472942
+2025-01-01,2025,Q1,EMEA,Services,Not applicable,Revenue,Revenue - Services,446450,424455,399160
+2025-01-01,2025,Q1,EMEA,Subscription,Not applicable,Revenue,Revenue - Subscription,1533936,1635196,1260456
+2025-01-01,2025,Q1,LATAM,Hardware,Not applicable,Revenue,Revenue - Hardware,152104,151148,138080
+2025-01-01,2025,Q1,LATAM,Services,Not applicable,Revenue,Revenue - Services,106474,103890,99118
+2025-01-01,2025,Q1,LATAM,Subscription,Not applicable,Revenue,Revenue - Subscription,323788,292671,258242
+2025-01-01,2025,Q1,North America,Hardware,Not applicable,Revenue,Revenue - Hardware,811478,832704,793500
+2025-01-01,2025,Q1,North America,Services,Not applicable,Revenue,Revenue - Services,652508,661825,604937
+2025-01-01,2025,Q1,North America,Subscription,Not applicable,Revenue,Revenue - Subscription,2254721,2331792,1856938
+2025-01-01,2025,Q1,APAC,Services,Not applicable,COGS,COGS - Delivery Labor,171860,166815,154696
+2025-01-01,2025,Q1,APAC,Subscription,Not applicable,COGS,COGS - Hosting & Support,148735,153062,119425
+2025-01-01,2025,Q1,APAC,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,317110,306862,308820
+2025-01-01,2025,Q1,EMEA,Services,Not applicable,COGS,COGS - Delivery Labor,276799,265133,250607
+2025-01-01,2025,Q1,EMEA,Subscription,Not applicable,COGS,COGS - Hosting & Support,276108,297345,228658
+2025-01-01,2025,Q1,EMEA,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,339688,326108,322556
+2025-01-01,2025,Q1,LATAM,Services,Not applicable,COGS,COGS - Delivery Labor,66014,64726,61268
+2025-01-01,2025,Q1,LATAM,Subscription,Not applicable,COGS,COGS - Hosting & Support,58282,50045,44899
+2025-01-01,2025,Q1,LATAM,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,103431,102010,94595
+2025-01-01,2025,Q1,North America,Services,Not applicable,COGS,COGS - Delivery Labor,404555,400887,374402
+2025-01-01,2025,Q1,North America,Subscription,Not applicable,COGS,COGS - Hosting & Support,405850,420554,340471
+2025-01-01,2025,Q1,North America,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,551805,563477,516945
+2025-01-01,2025,Q1,APAC,Shared,Customer Success,Opex,Salaries & Benefits,67046,64896,57620
+2025-01-01,2025,Q1,APAC,Shared,Customer Success,Opex,Software & Tools,8497,8032,7586
+2025-01-01,2025,Q1,APAC,Shared,Customer Success,Opex,Travel,6627,6765,5930
+2025-01-01,2025,Q1,APAC,Shared,G&A,Opex,Contractors,13751,12944,11561
+2025-01-01,2025,Q1,APAC,Shared,G&A,Opex,Facilities,22922,22868,19194
+2025-01-01,2025,Q1,APAC,Shared,G&A,Opex,Salaries & Benefits,58350,56543,49835
+2025-01-01,2025,Q1,APAC,Shared,G&A,Opex,Software & Tools,10586,9922,9629
+2025-01-01,2025,Q1,APAC,Shared,Marketing,Opex,Contractors,7625,7630,6436
+2025-01-01,2025,Q1,APAC,Shared,Marketing,Opex,Marketing Programs,41691,40804,36157
+2025-01-01,2025,Q1,APAC,Shared,Marketing,Opex,Salaries & Benefits,38015,36667,31657
+2025-01-01,2025,Q1,APAC,Shared,Marketing,Opex,Software & Tools,7745,7090,6797
+2025-01-01,2025,Q1,APAC,Shared,R&D,Opex,Contractors,20210,19241,17746
+2025-01-01,2025,Q1,APAC,Shared,R&D,Opex,Salaries & Benefits,204052,182584,179404
+2025-01-01,2025,Q1,APAC,Shared,R&D,Opex,Software & Tools,24792,24218,21574
+2025-01-01,2025,Q1,APAC,Shared,Sales,Opex,Contractors,22775,20589,20336
+2025-01-01,2025,Q1,APAC,Shared,Sales,Opex,Salaries & Benefits,131169,126489,120726
+2025-01-01,2025,Q1,APAC,Shared,Sales,Opex,Software & Tools,11393,10570,9429
+2025-01-01,2025,Q1,APAC,Shared,Sales,Opex,Travel,18777,17746,16119
+2025-01-01,2025,Q1,EMEA,Shared,Customer Success,Opex,Salaries & Benefits,114593,113143,98267
+2025-01-01,2025,Q1,EMEA,Shared,Customer Success,Opex,Software & Tools,14347,13987,11587
+2025-01-01,2025,Q1,EMEA,Shared,Customer Success,Opex,Travel,11261,11506,9736
+2025-01-01,2025,Q1,EMEA,Shared,G&A,Opex,Contractors,23009,22125,20708
+2025-01-01,2025,Q1,EMEA,Shared,G&A,Opex,Facilities,39238,36730,34233
+2025-01-01,2025,Q1,EMEA,Shared,G&A,Opex,Salaries & Benefits,97974,95192,82188
+2025-01-01,2025,Q1,EMEA,Shared,G&A,Opex,Software & Tools,17862,16262,15281
+2025-01-01,2025,Q1,EMEA,Shared,Marketing,Opex,Contractors,12821,12736,10955
+2025-01-01,2025,Q1,EMEA,Shared,Marketing,Opex,Marketing Programs,70155,66808,60334
+2025-01-01,2025,Q1,EMEA,Shared,Marketing,Opex,Salaries & Benefits,64716,64366,51315
+2025-01-01,2025,Q1,EMEA,Shared,Marketing,Opex,Software & Tools,12701,12132,10734
+2025-01-01,2025,Q1,EMEA,Shared,R&D,Opex,Contractors,34807,32206,28848
+2025-01-01,2025,Q1,EMEA,Shared,R&D,Opex,Salaries & Benefits,349861,321578,298099
+2025-01-01,2025,Q1,EMEA,Shared,R&D,Opex,Software & Tools,42680,40338,37617
+2025-01-01,2025,Q1,EMEA,Shared,Sales,Opex,Contractors,38331,37488,31038
+2025-01-01,2025,Q1,EMEA,Shared,Sales,Opex,Salaries & Benefits,226182,230698,188334
+2025-01-01,2025,Q1,EMEA,Shared,Sales,Opex,Software & Tools,19151,17819,15748
+2025-01-01,2025,Q1,EMEA,Shared,Sales,Opex,Travel,30633,29648,26421
+2025-01-01,2025,Q1,LATAM,Shared,Customer Success,Opex,Salaries & Benefits,29474,28687,25899
+2025-01-01,2025,Q1,LATAM,Shared,Customer Success,Opex,Software & Tools,3639,3379,3177
+2025-01-01,2025,Q1,LATAM,Shared,Customer Success,Opex,Travel,3030,2853,2550
+2025-01-01,2025,Q1,LATAM,Shared,G&A,Opex,Contractors,6112,6058,5132
+2025-01-01,2025,Q1,LATAM,Shared,G&A,Opex,Facilities,10132,9474,8244
+2025-01-01,2025,Q1,LATAM,Shared,G&A,Opex,Salaries & Benefits,25545,25544,21944
+2025-01-01,2025,Q1,LATAM,Shared,G&A,Opex,Software & Tools,4715,4468,3998
+2025-01-01,2025,Q1,LATAM,Shared,Marketing,Opex,Contractors,3384,3269,2957
+2025-01-01,2025,Q1,LATAM,Shared,Marketing,Opex,Marketing Programs,17916,17194,16068
+2025-01-01,2025,Q1,LATAM,Shared,Marketing,Opex,Salaries & Benefits,16454,16400,14563
+2025-01-01,2025,Q1,LATAM,Shared,Marketing,Opex,Software & Tools,3374,3261,2859
+2025-01-01,2025,Q1,LATAM,Shared,R&D,Opex,Contractors,8741,8519,7529
+2025-01-01,2025,Q1,LATAM,Shared,R&D,Opex,Salaries & Benefits,90641,82437,74463
+2025-01-01,2025,Q1,LATAM,Shared,R&D,Opex,Software & Tools,11476,10757,9424
+2025-01-01,2025,Q1,LATAM,Shared,Sales,Opex,Contractors,9839,9919,8084
+2025-01-01,2025,Q1,LATAM,Shared,Sales,Opex,Salaries & Benefits,58465,53363,50515
+2025-01-01,2025,Q1,LATAM,Shared,Sales,Opex,Software & Tools,4979,5012,4287
+2025-01-01,2025,Q1,LATAM,Shared,Sales,Opex,Travel,8002,8188,6809
+2025-01-01,2025,Q1,North America,Shared,Customer Success,Opex,Salaries & Benefits,213578,195188,172243
+2025-01-01,2025,Q1,North America,Shared,Customer Success,Opex,Software & Tools,26563,24080,23876
+2025-01-01,2025,Q1,North America,Shared,Customer Success,Opex,Travel,21143,20832,18254
+2025-01-01,2025,Q1,North America,Shared,G&A,Opex,Contractors,42863,41279,35894
+2025-01-01,2025,Q1,North America,Shared,G&A,Opex,Facilities,71551,71225,58555
+2025-01-01,2025,Q1,North America,Shared,G&A,Opex,Salaries & Benefits,185194,171708,156294
+2025-01-01,2025,Q1,North America,Shared,G&A,Opex,Software & Tools,33212,31221,28827
+2025-01-01,2025,Q1,North America,Shared,Marketing,Opex,Contractors,23551,22900,20611
+2025-01-01,2025,Q1,North America,Shared,Marketing,Opex,Marketing Programs,130992,135025,115500
+2025-01-01,2025,Q1,North America,Shared,Marketing,Opex,Salaries & Benefits,118711,114643,101109
+2025-01-01,2025,Q1,North America,Shared,Marketing,Opex,Software & Tools,23731,22562,20134
+2025-01-01,2025,Q1,North America,Shared,R&D,Opex,Contractors,63301,60728,54986
+2025-01-01,2025,Q1,North America,Shared,R&D,Opex,Salaries & Benefits,658380,591408,550014
+2025-01-01,2025,Q1,North America,Shared,R&D,Opex,Software & Tools,79935,77990,67635
+2025-01-01,2025,Q1,North America,Shared,Sales,Opex,Contractors,71318,68123,60519
+2025-01-01,2025,Q1,North America,Shared,Sales,Opex,Salaries & Benefits,417089,404910,364284
+2025-01-01,2025,Q1,North America,Shared,Sales,Opex,Software & Tools,35671,35066,30951
+2025-01-01,2025,Q1,North America,Shared,Sales,Opex,Travel,57295,53568,47993
+2025-02-01,2025,Q1,APAC,Hardware,Not applicable,Revenue,Revenue - Hardware,474028,475123,456914
+2025-02-01,2025,Q1,APAC,Services,Not applicable,Revenue,Revenue - Services,286324,281340,254695
+2025-02-01,2025,Q1,APAC,Subscription,Not applicable,Revenue,Revenue - Subscription,856636,848581,705796
+2025-02-01,2025,Q1,EMEA,Hardware,Not applicable,Revenue,Revenue - Hardware,515626,525466,489561
+2025-02-01,2025,Q1,EMEA,Services,Not applicable,Revenue,Revenue - Services,454189,450554,421848
+2025-02-01,2025,Q1,EMEA,Subscription,Not applicable,Revenue,Revenue - Subscription,1558383,1743262,1291515
+2025-02-01,2025,Q1,LATAM,Hardware,Not applicable,Revenue,Revenue - Hardware,155717,150555,142173
+2025-02-01,2025,Q1,LATAM,Services,Not applicable,Revenue,Revenue - Services,110331,104900,101878
+2025-02-01,2025,Q1,LATAM,Subscription,Not applicable,Revenue,Revenue - Subscription,326771,294333,270669
+2025-02-01,2025,Q1,North America,Hardware,Not applicable,Revenue,Revenue - Hardware,815960,823809,754560
+2025-02-01,2025,Q1,North America,Services,Not applicable,Revenue,Revenue - Services,670695,675939,626886
+2025-02-01,2025,Q1,North America,Subscription,Not applicable,Revenue,Revenue - Subscription,2298357,2407976,1955248
+2025-02-01,2025,Q1,APAC,Services,Not applicable,COGS,COGS - Delivery Labor,177521,172589,157907
+2025-02-01,2025,Q1,APAC,Subscription,Not applicable,COGS,COGS - Hosting & Support,154195,158102,126806
+2025-02-01,2025,Q1,APAC,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,322339,327792,307118
+2025-02-01,2025,Q1,EMEA,Services,Not applicable,COGS,COGS - Delivery Labor,281597,271498,263277
+2025-02-01,2025,Q1,EMEA,Subscription,Not applicable,COGS,COGS - Hosting & Support,280509,302574,231902
+2025-02-01,2025,Q1,EMEA,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,350626,359934,335681
+2025-02-01,2025,Q1,LATAM,Services,Not applicable,COGS,COGS - Delivery Labor,68405,65601,63242
+2025-02-01,2025,Q1,LATAM,Subscription,Not applicable,COGS,COGS - Hosting & Support,58819,52097,48177
+2025-02-01,2025,Q1,LATAM,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,105887,101101,96723
+2025-02-01,2025,Q1,North America,Services,Not applicable,COGS,COGS - Delivery Labor,415831,426963,395401
+2025-02-01,2025,Q1,North America,Subscription,Not applicable,COGS,COGS - Hosting & Support,413704,449018,355579
+2025-02-01,2025,Q1,North America,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,554853,550172,510401
+2025-02-01,2025,Q1,APAC,Shared,Customer Success,Opex,Salaries & Benefits,68403,65195,56933
+2025-02-01,2025,Q1,APAC,Shared,Customer Success,Opex,Software & Tools,8558,7796,7138
+2025-02-01,2025,Q1,APAC,Shared,Customer Success,Opex,Travel,7760,7473,6633
+2025-02-01,2025,Q1,APAC,Shared,G&A,Opex,Contractors,13625,13611,11887
+2025-02-01,2025,Q1,APAC,Shared,G&A,Opex,Facilities,23899,22106,20458
+2025-02-01,2025,Q1,APAC,Shared,G&A,Opex,Salaries & Benefits,57780,55378,50095
+2025-02-01,2025,Q1,APAC,Shared,G&A,Opex,Software & Tools,10620,9830,9217
+2025-02-01,2025,Q1,APAC,Shared,Marketing,Opex,Contractors,7759,7626,6547
+2025-02-01,2025,Q1,APAC,Shared,Marketing,Opex,Marketing Programs,42684,39959,36401
+2025-02-01,2025,Q1,APAC,Shared,Marketing,Opex,Salaries & Benefits,38390,36940,31807
+2025-02-01,2025,Q1,APAC,Shared,Marketing,Opex,Software & Tools,7627,7437,6735
+2025-02-01,2025,Q1,APAC,Shared,R&D,Opex,Contractors,20558,19898,18506
+2025-02-01,2025,Q1,APAC,Shared,R&D,Opex,Salaries & Benefits,213814,182870,186447
+2025-02-01,2025,Q1,APAC,Shared,R&D,Opex,Software & Tools,25567,25669,21748
+2025-02-01,2025,Q1,APAC,Shared,Sales,Opex,Contractors,23234,21516,19555
+2025-02-01,2025,Q1,APAC,Shared,Sales,Opex,Salaries & Benefits,135045,131454,120591
+2025-02-01,2025,Q1,APAC,Shared,Sales,Opex,Software & Tools,11418,12014,10082
+2025-02-01,2025,Q1,APAC,Shared,Sales,Opex,Travel,20640,18861,18009
+2025-02-01,2025,Q1,EMEA,Shared,Customer Success,Opex,Salaries & Benefits,114199,102697,99401
+2025-02-01,2025,Q1,EMEA,Shared,Customer Success,Opex,Software & Tools,14279,13886,12479
+2025-02-01,2025,Q1,EMEA,Shared,Customer Success,Opex,Travel,12970,12972,11035
+2025-02-01,2025,Q1,EMEA,Shared,G&A,Opex,Contractors,23639,23923,19327
+2025-02-01,2025,Q1,EMEA,Shared,G&A,Opex,Facilities,40018,36361,32808
+2025-02-01,2025,Q1,EMEA,Shared,G&A,Opex,Salaries & Benefits,99024,91422,85730
+2025-02-01,2025,Q1,EMEA,Shared,G&A,Opex,Software & Tools,18212,16619,15114
+2025-02-01,2025,Q1,EMEA,Shared,Marketing,Opex,Contractors,13329,12606,10738
+2025-02-01,2025,Q1,EMEA,Shared,Marketing,Opex,Marketing Programs,72204,70751,58789
+2025-02-01,2025,Q1,EMEA,Shared,Marketing,Opex,Salaries & Benefits,65052,62412,57784
+2025-02-01,2025,Q1,EMEA,Shared,Marketing,Opex,Software & Tools,13066,12830,10856
+2025-02-01,2025,Q1,EMEA,Shared,R&D,Opex,Contractors,34525,33653,28898
+2025-02-01,2025,Q1,EMEA,Shared,R&D,Opex,Salaries & Benefits,353824,321048,308430
+2025-02-01,2025,Q1,EMEA,Shared,R&D,Opex,Software & Tools,43322,42667,35488
+2025-02-01,2025,Q1,EMEA,Shared,Sales,Opex,Contractors,39137,38415,32101
+2025-02-01,2025,Q1,EMEA,Shared,Sales,Opex,Salaries & Benefits,226847,234790,197375
+2025-02-01,2025,Q1,EMEA,Shared,Sales,Opex,Software & Tools,19355,20030,16798
+2025-02-01,2025,Q1,EMEA,Shared,Sales,Opex,Travel,34727,33363,29642
+2025-02-01,2025,Q1,LATAM,Shared,Customer Success,Opex,Salaries & Benefits,29055,27945,25612
+2025-02-01,2025,Q1,LATAM,Shared,Customer Success,Opex,Software & Tools,3704,3623,3227
+2025-02-01,2025,Q1,LATAM,Shared,Customer Success,Opex,Travel,3336,3228,2994
+2025-02-01,2025,Q1,LATAM,Shared,G&A,Opex,Contractors,6041,6091,5177
+2025-02-01,2025,Q1,LATAM,Shared,G&A,Opex,Facilities,10299,9686,9023
+2025-02-01,2025,Q1,LATAM,Shared,G&A,Opex,Salaries & Benefits,25533,24804,21215
+2025-02-01,2025,Q1,LATAM,Shared,G&A,Opex,Software & Tools,4676,4492,4276
+2025-02-01,2025,Q1,LATAM,Shared,Marketing,Opex,Contractors,3377,3314,2766
+2025-02-01,2025,Q1,LATAM,Shared,Marketing,Opex,Marketing Programs,18808,18184,15585
+2025-02-01,2025,Q1,LATAM,Shared,Marketing,Opex,Salaries & Benefits,16840,16073,14850
+2025-02-01,2025,Q1,LATAM,Shared,Marketing,Opex,Software & Tools,3359,3463,3008
+2025-02-01,2025,Q1,LATAM,Shared,R&D,Opex,Contractors,9010,8716,7268
+2025-02-01,2025,Q1,LATAM,Shared,R&D,Opex,Salaries & Benefits,90812,83060,73989
+2025-02-01,2025,Q1,LATAM,Shared,R&D,Opex,Software & Tools,11362,10177,9451
+2025-02-01,2025,Q1,LATAM,Shared,Sales,Opex,Contractors,10008,9511,8954
+2025-02-01,2025,Q1,LATAM,Shared,Sales,Opex,Salaries & Benefits,58475,55935,49099
+2025-02-01,2025,Q1,LATAM,Shared,Sales,Opex,Software & Tools,5012,4849,4186
+2025-02-01,2025,Q1,LATAM,Shared,Sales,Opex,Travel,9113,9005,7622
+2025-02-01,2025,Q1,North America,Shared,Customer Success,Opex,Salaries & Benefits,211901,215048,186449
+2025-02-01,2025,Q1,North America,Shared,Customer Success,Opex,Software & Tools,26870,25575,20638
+2025-02-01,2025,Q1,North America,Shared,Customer Success,Opex,Travel,23771,22642,20064
+2025-02-01,2025,Q1,North America,Shared,G&A,Opex,Contractors,43303,43940,37947
+2025-02-01,2025,Q1,North America,Shared,G&A,Opex,Facilities,74253,66676,57377
+2025-02-01,2025,Q1,North America,Shared,G&A,Opex,Salaries & Benefits,183398,185761,165007
+2025-02-01,2025,Q1,North America,Shared,G&A,Opex,Software & Tools,32693,31741,28305
+2025-02-01,2025,Q1,North America,Shared,Marketing,Opex,Contractors,24205,22526,20744
+2025-02-01,2025,Q1,North America,Shared,Marketing,Opex,Marketing Programs,131656,126977,113248
+2025-02-01,2025,Q1,North America,Shared,Marketing,Opex,Salaries & Benefits,121689,115411,105034
+2025-02-01,2025,Q1,North America,Shared,Marketing,Opex,Software & Tools,24141,22763,22105
+2025-02-01,2025,Q1,North America,Shared,R&D,Opex,Contractors,64793,62438,56890
+2025-02-01,2025,Q1,North America,Shared,R&D,Opex,Salaries & Benefits,645985,622720,537330
+2025-02-01,2025,Q1,North America,Shared,R&D,Opex,Software & Tools,78876,75202,65373
+2025-02-01,2025,Q1,North America,Shared,Sales,Opex,Contractors,71633,68884,59957
+2025-02-01,2025,Q1,North America,Shared,Sales,Opex,Salaries & Benefits,422093,411939,378498
+2025-02-01,2025,Q1,North America,Shared,Sales,Opex,Software & Tools,36080,35802,31812
+2025-02-01,2025,Q1,North America,Shared,Sales,Opex,Travel,65177,56872,56157
+2025-03-01,2025,Q1,APAC,Hardware,Not applicable,Revenue,Revenue - Hardware,508922,516300,481627
+2025-03-01,2025,Q1,APAC,Services,Not applicable,Revenue,Revenue - Services,295651,288876,264136
+2025-03-01,2025,Q1,APAC,Subscription,Not applicable,Revenue,Revenue - Subscription,911964,936251,742787
+2025-03-01,2025,Q1,EMEA,Hardware,Not applicable,Revenue,Revenue - Hardware,540694,543970,526627
+2025-03-01,2025,Q1,EMEA,Services,Not applicable,Revenue,Revenue - Services,478131,470964,425720
+2025-03-01,2025,Q1,EMEA,Subscription,Not applicable,Revenue,Revenue - Subscription,1707146,1903633,1402515
+2025-03-01,2025,Q1,LATAM,Hardware,Not applicable,Revenue,Revenue - Hardware,163663,160072,149842
+2025-03-01,2025,Q1,LATAM,Services,Not applicable,Revenue,Revenue - Services,115501,116443,106184
+2025-03-01,2025,Q1,LATAM,Subscription,Not applicable,Revenue,Revenue - Subscription,354037,306006,288878
+2025-03-01,2025,Q1,North America,Hardware,Not applicable,Revenue,Revenue - Hardware,878047,878294,837802
+2025-03-01,2025,Q1,North America,Services,Not applicable,Revenue,Revenue - Services,720122,709154,646518
+2025-03-01,2025,Q1,North America,Subscription,Not applicable,Revenue,Revenue - Subscription,2534154,2634292,2074458
+2025-03-01,2025,Q1,APAC,Services,Not applicable,COGS,COGS - Delivery Labor,183304,182636,161937
+2025-03-01,2025,Q1,APAC,Subscription,Not applicable,COGS,COGS - Hosting & Support,164154,168967,134679
+2025-03-01,2025,Q1,APAC,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,346067,355013,331215
+2025-03-01,2025,Q1,EMEA,Services,Not applicable,COGS,COGS - Delivery Labor,296441,290230,261398
+2025-03-01,2025,Q1,EMEA,Subscription,Not applicable,COGS,COGS - Hosting & Support,307286,349477,257801
+2025-03-01,2025,Q1,EMEA,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,367672,360130,364228
+2025-03-01,2025,Q1,LATAM,Services,Not applicable,COGS,COGS - Delivery Labor,71611,72354,65297
+2025-03-01,2025,Q1,LATAM,Subscription,Not applicable,COGS,COGS - Hosting & Support,63727,54631,52038
+2025-03-01,2025,Q1,LATAM,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,111291,107543,105194
+2025-03-01,2025,Q1,North America,Services,Not applicable,COGS,COGS - Delivery Labor,446476,441536,407947
+2025-03-01,2025,Q1,North America,Subscription,Not applicable,COGS,COGS - Hosting & Support,456148,470647,366732
+2025-03-01,2025,Q1,North America,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,597072,589047,585449
+2025-03-01,2025,Q1,APAC,Shared,Customer Success,Opex,Salaries & Benefits,69654,67166,57185
+2025-03-01,2025,Q1,APAC,Shared,Customer Success,Opex,Software & Tools,8539,8382,7511
+2025-03-01,2025,Q1,APAC,Shared,Customer Success,Opex,Travel,8597,8381,7367
+2025-03-01,2025,Q1,APAC,Shared,G&A,Opex,Contractors,14001,13313,12071
+2025-03-01,2025,Q1,APAC,Shared,G&A,Opex,Facilities,23403,22567,20364
+2025-03-01,2025,Q1,APAC,Shared,G&A,Opex,Salaries & Benefits,59032,57119,49959
+2025-03-01,2025,Q1,APAC,Shared,G&A,Opex,Software & Tools,10897,10265,9389
+2025-03-01,2025,Q1,APAC,Shared,Marketing,Opex,Contractors,7805,7406,6575
+2025-03-01,2025,Q1,APAC,Shared,Marketing,Opex,Marketing Programs,42649,41901,36460
+2025-03-01,2025,Q1,APAC,Shared,Marketing,Opex,Salaries & Benefits,39264,36935,34237
+2025-03-01,2025,Q1,APAC,Shared,Marketing,Opex,Software & Tools,7709,7309,6368
+2025-03-01,2025,Q1,APAC,Shared,R&D,Opex,Contractors,20568,18590,17460
+2025-03-01,2025,Q1,APAC,Shared,R&D,Opex,Salaries & Benefits,212173,201933,179185
+2025-03-01,2025,Q1,APAC,Shared,R&D,Opex,Software & Tools,25650,22920,21265
+2025-03-01,2025,Q1,APAC,Shared,Sales,Opex,Contractors,23116,23391,19758
+2025-03-01,2025,Q1,APAC,Shared,Sales,Opex,Salaries & Benefits,136232,133608,116265
+2025-03-01,2025,Q1,APAC,Shared,Sales,Opex,Software & Tools,11647,10756,9797
+2025-03-01,2025,Q1,APAC,Shared,Sales,Opex,Travel,23023,21410,19504
+2025-03-01,2025,Q1,EMEA,Shared,Customer Success,Opex,Salaries & Benefits,117272,110725,97893
+2025-03-01,2025,Q1,EMEA,Shared,Customer Success,Opex,Software & Tools,14500,14892,12079
+2025-03-01,2025,Q1,EMEA,Shared,Customer Success,Opex,Travel,14421,13717,12661
+2025-03-01,2025,Q1,EMEA,Shared,G&A,Opex,Contractors,23559,23594,19107
+2025-03-01,2025,Q1,EMEA,Shared,G&A,Opex,Facilities,39942,38359,35230
+2025-03-01,2025,Q1,EMEA,Shared,G&A,Opex,Salaries & Benefits,99967,99525,87212
+2025-03-01,2025,Q1,EMEA,Shared,G&A,Opex,Software & Tools,18191,18205,14513
+2025-03-01,2025,Q1,EMEA,Shared,Marketing,Opex,Contractors,13162,13299,11301
+2025-03-01,2025,Q1,EMEA,Shared,Marketing,Opex,Marketing Programs,73434,68851,62442
+2025-03-01,2025,Q1,EMEA,Shared,Marketing,Opex,Salaries & Benefits,66569,65090,58090
+2025-03-01,2025,Q1,EMEA,Shared,Marketing,Opex,Software & Tools,13281,13107,11121
+2025-03-01,2025,Q1,EMEA,Shared,R&D,Opex,Contractors,34366,32701,29399
+2025-03-01,2025,Q1,EMEA,Shared,R&D,Opex,Salaries & Benefits,354808,330940,298230
+2025-03-01,2025,Q1,EMEA,Shared,R&D,Opex,Software & Tools,44622,43766,37548
+2025-03-01,2025,Q1,EMEA,Shared,Sales,Opex,Contractors,38077,36321,33646
+2025-03-01,2025,Q1,EMEA,Shared,Sales,Opex,Salaries & Benefits,234245,222557,193069
+2025-03-01,2025,Q1,EMEA,Shared,Sales,Opex,Software & Tools,19680,18246,15886
+2025-03-01,2025,Q1,EMEA,Shared,Sales,Opex,Travel,38979,36856,33718
+2025-03-01,2025,Q1,LATAM,Shared,Customer Success,Opex,Salaries & Benefits,30067,29229,25709
+2025-03-01,2025,Q1,LATAM,Shared,Customer Success,Opex,Software & Tools,3724,3473,3294
+2025-03-01,2025,Q1,LATAM,Shared,Customer Success,Opex,Travel,3787,3543,3278
+2025-03-01,2025,Q1,LATAM,Shared,G&A,Opex,Contractors,6148,5837,5356
+2025-03-01,2025,Q1,LATAM,Shared,G&A,Opex,Facilities,10323,10456,8870
+2025-03-01,2025,Q1,LATAM,Shared,G&A,Opex,Salaries & Benefits,26134,24794,21753
+2025-03-01,2025,Q1,LATAM,Shared,G&A,Opex,Software & Tools,4767,4465,3869
+2025-03-01,2025,Q1,LATAM,Shared,Marketing,Opex,Contractors,3421,3300,2960
+2025-03-01,2025,Q1,LATAM,Shared,Marketing,Opex,Marketing Programs,18914,17553,15665
+2025-03-01,2025,Q1,LATAM,Shared,Marketing,Opex,Salaries & Benefits,16487,16468,14657
+2025-03-01,2025,Q1,LATAM,Shared,Marketing,Opex,Software & Tools,3369,3146,2854
+2025-03-01,2025,Q1,LATAM,Shared,R&D,Opex,Contractors,9129,8594,8167
+2025-03-01,2025,Q1,LATAM,Shared,R&D,Opex,Salaries & Benefits,93152,80808,78206
+2025-03-01,2025,Q1,LATAM,Shared,R&D,Opex,Software & Tools,11541,10842,9683
+2025-03-01,2025,Q1,LATAM,Shared,Sales,Opex,Contractors,9947,9245,8851
+2025-03-01,2025,Q1,LATAM,Shared,Sales,Opex,Salaries & Benefits,59032,55872,48599
+2025-03-01,2025,Q1,LATAM,Shared,Sales,Opex,Software & Tools,5016,4704,4460
+2025-03-01,2025,Q1,LATAM,Shared,Sales,Opex,Travel,10422,9681,8716
+2025-03-01,2025,Q1,North America,Shared,Customer Success,Opex,Salaries & Benefits,213358,201539,188052
+2025-03-01,2025,Q1,North America,Shared,Customer Success,Opex,Software & Tools,26704,26177,23777
+2025-03-01,2025,Q1,North America,Shared,Customer Success,Opex,Travel,26882,26457,23058
+2025-03-01,2025,Q1,North America,Shared,G&A,Opex,Contractors,43676,41880,37182
+2025-03-01,2025,Q1,North America,Shared,G&A,Opex,Facilities,73430,73481,64821
+2025-03-01,2025,Q1,North America,Shared,G&A,Opex,Salaries & Benefits,185790,177747,161610
+2025-03-01,2025,Q1,North America,Shared,G&A,Opex,Software & Tools,33733,32749,28743
+2025-03-01,2025,Q1,North America,Shared,Marketing,Opex,Contractors,23592,22880,20476
+2025-03-01,2025,Q1,North America,Shared,Marketing,Opex,Marketing Programs,133940,136219,114674
+2025-03-01,2025,Q1,North America,Shared,Marketing,Opex,Salaries & Benefits,120385,119252,105983
+2025-03-01,2025,Q1,North America,Shared,Marketing,Opex,Software & Tools,24002,24367,20979
+2025-03-01,2025,Q1,North America,Shared,R&D,Opex,Contractors,64409,65199,58020
+2025-03-01,2025,Q1,North America,Shared,R&D,Opex,Salaries & Benefits,658466,594106,564009
+2025-03-01,2025,Q1,North America,Shared,R&D,Opex,Software & Tools,81434,78534,66783
+2025-03-01,2025,Q1,North America,Shared,Sales,Opex,Contractors,73182,72212,62241
+2025-03-01,2025,Q1,North America,Shared,Sales,Opex,Salaries & Benefits,423419,398240,391530
+2025-03-01,2025,Q1,North America,Shared,Sales,Opex,Software & Tools,36949,35365,28853
+2025-03-01,2025,Q1,North America,Shared,Sales,Opex,Travel,70525,68651,64288
+2025-04-01,2025,Q2,APAC,Hardware,Not applicable,Revenue,Revenue - Hardware,515570,514025,501515
+2025-04-01,2025,Q2,APAC,Services,Not applicable,Revenue,Revenue - Services,302455,292942,271036
+2025-04-01,2025,Q2,APAC,Subscription,Not applicable,Revenue,Revenue - Subscription,939966,928420,763514
+2025-04-01,2025,Q2,EMEA,Hardware,Not applicable,Revenue,Revenue - Hardware,545925,551331,523084
+2025-04-01,2025,Q2,EMEA,Services,Not applicable,Revenue,Revenue - Services,479575,471104,430989
+2025-04-01,2025,Q2,EMEA,Subscription,Not applicable,Revenue,Revenue - Subscription,1738358,1969615,1448771
+2025-04-01,2025,Q2,LATAM,Hardware,Not applicable,Revenue,Revenue - Hardware,165493,157829,147802
+2025-04-01,2025,Q2,LATAM,Services,Not applicable,Revenue,Revenue - Services,115637,115017,107239
+2025-04-01,2025,Q2,LATAM,Subscription,Not applicable,Revenue,Revenue - Subscription,360882,312583,298976
+2025-04-01,2025,Q2,North America,Hardware,Not applicable,Revenue,Revenue - Hardware,881077,862297,821435
+2025-04-01,2025,Q2,North America,Services,Not applicable,Revenue,Revenue - Services,722792,730774,642663
+2025-04-01,2025,Q2,North America,Subscription,Not applicable,Revenue,Revenue - Subscription,2549064,2678105,2060318
+2025-04-01,2025,Q2,APAC,Services,Not applicable,COGS,COGS - Delivery Labor,187522,184551,170319
+2025-04-01,2025,Q2,APAC,Subscription,Not applicable,COGS,COGS - Hosting & Support,169194,177740,139772
+2025-04-01,2025,Q2,APAC,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,350588,369894,333372
+2025-04-01,2025,Q2,EMEA,Services,Not applicable,COGS,COGS - Delivery Labor,297336,297170,275119
+2025-04-01,2025,Q2,EMEA,Subscription,Not applicable,COGS,COGS - Hosting & Support,312904,361805,260982
+2025-04-01,2025,Q2,EMEA,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,371229,368905,360200
+2025-04-01,2025,Q2,LATAM,Services,Not applicable,COGS,COGS - Delivery Labor,71695,69317,64436
+2025-04-01,2025,Q2,LATAM,Subscription,Not applicable,COGS,COGS - Hosting & Support,64959,55914,54945
+2025-04-01,2025,Q2,LATAM,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,112535,108105,100067
+2025-04-01,2025,Q2,North America,Services,Not applicable,COGS,COGS - Delivery Labor,448131,457527,408016
+2025-04-01,2025,Q2,North America,Subscription,Not applicable,COGS,COGS - Hosting & Support,458832,482169,368638
+2025-04-01,2025,Q2,North America,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,599132,584428,572970
+2025-04-01,2025,Q2,APAC,Shared,Customer Success,Opex,Salaries & Benefits,69761,66812,58643
+2025-04-01,2025,Q2,APAC,Shared,Customer Success,Opex,Software & Tools,8684,8182,7314
+2025-04-01,2025,Q2,APAC,Shared,Customer Success,Opex,Travel,8783,7974,7361
+2025-04-01,2025,Q2,APAC,Shared,G&A,Opex,Contractors,14253,18378,11750
+2025-04-01,2025,Q2,APAC,Shared,G&A,Opex,Facilities,24057,23727,20115
+2025-04-01,2025,Q2,APAC,Shared,G&A,Opex,Salaries & Benefits,60350,55856,53267
+2025-04-01,2025,Q2,APAC,Shared,G&A,Opex,Software & Tools,10780,10419,9183
+2025-04-01,2025,Q2,APAC,Shared,Marketing,Opex,Contractors,7887,7266,6952
+2025-04-01,2025,Q2,APAC,Shared,Marketing,Opex,Marketing Programs,43540,42024,35648
+2025-04-01,2025,Q2,APAC,Shared,Marketing,Opex,Salaries & Benefits,39444,37015,33221
+2025-04-01,2025,Q2,APAC,Shared,Marketing,Opex,Software & Tools,7899,7598,6867
+2025-04-01,2025,Q2,APAC,Shared,R&D,Opex,Contractors,20992,19986,18351
+2025-04-01,2025,Q2,APAC,Shared,R&D,Opex,Salaries & Benefits,213181,202602,180080
+2025-04-01,2025,Q2,APAC,Shared,R&D,Opex,Software & Tools,26019,24733,21969
+2025-04-01,2025,Q2,APAC,Shared,Sales,Opex,Contractors,23663,23027,20513
+2025-04-01,2025,Q2,APAC,Shared,Sales,Opex,Salaries & Benefits,138346,126436,114184
+2025-04-01,2025,Q2,APAC,Shared,Sales,Opex,Software & Tools,11887,11404,10544
+2025-04-01,2025,Q2,APAC,Shared,Sales,Opex,Travel,23574,22863,21098
+2025-04-01,2025,Q2,EMEA,Shared,Customer Success,Opex,Salaries & Benefits,117725,117397,102719
+2025-04-01,2025,Q2,EMEA,Shared,Customer Success,Opex,Software & Tools,14519,14205,12574
+2025-04-01,2025,Q2,EMEA,Shared,Customer Success,Opex,Travel,14602,13231,12725
+2025-04-01,2025,Q2,EMEA,Shared,G&A,Opex,Contractors,24013,33321,19491
+2025-04-01,2025,Q2,EMEA,Shared,G&A,Opex,Facilities,40349,39569,32714
+2025-04-01,2025,Q2,EMEA,Shared,G&A,Opex,Salaries & Benefits,99401,97035,84372
+2025-04-01,2025,Q2,EMEA,Shared,G&A,Opex,Software & Tools,18306,16676,15693
+2025-04-01,2025,Q2,EMEA,Shared,Marketing,Opex,Contractors,13012,13251,11553
+2025-04-01,2025,Q2,EMEA,Shared,Marketing,Opex,Marketing Programs,72569,70472,67710
+2025-04-01,2025,Q2,EMEA,Shared,Marketing,Opex,Salaries & Benefits,66255,64417,54829
+2025-04-01,2025,Q2,EMEA,Shared,Marketing,Opex,Software & Tools,13116,13317,11367
+2025-04-01,2025,Q2,EMEA,Shared,R&D,Opex,Contractors,35291,34368,31249
+2025-04-01,2025,Q2,EMEA,Shared,R&D,Opex,Salaries & Benefits,363113,329464,312563
+2025-04-01,2025,Q2,EMEA,Shared,R&D,Opex,Software & Tools,43941,42983,37268
+2025-04-01,2025,Q2,EMEA,Shared,Sales,Opex,Contractors,39456,35877,35769
+2025-04-01,2025,Q2,EMEA,Shared,Sales,Opex,Salaries & Benefits,234593,229848,204951
+2025-04-01,2025,Q2,EMEA,Shared,Sales,Opex,Software & Tools,19865,17743,16676
+2025-04-01,2025,Q2,EMEA,Shared,Sales,Opex,Travel,39828,38771,32472
+2025-04-01,2025,Q2,LATAM,Shared,Customer Success,Opex,Salaries & Benefits,30378,28374,26887
+2025-04-01,2025,Q2,LATAM,Shared,Customer Success,Opex,Software & Tools,3823,3617,3414
+2025-04-01,2025,Q2,LATAM,Shared,Customer Success,Opex,Travel,3847,3794,3172
+2025-04-01,2025,Q2,LATAM,Shared,G&A,Opex,Contractors,6189,8167,5335
+2025-04-01,2025,Q2,LATAM,Shared,G&A,Opex,Facilities,10546,9267,9086
+2025-04-01,2025,Q2,LATAM,Shared,G&A,Opex,Salaries & Benefits,26208,25312,21683
+2025-04-01,2025,Q2,LATAM,Shared,G&A,Opex,Software & Tools,4823,4738,3985
+2025-04-01,2025,Q2,LATAM,Shared,Marketing,Opex,Contractors,3408,3109,2919
+2025-04-01,2025,Q2,LATAM,Shared,Marketing,Opex,Marketing Programs,18601,18716,16578
+2025-04-01,2025,Q2,LATAM,Shared,Marketing,Opex,Salaries & Benefits,17134,16833,14578
+2025-04-01,2025,Q2,LATAM,Shared,Marketing,Opex,Software & Tools,3457,3264,3130
+2025-04-01,2025,Q2,LATAM,Shared,R&D,Opex,Contractors,9015,8537,7993
+2025-04-01,2025,Q2,LATAM,Shared,R&D,Opex,Salaries & Benefits,92604,88877,81681
+2025-04-01,2025,Q2,LATAM,Shared,R&D,Opex,Software & Tools,11383,11468,9245
+2025-04-01,2025,Q2,LATAM,Shared,Sales,Opex,Contractors,10445,9761,8703
+2025-04-01,2025,Q2,LATAM,Shared,Sales,Opex,Salaries & Benefits,60485,57440,52384
+2025-04-01,2025,Q2,LATAM,Shared,Sales,Opex,Software & Tools,5145,4779,4120
+2025-04-01,2025,Q2,LATAM,Shared,Sales,Opex,Travel,10203,9786,8862
+2025-04-01,2025,Q2,North America,Shared,Customer Success,Opex,Salaries & Benefits,217115,208250,189129
+2025-04-01,2025,Q2,North America,Shared,Customer Success,Opex,Software & Tools,27089,25830,23809
+2025-04-01,2025,Q2,North America,Shared,Customer Success,Opex,Travel,26945,25588,24128
+2025-04-01,2025,Q2,North America,Shared,G&A,Opex,Contractors,43759,58576,36241
+2025-04-01,2025,Q2,North America,Shared,G&A,Opex,Facilities,73129,73452,69999
+2025-04-01,2025,Q2,North America,Shared,G&A,Opex,Salaries & Benefits,187216,184721,156645
+2025-04-01,2025,Q2,North America,Shared,G&A,Opex,Software & Tools,33924,32986,29237
+2025-04-01,2025,Q2,North America,Shared,Marketing,Opex,Contractors,24240,23665,20569
+2025-04-01,2025,Q2,North America,Shared,Marketing,Opex,Marketing Programs,135850,130320,112021
+2025-04-01,2025,Q2,North America,Shared,Marketing,Opex,Salaries & Benefits,123784,125547,102099
+2025-04-01,2025,Q2,North America,Shared,Marketing,Opex,Software & Tools,24612,24301,20483
+2025-04-01,2025,Q2,North America,Shared,R&D,Opex,Contractors,67442,60548,56633
+2025-04-01,2025,Q2,North America,Shared,R&D,Opex,Salaries & Benefits,678910,597886,545882
+2025-04-01,2025,Q2,North America,Shared,R&D,Opex,Software & Tools,81956,78984,71955
+2025-04-01,2025,Q2,North America,Shared,Sales,Opex,Contractors,73134,71571,62139
+2025-04-01,2025,Q2,North America,Shared,Sales,Opex,Salaries & Benefits,430451,405574,370399
+2025-04-01,2025,Q2,North America,Shared,Sales,Opex,Software & Tools,36286,34441,32360
+2025-04-01,2025,Q2,North America,Shared,Sales,Opex,Travel,73236,67536,64621
+2025-05-01,2025,Q2,APAC,Hardware,Not applicable,Revenue,Revenue - Hardware,519043,518696,489902
+2025-05-01,2025,Q2,APAC,Services,Not applicable,Revenue,Revenue - Services,315976,323639,283894
+2025-05-01,2025,Q2,APAC,Subscription,Not applicable,Revenue,Revenue - Subscription,949647,974779,800545
+2025-05-01,2025,Q2,EMEA,Hardware,Not applicable,Revenue,Revenue - Hardware,560758,549086,505186
+2025-05-01,2025,Q2,EMEA,Services,Not applicable,Revenue,Revenue - Services,499242,487948,457188
+2025-05-01,2025,Q2,EMEA,Subscription,Not applicable,Revenue,Revenue - Subscription,1822196,2067162,1454211
+2025-05-01,2025,Q2,LATAM,Hardware,Not applicable,Revenue,Revenue - Hardware,166622,163669,156680
+2025-05-01,2025,Q2,LATAM,Services,Not applicable,Revenue,Revenue - Services,121105,118579,109432
+2025-05-01,2025,Q2,LATAM,Subscription,Not applicable,Revenue,Revenue - Subscription,363135,331548,305588
+2025-05-01,2025,Q2,North America,Hardware,Not applicable,Revenue,Revenue - Hardware,884526,889869,846079
+2025-05-01,2025,Q2,North America,Services,Not applicable,Revenue,Revenue - Services,742891,738228,664002
+2025-05-01,2025,Q2,North America,Subscription,Not applicable,Revenue,Revenue - Subscription,2691601,2790033,2198003
+2025-05-01,2025,Q2,APAC,Services,Not applicable,COGS,COGS - Delivery Labor,195905,196824,179442
+2025-05-01,2025,Q2,APAC,Subscription,Not applicable,COGS,COGS - Hosting & Support,170937,172978,146891
+2025-05-01,2025,Q2,APAC,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,352949,368466,333709
+2025-05-01,2025,Q2,EMEA,Services,Not applicable,COGS,COGS - Delivery Labor,309530,313385,290911
+2025-05-01,2025,Q2,EMEA,Subscription,Not applicable,COGS,COGS - Hosting & Support,327995,365801,256085
+2025-05-01,2025,Q2,EMEA,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,381315,373299,334070
+2025-05-01,2025,Q2,LATAM,Services,Not applicable,COGS,COGS - Delivery Labor,75085,74480,67472
+2025-05-01,2025,Q2,LATAM,Subscription,Not applicable,COGS,COGS - Hosting & Support,65364,58872,54057
+2025-05-01,2025,Q2,LATAM,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,113303,113952,101917
+2025-05-01,2025,Q2,North America,Services,Not applicable,COGS,COGS - Delivery Labor,460592,460350,408752
+2025-05-01,2025,Q2,North America,Subscription,Not applicable,COGS,COGS - Hosting & Support,484488,492010,411852
+2025-05-01,2025,Q2,North America,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,601477,605857,575762
+2025-05-01,2025,Q2,APAC,Shared,Customer Success,Opex,Salaries & Benefits,70406,66390,58473
+2025-05-01,2025,Q2,APAC,Shared,Customer Success,Opex,Software & Tools,8961,8808,7468
+2025-05-01,2025,Q2,APAC,Shared,Customer Success,Opex,Travel,8974,8297,7383
+2025-05-01,2025,Q2,APAC,Shared,G&A,Opex,Contractors,14588,20095,12382
+2025-05-01,2025,Q2,APAC,Shared,G&A,Opex,Facilities,23981,23951,21251
+2025-05-01,2025,Q2,APAC,Shared,G&A,Opex,Salaries & Benefits,60849,56731,52643
+2025-05-01,2025,Q2,APAC,Shared,G&A,Opex,Software & Tools,10882,11170,9222
+2025-05-01,2025,Q2,APAC,Shared,Marketing,Opex,Contractors,8046,7569,6787
+2025-05-01,2025,Q2,APAC,Shared,Marketing,Opex,Marketing Programs,44059,44664,35680
+2025-05-01,2025,Q2,APAC,Shared,Marketing,Opex,Salaries & Benefits,39541,36947,34367
+2025-05-01,2025,Q2,APAC,Shared,Marketing,Opex,Software & Tools,7890,7440,6480
+2025-05-01,2025,Q2,APAC,Shared,R&D,Opex,Contractors,21262,19348,17937
+2025-05-01,2025,Q2,APAC,Shared,R&D,Opex,Salaries & Benefits,217907,186877,182535
+2025-05-01,2025,Q2,APAC,Shared,R&D,Opex,Software & Tools,26611,25428,23262
+2025-05-01,2025,Q2,APAC,Shared,Sales,Opex,Contractors,23792,22020,20240
+2025-05-01,2025,Q2,APAC,Shared,Sales,Opex,Salaries & Benefits,138761,130724,119360
+2025-05-01,2025,Q2,APAC,Shared,Sales,Opex,Software & Tools,11898,11032,9722
+2025-05-01,2025,Q2,APAC,Shared,Sales,Opex,Travel,23704,23493,20074
+2025-05-01,2025,Q2,EMEA,Shared,Customer Success,Opex,Salaries & Benefits,119281,115892,100414
+2025-05-01,2025,Q2,EMEA,Shared,Customer Success,Opex,Software & Tools,14663,13824,12150
+2025-05-01,2025,Q2,EMEA,Shared,Customer Success,Opex,Travel,14621,14962,12644
+2025-05-01,2025,Q2,EMEA,Shared,G&A,Opex,Contractors,24249,34179,20627
+2025-05-01,2025,Q2,EMEA,Shared,G&A,Opex,Facilities,41016,39347,33429
+2025-05-01,2025,Q2,EMEA,Shared,G&A,Opex,Salaries & Benefits,102194,97518,90449
+2025-05-01,2025,Q2,EMEA,Shared,G&A,Opex,Software & Tools,18674,16884,16045
+2025-05-01,2025,Q2,EMEA,Shared,Marketing,Opex,Contractors,13371,12350,11281
+2025-05-01,2025,Q2,EMEA,Shared,Marketing,Opex,Marketing Programs,73735,72407,61938
+2025-05-01,2025,Q2,EMEA,Shared,Marketing,Opex,Salaries & Benefits,67097,68594,53894
+2025-05-01,2025,Q2,EMEA,Shared,Marketing,Opex,Software & Tools,13374,12712,11377
+2025-05-01,2025,Q2,EMEA,Shared,R&D,Opex,Contractors,35383,35971,30155
+2025-05-01,2025,Q2,EMEA,Shared,R&D,Opex,Salaries & Benefits,367625,339235,311963
+2025-05-01,2025,Q2,EMEA,Shared,R&D,Opex,Software & Tools,45041,43274,37036
+2025-05-01,2025,Q2,EMEA,Shared,Sales,Opex,Contractors,40075,39806,35459
+2025-05-01,2025,Q2,EMEA,Shared,Sales,Opex,Salaries & Benefits,236069,245178,212795
+2025-05-01,2025,Q2,EMEA,Shared,Sales,Opex,Software & Tools,20416,19002,17218
+2025-05-01,2025,Q2,EMEA,Shared,Sales,Opex,Travel,40457,38630,34430
+2025-05-01,2025,Q2,LATAM,Shared,Customer Success,Opex,Salaries & Benefits,30680,29458,26522
+2025-05-01,2025,Q2,LATAM,Shared,Customer Success,Opex,Software & Tools,3828,3567,3191
+2025-05-01,2025,Q2,LATAM,Shared,Customer Success,Opex,Travel,3917,3715,3432
+2025-05-01,2025,Q2,LATAM,Shared,G&A,Opex,Contractors,6269,8322,5356
+2025-05-01,2025,Q2,LATAM,Shared,G&A,Opex,Facilities,10801,10579,9011
+2025-05-01,2025,Q2,LATAM,Shared,G&A,Opex,Salaries & Benefits,26556,25787,23205
+2025-05-01,2025,Q2,LATAM,Shared,G&A,Opex,Software & Tools,4792,4617,4243
+2025-05-01,2025,Q2,LATAM,Shared,Marketing,Opex,Contractors,3469,3385,2985
+2025-05-01,2025,Q2,LATAM,Shared,Marketing,Opex,Marketing Programs,18850,18194,16054
+2025-05-01,2025,Q2,LATAM,Shared,Marketing,Opex,Salaries & Benefits,17117,16578,14741
+2025-05-01,2025,Q2,LATAM,Shared,Marketing,Opex,Software & Tools,3487,3526,3066
+2025-05-01,2025,Q2,LATAM,Shared,R&D,Opex,Contractors,9035,8869,7958
+2025-05-01,2025,Q2,LATAM,Shared,R&D,Opex,Salaries & Benefits,93617,86621,76610
+2025-05-01,2025,Q2,LATAM,Shared,R&D,Opex,Software & Tools,11446,10871,9961
+2025-05-01,2025,Q2,LATAM,Shared,Sales,Opex,Contractors,10506,10620,8892
+2025-05-01,2025,Q2,LATAM,Shared,Sales,Opex,Salaries & Benefits,60684,56842,51103
+2025-05-01,2025,Q2,LATAM,Shared,Sales,Opex,Software & Tools,5229,4898,4381
+2025-05-01,2025,Q2,LATAM,Shared,Sales,Opex,Travel,10476,10085,8931
+2025-05-01,2025,Q2,North America,Shared,Customer Success,Opex,Salaries & Benefits,218217,211986,194773
+2025-05-01,2025,Q2,North America,Shared,Customer Success,Opex,Software & Tools,27632,26414,23469
+2025-05-01,2025,Q2,North America,Shared,Customer Success,Opex,Travel,28041,26667,22441
+2025-05-01,2025,Q2,North America,Shared,G&A,Opex,Contractors,44645,59245,39407
+2025-05-01,2025,Q2,North America,Shared,G&A,Opex,Facilities,75900,72220,60993
+2025-05-01,2025,Q2,North America,Shared,G&A,Opex,Salaries & Benefits,188346,180311,161166
+2025-05-01,2025,Q2,North America,Shared,G&A,Opex,Software & Tools,34321,33347,30196
+2025-05-01,2025,Q2,North America,Shared,Marketing,Opex,Contractors,24176,23937,21071
+2025-05-01,2025,Q2,North America,Shared,Marketing,Opex,Marketing Programs,137089,135782,110614
+2025-05-01,2025,Q2,North America,Shared,Marketing,Opex,Salaries & Benefits,120961,116961,105146
+2025-05-01,2025,Q2,North America,Shared,Marketing,Opex,Software & Tools,24758,23791,21350
+2025-05-01,2025,Q2,North America,Shared,R&D,Opex,Contractors,66235,64178,55120
+2025-05-01,2025,Q2,North America,Shared,R&D,Opex,Salaries & Benefits,676427,637277,600575
+2025-05-01,2025,Q2,North America,Shared,R&D,Opex,Software & Tools,82836,79439,72887
+2025-05-01,2025,Q2,North America,Shared,Sales,Opex,Contractors,73882,73042,64480
+2025-05-01,2025,Q2,North America,Shared,Sales,Opex,Salaries & Benefits,442853,420288,357922
+2025-05-01,2025,Q2,North America,Shared,Sales,Opex,Software & Tools,37096,35978,31798
+2025-05-01,2025,Q2,North America,Shared,Sales,Opex,Travel,74966,67237,61242
+2025-06-01,2025,Q2,APAC,Hardware,Not applicable,Revenue,Revenue - Hardware,532782,508040,484543
+2025-06-01,2025,Q2,APAC,Services,Not applicable,Revenue,Revenue - Services,313793,310943,297052
+2025-06-01,2025,Q2,APAC,Subscription,Not applicable,Revenue,Revenue - Subscription,1001101,1046386,830691
+2025-06-01,2025,Q2,EMEA,Hardware,Not applicable,Revenue,Revenue - Hardware,564927,578061,545498
+2025-06-01,2025,Q2,EMEA,Services,Not applicable,Revenue,Revenue - Services,511460,507245,460429
+2025-06-01,2025,Q2,EMEA,Subscription,Not applicable,Revenue,Revenue - Subscription,1915947,2166830,1557522
+2025-06-01,2025,Q2,LATAM,Hardware,Not applicable,Revenue,Revenue - Hardware,172398,169419,165097
+2025-06-01,2025,Q2,LATAM,Services,Not applicable,Revenue,Revenue - Services,123686,116314,112171
+2025-06-01,2025,Q2,LATAM,Subscription,Not applicable,Revenue,Revenue - Subscription,375155,345806,312473
+2025-06-01,2025,Q2,North America,Hardware,Not applicable,Revenue,Revenue - Hardware,925997,897391,849248
+2025-06-01,2025,Q2,North America,Services,Not applicable,Revenue,Revenue - Services,764532,747211,686040
+2025-06-01,2025,Q2,North America,Subscription,Not applicable,Revenue,Revenue - Subscription,2780091,2903792,2226526
+2025-06-01,2025,Q2,APAC,Services,Not applicable,COGS,COGS - Delivery Labor,194551,195478,184548
+2025-06-01,2025,Q2,APAC,Subscription,Not applicable,COGS,COGS - Hosting & Support,180198,186987,148060
+2025-06-01,2025,Q2,APAC,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,362292,372067,324266
+2025-06-01,2025,Q2,EMEA,Services,Not applicable,COGS,COGS - Delivery Labor,317105,313802,287480
+2025-06-01,2025,Q2,EMEA,Subscription,Not applicable,COGS,COGS - Hosting & Support,344871,392717,282481
+2025-06-01,2025,Q2,EMEA,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,384150,390596,373649
+2025-06-01,2025,Q2,LATAM,Services,Not applicable,COGS,COGS - Delivery Labor,76685,71255,69558
+2025-06-01,2025,Q2,LATAM,Subscription,Not applicable,COGS,COGS - Hosting & Support,67528,62841,54518
+2025-06-01,2025,Q2,LATAM,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,117231,110564,114053
+2025-06-01,2025,Q2,North America,Services,Not applicable,COGS,COGS - Delivery Labor,474010,466382,400415
+2025-06-01,2025,Q2,North America,Subscription,Not applicable,COGS,COGS - Hosting & Support,500416,541344,409881
+2025-06-01,2025,Q2,North America,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,629678,609142,577533
+2025-06-01,2025,Q2,APAC,Shared,Customer Success,Opex,Salaries & Benefits,69907,67592,58917
+2025-06-01,2025,Q2,APAC,Shared,Customer Success,Opex,Software & Tools,8880,8757,7660
+2025-06-01,2025,Q2,APAC,Shared,Customer Success,Opex,Travel,7924,7764,6773
+2025-06-01,2025,Q2,APAC,Shared,G&A,Opex,Contractors,14357,19676,11761
+2025-06-01,2025,Q2,APAC,Shared,G&A,Opex,Facilities,24347,22988,20816
+2025-06-01,2025,Q2,APAC,Shared,G&A,Opex,Salaries & Benefits,60969,56234,53436
+2025-06-01,2025,Q2,APAC,Shared,G&A,Opex,Software & Tools,11167,10959,9607
+2025-06-01,2025,Q2,APAC,Shared,Marketing,Opex,Contractors,8038,7448,6913
+2025-06-01,2025,Q2,APAC,Shared,Marketing,Opex,Marketing Programs,44596,42385,38646
+2025-06-01,2025,Q2,APAC,Shared,Marketing,Opex,Salaries & Benefits,40549,38253,33129
+2025-06-01,2025,Q2,APAC,Shared,Marketing,Opex,Software & Tools,8088,7930,7000
+2025-06-01,2025,Q2,APAC,Shared,R&D,Opex,Contractors,21076,21587,17869
+2025-06-01,2025,Q2,APAC,Shared,R&D,Opex,Salaries & Benefits,214882,191245,185499
+2025-06-01,2025,Q2,APAC,Shared,R&D,Opex,Software & Tools,26921,25607,22486
+2025-06-01,2025,Q2,APAC,Shared,Sales,Opex,Contractors,24019,23284,19122
+2025-06-01,2025,Q2,APAC,Shared,Sales,Opex,Salaries & Benefits,139028,130193,119297
+2025-06-01,2025,Q2,APAC,Shared,Sales,Opex,Software & Tools,12088,11563,10681
+2025-06-01,2025,Q2,APAC,Shared,Sales,Opex,Travel,21699,20632,18400
+2025-06-01,2025,Q2,EMEA,Shared,Customer Success,Opex,Salaries & Benefits,117867,113715,106933
+2025-06-01,2025,Q2,EMEA,Shared,Customer Success,Opex,Software & Tools,15130,14663,12620
+2025-06-01,2025,Q2,EMEA,Shared,Customer Success,Opex,Travel,13368,12700,11572
+2025-06-01,2025,Q2,EMEA,Shared,G&A,Opex,Contractors,24342,32265,21999
+2025-06-01,2025,Q2,EMEA,Shared,G&A,Opex,Facilities,41572,37016,34495
+2025-06-01,2025,Q2,EMEA,Shared,G&A,Opex,Salaries & Benefits,104862,96026,85639
+2025-06-01,2025,Q2,EMEA,Shared,G&A,Opex,Software & Tools,18880,18628,16532
+2025-06-01,2025,Q2,EMEA,Shared,Marketing,Opex,Contractors,13402,13010,11693
+2025-06-01,2025,Q2,EMEA,Shared,Marketing,Opex,Marketing Programs,75515,71854,63097
+2025-06-01,2025,Q2,EMEA,Shared,Marketing,Opex,Salaries & Benefits,68445,65213,58662
+2025-06-01,2025,Q2,EMEA,Shared,Marketing,Opex,Software & Tools,13292,13218,11204
+2025-06-01,2025,Q2,EMEA,Shared,R&D,Opex,Contractors,35814,35728,30524
+2025-06-01,2025,Q2,EMEA,Shared,R&D,Opex,Salaries & Benefits,368361,347146,323247
+2025-06-01,2025,Q2,EMEA,Shared,R&D,Opex,Software & Tools,45276,45473,38667
+2025-06-01,2025,Q2,EMEA,Shared,Sales,Opex,Contractors,40656,39338,34821
+2025-06-01,2025,Q2,EMEA,Shared,Sales,Opex,Salaries & Benefits,235566,239107,201620
+2025-06-01,2025,Q2,EMEA,Shared,Sales,Opex,Software & Tools,20443,19361,17402
+2025-06-01,2025,Q2,EMEA,Shared,Sales,Opex,Travel,36534,34927,31446
+2025-06-01,2025,Q2,LATAM,Shared,Customer Success,Opex,Salaries & Benefits,31786,27883,26296
+2025-06-01,2025,Q2,LATAM,Shared,Customer Success,Opex,Software & Tools,3856,3859,3404
+2025-06-01,2025,Q2,LATAM,Shared,Customer Success,Opex,Travel,3545,3435,2957
+2025-06-01,2025,Q2,LATAM,Shared,G&A,Opex,Contractors,6396,8748,5535
+2025-06-01,2025,Q2,LATAM,Shared,G&A,Opex,Facilities,10653,9905,8614
+2025-06-01,2025,Q2,LATAM,Shared,G&A,Opex,Salaries & Benefits,26666,25137,23017
+2025-06-01,2025,Q2,LATAM,Shared,G&A,Opex,Software & Tools,4896,4888,4138
+2025-06-01,2025,Q2,LATAM,Shared,Marketing,Opex,Contractors,3520,3570,2865
+2025-06-01,2025,Q2,LATAM,Shared,Marketing,Opex,Marketing Programs,19141,18804,16551
+2025-06-01,2025,Q2,LATAM,Shared,Marketing,Opex,Salaries & Benefits,17507,16896,14952
+2025-06-01,2025,Q2,LATAM,Shared,Marketing,Opex,Software & Tools,3488,3316,2846
+2025-06-01,2025,Q2,LATAM,Shared,R&D,Opex,Contractors,9336,8678,7715
+2025-06-01,2025,Q2,LATAM,Shared,R&D,Opex,Salaries & Benefits,95899,87864,85648
+2025-06-01,2025,Q2,LATAM,Shared,R&D,Opex,Software & Tools,11700,11660,9781
+2025-06-01,2025,Q2,LATAM,Shared,Sales,Opex,Contractors,10491,10640,8798
+2025-06-01,2025,Q2,LATAM,Shared,Sales,Opex,Salaries & Benefits,60630,57731,50431
+2025-06-01,2025,Q2,LATAM,Shared,Sales,Opex,Software & Tools,5230,5146,4508
+2025-06-01,2025,Q2,LATAM,Shared,Sales,Opex,Travel,9434,8989,8362
+2025-06-01,2025,Q2,North America,Shared,Customer Success,Opex,Salaries & Benefits,223858,212498,194915
+2025-06-01,2025,Q2,North America,Shared,Customer Success,Opex,Software & Tools,27629,25626,24378
+2025-06-01,2025,Q2,North America,Shared,Customer Success,Opex,Travel,24647,24020,21624
+2025-06-01,2025,Q2,North America,Shared,G&A,Opex,Contractors,45806,63007,39906
+2025-06-01,2025,Q2,North America,Shared,G&A,Opex,Facilities,75638,75116,65390
+2025-06-01,2025,Q2,North America,Shared,G&A,Opex,Salaries & Benefits,193172,179822,167690
+2025-06-01,2025,Q2,North America,Shared,G&A,Opex,Software & Tools,34473,33886,29442
+2025-06-01,2025,Q2,North America,Shared,Marketing,Opex,Contractors,25103,23097,20724
+2025-06-01,2025,Q2,North America,Shared,Marketing,Opex,Marketing Programs,137388,125277,114231
+2025-06-01,2025,Q2,North America,Shared,Marketing,Opex,Salaries & Benefits,125600,121002,110526
+2025-06-01,2025,Q2,North America,Shared,Marketing,Opex,Software & Tools,24838,23697,21281
+2025-06-01,2025,Q2,North America,Shared,R&D,Opex,Contractors,66173,65795,60172
+2025-06-01,2025,Q2,North America,Shared,R&D,Opex,Salaries & Benefits,688665,630496,587165
+2025-06-01,2025,Q2,North America,Shared,R&D,Opex,Software & Tools,83369,79339,74214
+2025-06-01,2025,Q2,North America,Shared,Sales,Opex,Contractors,75914,75908,65832
+2025-06-01,2025,Q2,North America,Shared,Sales,Opex,Salaries & Benefits,441188,418992,364860
+2025-06-01,2025,Q2,North America,Shared,Sales,Opex,Software & Tools,36811,37084,33017
+2025-06-01,2025,Q2,North America,Shared,Sales,Opex,Travel,67414,62537,59507
+2025-07-01,2025,Q3,APAC,Hardware,Not applicable,Revenue,Revenue - Hardware,518781,475977,503538
+2025-07-01,2025,Q3,APAC,Services,Not applicable,Revenue,Revenue - Services,305044,302318,276816
+2025-07-01,2025,Q3,APAC,Subscription,Not applicable,Revenue,Revenue - Subscription,962894,990420,816005
+2025-07-01,2025,Q3,EMEA,Hardware,Not applicable,Revenue,Revenue - Hardware,545443,560408,523772
+2025-07-01,2025,Q3,EMEA,Services,Not applicable,Revenue,Revenue - Services,487245,503616,449413
+2025-07-01,2025,Q3,EMEA,Subscription,Not applicable,Revenue,Revenue - Subscription,1896852,2087957,1530692
+2025-07-01,2025,Q3,LATAM,Hardware,Not applicable,Revenue,Revenue - Hardware,165970,167250,156012
+2025-07-01,2025,Q3,LATAM,Services,Not applicable,Revenue,Revenue - Services,118528,118648,106854
+2025-07-01,2025,Q3,LATAM,Subscription,Not applicable,Revenue,Revenue - Subscription,372951,343895,310497
+2025-07-01,2025,Q3,North America,Hardware,Not applicable,Revenue,Revenue - Hardware,905248,895268,831232
+2025-07-01,2025,Q3,North America,Services,Not applicable,Revenue,Revenue - Services,743115,722875,702888
+2025-07-01,2025,Q3,North America,Subscription,Not applicable,Revenue,Revenue - Subscription,2710525,2942255,2263744
+2025-07-01,2025,Q3,APAC,Services,Not applicable,COGS,COGS - Delivery Labor,189128,184579,168676
+2025-07-01,2025,Q3,APAC,Subscription,Not applicable,COGS,COGS - Hosting & Support,173321,181515,146972
+2025-07-01,2025,Q3,APAC,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,352771,346505,346313
+2025-07-01,2025,Q3,EMEA,Services,Not applicable,COGS,COGS - Delivery Labor,302092,317031,279311
+2025-07-01,2025,Q3,EMEA,Subscription,Not applicable,COGS,COGS - Hosting & Support,341433,385509,281586
+2025-07-01,2025,Q3,EMEA,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,370901,385749,355161
+2025-07-01,2025,Q3,LATAM,Services,Not applicable,COGS,COGS - Delivery Labor,73488,74732,66488
+2025-07-01,2025,Q3,LATAM,Subscription,Not applicable,COGS,COGS - Hosting & Support,67131,62383,56004
+2025-07-01,2025,Q3,LATAM,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,112859,113868,106619
+2025-07-01,2025,Q3,North America,Services,Not applicable,COGS,COGS - Delivery Labor,460732,451615,403992
+2025-07-01,2025,Q3,North America,Subscription,Not applicable,COGS,COGS - Hosting & Support,487894,519852,414442
+2025-07-01,2025,Q3,North America,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,615569,629710,539015
+2025-07-01,2025,Q3,APAC,Shared,Customer Success,Opex,Salaries & Benefits,71272,74228,62284
+2025-07-01,2025,Q3,APAC,Shared,Customer Success,Opex,Software & Tools,8897,8606,7915
+2025-07-01,2025,Q3,APAC,Shared,Customer Success,Opex,Travel,6268,6192,5240
+2025-07-01,2025,Q3,APAC,Shared,G&A,Opex,Contractors,14374,19852,12414
+2025-07-01,2025,Q3,APAC,Shared,G&A,Opex,Facilities,25101,23941,20699
+2025-07-01,2025,Q3,APAC,Shared,G&A,Opex,Salaries & Benefits,61811,58900,53349
+2025-07-01,2025,Q3,APAC,Shared,G&A,Opex,Software & Tools,11168,10871,9791
+2025-07-01,2025,Q3,APAC,Shared,Marketing,Opex,Contractors,7962,7618,6995
+2025-07-01,2025,Q3,APAC,Shared,Marketing,Opex,Marketing Programs,43589,43027,36005
+2025-07-01,2025,Q3,APAC,Shared,Marketing,Opex,Salaries & Benefits,40163,39157,36144
+2025-07-01,2025,Q3,APAC,Shared,Marketing,Opex,Software & Tools,7853,7352,6734
+2025-07-01,2025,Q3,APAC,Shared,R&D,Opex,Contractors,21057,19763,18855
+2025-07-01,2025,Q3,APAC,Shared,R&D,Opex,Salaries & Benefits,220583,197563,193063
+2025-07-01,2025,Q3,APAC,Shared,R&D,Opex,Software & Tools,26452,25536,22402
+2025-07-01,2025,Q3,APAC,Shared,Sales,Opex,Contractors,24603,24388,21419
+2025-07-01,2025,Q3,APAC,Shared,Sales,Opex,Salaries & Benefits,139738,137179,119293
+2025-07-01,2025,Q3,APAC,Shared,Sales,Opex,Software & Tools,11992,11886,9579
+2025-07-01,2025,Q3,APAC,Shared,Sales,Opex,Travel,16717,15336,14320
+2025-07-01,2025,Q3,EMEA,Shared,Customer Success,Opex,Salaries & Benefits,122985,117293,105978
+2025-07-01,2025,Q3,EMEA,Shared,Customer Success,Opex,Software & Tools,14973,14320,13121
+2025-07-01,2025,Q3,EMEA,Shared,Customer Success,Opex,Travel,10481,10500,8530
+2025-07-01,2025,Q3,EMEA,Shared,G&A,Opex,Contractors,24841,31754,20413
+2025-07-01,2025,Q3,EMEA,Shared,G&A,Opex,Facilities,42307,41760,35895
+2025-07-01,2025,Q3,EMEA,Shared,G&A,Opex,Salaries & Benefits,104674,94505,86881
+2025-07-01,2025,Q3,EMEA,Shared,G&A,Opex,Software & Tools,19048,18480,16431
+2025-07-01,2025,Q3,EMEA,Shared,Marketing,Opex,Contractors,13887,13880,11527
+2025-07-01,2025,Q3,EMEA,Shared,Marketing,Opex,Marketing Programs,74257,105793,64465
+2025-07-01,2025,Q3,EMEA,Shared,Marketing,Opex,Salaries & Benefits,68385,63902,58005
+2025-07-01,2025,Q3,EMEA,Shared,Marketing,Opex,Software & Tools,14042,12674,11353
+2025-07-01,2025,Q3,EMEA,Shared,R&D,Opex,Contractors,36118,34947,30332
+2025-07-01,2025,Q3,EMEA,Shared,R&D,Opex,Salaries & Benefits,374775,339459,319971
+2025-07-01,2025,Q3,EMEA,Shared,R&D,Opex,Software & Tools,45366,45647,38954
+2025-07-01,2025,Q3,EMEA,Shared,Sales,Opex,Contractors,41806,40448,35610
+2025-07-01,2025,Q3,EMEA,Shared,Sales,Opex,Salaries & Benefits,241781,244347,205848
+2025-07-01,2025,Q3,EMEA,Shared,Sales,Opex,Software & Tools,19973,20030,17136
+2025-07-01,2025,Q3,EMEA,Shared,Sales,Opex,Travel,29246,27139,24027
+2025-07-01,2025,Q3,LATAM,Shared,Customer Success,Opex,Salaries & Benefits,31398,29484,26482
+2025-07-01,2025,Q3,LATAM,Shared,Customer Success,Opex,Software & Tools,3884,3726,3309
+2025-07-01,2025,Q3,LATAM,Shared,Customer Success,Opex,Travel,2719,2681,2275
+2025-07-01,2025,Q3,LATAM,Shared,G&A,Opex,Contractors,6426,8606,5397
+2025-07-01,2025,Q3,LATAM,Shared,G&A,Opex,Facilities,10820,10139,9683
+2025-07-01,2025,Q3,LATAM,Shared,G&A,Opex,Salaries & Benefits,26894,27261,23225
+2025-07-01,2025,Q3,LATAM,Shared,G&A,Opex,Software & Tools,5003,4844,4233
+2025-07-01,2025,Q3,LATAM,Shared,Marketing,Opex,Contractors,3530,3428,3021
+2025-07-01,2025,Q3,LATAM,Shared,Marketing,Opex,Marketing Programs,19549,18929,16289
+2025-07-01,2025,Q3,LATAM,Shared,Marketing,Opex,Salaries & Benefits,17470,17072,15541
+2025-07-01,2025,Q3,LATAM,Shared,Marketing,Opex,Software & Tools,3570,3369,2836
+2025-07-01,2025,Q3,LATAM,Shared,R&D,Opex,Contractors,9422,9438,8140
+2025-07-01,2025,Q3,LATAM,Shared,R&D,Opex,Salaries & Benefits,95562,85986,82434
+2025-07-01,2025,Q3,LATAM,Shared,R&D,Opex,Software & Tools,11829,10870,10365
+2025-07-01,2025,Q3,LATAM,Shared,Sales,Opex,Contractors,10706,9878,8630
+2025-07-01,2025,Q3,LATAM,Shared,Sales,Opex,Salaries & Benefits,61918,60741,50909
+2025-07-01,2025,Q3,LATAM,Shared,Sales,Opex,Software & Tools,5262,5069,4586
+2025-07-01,2025,Q3,LATAM,Shared,Sales,Opex,Travel,7447,6979,6844
+2025-07-01,2025,Q3,North America,Shared,Customer Success,Opex,Salaries & Benefits,220382,208822,189725
+2025-07-01,2025,Q3,North America,Shared,Customer Success,Opex,Software & Tools,27866,26497,25342
+2025-07-01,2025,Q3,North America,Shared,Customer Success,Opex,Travel,19575,19479,17002
+2025-07-01,2025,Q3,North America,Shared,G&A,Opex,Contractors,45332,64664,37880
+2025-07-01,2025,Q3,North America,Shared,G&A,Opex,Facilities,78054,73222,62930
+2025-07-01,2025,Q3,North America,Shared,G&A,Opex,Salaries & Benefits,193474,193822,161171
+2025-07-01,2025,Q3,North America,Shared,G&A,Opex,Software & Tools,35179,33725,29406
+2025-07-01,2025,Q3,North America,Shared,Marketing,Opex,Contractors,25160,24482,21550
+2025-07-01,2025,Q3,North America,Shared,Marketing,Opex,Marketing Programs,140229,190776,113947
+2025-07-01,2025,Q3,North America,Shared,Marketing,Opex,Salaries & Benefits,126770,125738,110911
+2025-07-01,2025,Q3,North America,Shared,Marketing,Opex,Software & Tools,25204,23689,22486
+2025-07-01,2025,Q3,North America,Shared,R&D,Opex,Contractors,67759,62832,59417
+2025-07-01,2025,Q3,North America,Shared,R&D,Opex,Salaries & Benefits,692067,618999,599509
+2025-07-01,2025,Q3,North America,Shared,R&D,Opex,Software & Tools,84697,83872,69965
+2025-07-01,2025,Q3,North America,Shared,Sales,Opex,Contractors,75706,72808,62913
+2025-07-01,2025,Q3,North America,Shared,Sales,Opex,Salaries & Benefits,444038,408117,373928
+2025-07-01,2025,Q3,North America,Shared,Sales,Opex,Software & Tools,37770,34786,32304
+2025-07-01,2025,Q3,North America,Shared,Sales,Opex,Travel,52448,52273,44423
+2025-08-01,2025,Q3,APAC,Hardware,Not applicable,Revenue,Revenue - Hardware,513686,491174,481356
+2025-08-01,2025,Q3,APAC,Services,Not applicable,Revenue,Revenue - Services,306991,319721,276603
+2025-08-01,2025,Q3,APAC,Subscription,Not applicable,Revenue,Revenue - Subscription,975131,1019947,809821
+2025-08-01,2025,Q3,EMEA,Hardware,Not applicable,Revenue,Revenue - Hardware,553594,547796,524055
+2025-08-01,2025,Q3,EMEA,Services,Not applicable,Revenue,Revenue - Services,492939,480337,446966
+2025-08-01,2025,Q3,EMEA,Subscription,Not applicable,Revenue,Revenue - Subscription,1907963,2115532,1549177
+2025-08-01,2025,Q3,LATAM,Hardware,Not applicable,Revenue,Revenue - Hardware,163272,169207,156543
+2025-08-01,2025,Q3,LATAM,Services,Not applicable,Revenue,Revenue - Services,120475,117045,108640
+2025-08-01,2025,Q3,LATAM,Subscription,Not applicable,Revenue,Revenue - Subscription,367946,350546,294989
+2025-08-01,2025,Q3,North America,Hardware,Not applicable,Revenue,Revenue - Hardware,883016,851852,853226
+2025-08-01,2025,Q3,North America,Services,Not applicable,Revenue,Revenue - Services,732450,742695,661597
+2025-08-01,2025,Q3,North America,Subscription,Not applicable,Revenue,Revenue - Subscription,2749674,2825315,2243755
+2025-08-01,2025,Q3,APAC,Services,Not applicable,COGS,COGS - Delivery Labor,190334,196096,173355
+2025-08-01,2025,Q3,APAC,Subscription,Not applicable,COGS,COGS - Hosting & Support,175524,184613,145808
+2025-08-01,2025,Q3,APAC,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,349306,361797,337481
+2025-08-01,2025,Q3,EMEA,Services,Not applicable,COGS,COGS - Delivery Labor,305622,298588,281684
+2025-08-01,2025,Q3,EMEA,Subscription,Not applicable,COGS,COGS - Hosting & Support,343433,379789,271913
+2025-08-01,2025,Q3,EMEA,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,376444,383913,363538
+2025-08-01,2025,Q3,LATAM,Services,Not applicable,COGS,COGS - Delivery Labor,74695,71616,69009
+2025-08-01,2025,Q3,LATAM,Subscription,Not applicable,COGS,COGS - Hosting & Support,66230,62912,54785
+2025-08-01,2025,Q3,LATAM,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,111025,112008,106399
+2025-08-01,2025,Q3,North America,Services,Not applicable,COGS,COGS - Delivery Labor,454119,444599,413897
+2025-08-01,2025,Q3,North America,Subscription,Not applicable,COGS,COGS - Hosting & Support,494941,515062,407451
+2025-08-01,2025,Q3,North America,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,600451,556071,573891
+2025-08-01,2025,Q3,APAC,Shared,Customer Success,Opex,Salaries & Benefits,73433,71363,63499
+2025-08-01,2025,Q3,APAC,Shared,Customer Success,Opex,Software & Tools,9163,9252,7309
+2025-08-01,2025,Q3,APAC,Shared,Customer Success,Opex,Travel,6393,6249,5299
+2025-08-01,2025,Q3,APAC,Shared,G&A,Opex,Contractors,15006,19670,12561
+2025-08-01,2025,Q3,APAC,Shared,G&A,Opex,Facilities,24852,25717,21374
+2025-08-01,2025,Q3,APAC,Shared,G&A,Opex,Salaries & Benefits,61846,60995,53097
+2025-08-01,2025,Q3,APAC,Shared,G&A,Opex,Software & Tools,11376,11002,9587
+2025-08-01,2025,Q3,APAC,Shared,Marketing,Opex,Contractors,8184,7770,7183
+2025-08-01,2025,Q3,APAC,Shared,Marketing,Opex,Marketing Programs,44442,43046,37593
+2025-08-01,2025,Q3,APAC,Shared,Marketing,Opex,Salaries & Benefits,40343,36974,37291
+2025-08-01,2025,Q3,APAC,Shared,Marketing,Opex,Software & Tools,8122,7665,7255
+2025-08-01,2025,Q3,APAC,Shared,R&D,Opex,Contractors,21644,20079,18483
+2025-08-01,2025,Q3,APAC,Shared,R&D,Opex,Salaries & Benefits,222409,203288,185932
+2025-08-01,2025,Q3,APAC,Shared,R&D,Opex,Software & Tools,27802,26186,23721
+2025-08-01,2025,Q3,APAC,Shared,Sales,Opex,Contractors,24379,23863,20251
+2025-08-01,2025,Q3,APAC,Shared,Sales,Opex,Salaries & Benefits,143727,132358,117576
+2025-08-01,2025,Q3,APAC,Shared,Sales,Opex,Software & Tools,12368,11200,10818
+2025-08-01,2025,Q3,APAC,Shared,Sales,Opex,Travel,17135,15831,14499
+2025-08-01,2025,Q3,EMEA,Shared,Customer Success,Opex,Salaries & Benefits,123250,120684,103464
+2025-08-01,2025,Q3,EMEA,Shared,Customer Success,Opex,Software & Tools,15194,14580,13154
+2025-08-01,2025,Q3,EMEA,Shared,Customer Success,Opex,Travel,10781,10263,9745
+2025-08-01,2025,Q3,EMEA,Shared,G&A,Opex,Contractors,24872,32943,21042
+2025-08-01,2025,Q3,EMEA,Shared,G&A,Opex,Facilities,41922,39660,36300
+2025-08-01,2025,Q3,EMEA,Shared,G&A,Opex,Salaries & Benefits,105778,103805,93132
+2025-08-01,2025,Q3,EMEA,Shared,G&A,Opex,Software & Tools,18765,17550,16734
+2025-08-01,2025,Q3,EMEA,Shared,Marketing,Opex,Contractors,13770,13084,11759
+2025-08-01,2025,Q3,EMEA,Shared,Marketing,Opex,Marketing Programs,75227,103068,64326
+2025-08-01,2025,Q3,EMEA,Shared,Marketing,Opex,Salaries & Benefits,69678,68884,57016
+2025-08-01,2025,Q3,EMEA,Shared,Marketing,Opex,Software & Tools,13832,13839,11300
+2025-08-01,2025,Q3,EMEA,Shared,R&D,Opex,Contractors,36792,37500,31314
+2025-08-01,2025,Q3,EMEA,Shared,R&D,Opex,Salaries & Benefits,373377,347130,323349
+2025-08-01,2025,Q3,EMEA,Shared,R&D,Opex,Software & Tools,45724,44114,40279
+2025-08-01,2025,Q3,EMEA,Shared,Sales,Opex,Contractors,41469,41056,33558
+2025-08-01,2025,Q3,EMEA,Shared,Sales,Opex,Salaries & Benefits,242810,252239,199880
+2025-08-01,2025,Q3,EMEA,Shared,Sales,Opex,Software & Tools,20433,19924,17554
+2025-08-01,2025,Q3,EMEA,Shared,Sales,Opex,Travel,29024,27997,24167
+2025-08-01,2025,Q3,LATAM,Shared,Customer Success,Opex,Salaries & Benefits,31971,30450,27792
+2025-08-01,2025,Q3,LATAM,Shared,Customer Success,Opex,Software & Tools,3959,3792,3116
+2025-08-01,2025,Q3,LATAM,Shared,Customer Success,Opex,Travel,2774,2754,2355
+2025-08-01,2025,Q3,LATAM,Shared,G&A,Opex,Contractors,6485,8710,5293
+2025-08-01,2025,Q3,LATAM,Shared,G&A,Opex,Facilities,10617,10141,9312
+2025-08-01,2025,Q3,LATAM,Shared,G&A,Opex,Salaries & Benefits,27426,26503,24193
+2025-08-01,2025,Q3,LATAM,Shared,G&A,Opex,Software & Tools,4996,5008,4199
+2025-08-01,2025,Q3,LATAM,Shared,Marketing,Opex,Contractors,3531,3451,3230
+2025-08-01,2025,Q3,LATAM,Shared,Marketing,Opex,Marketing Programs,19536,18954,16714
+2025-08-01,2025,Q3,LATAM,Shared,Marketing,Opex,Salaries & Benefits,17529,17245,15811
+2025-08-01,2025,Q3,LATAM,Shared,Marketing,Opex,Software & Tools,3652,3394,3112
+2025-08-01,2025,Q3,LATAM,Shared,R&D,Opex,Contractors,9441,9080,8120
+2025-08-01,2025,Q3,LATAM,Shared,R&D,Opex,Salaries & Benefits,96272,89204,80189
+2025-08-01,2025,Q3,LATAM,Shared,R&D,Opex,Software & Tools,11956,10974,9744
+2025-08-01,2025,Q3,LATAM,Shared,Sales,Opex,Contractors,10677,9996,9161
+2025-08-01,2025,Q3,LATAM,Shared,Sales,Opex,Salaries & Benefits,62452,59638,50741
+2025-08-01,2025,Q3,LATAM,Shared,Sales,Opex,Software & Tools,5373,4930,4710
+2025-08-01,2025,Q3,LATAM,Shared,Sales,Opex,Travel,7422,7407,6260
+2025-08-01,2025,Q3,North America,Shared,Customer Success,Opex,Salaries & Benefits,226213,218302,195144
+2025-08-01,2025,Q3,North America,Shared,Customer Success,Opex,Software & Tools,28335,26911,24114
+2025-08-01,2025,Q3,North America,Shared,Customer Success,Opex,Travel,19633,18474,18087
+2025-08-01,2025,Q3,North America,Shared,G&A,Opex,Contractors,45890,63275,39548
+2025-08-01,2025,Q3,North America,Shared,G&A,Opex,Facilities,79110,74722,63650
+2025-08-01,2025,Q3,North America,Shared,G&A,Opex,Salaries & Benefits,192233,185700,171826
+2025-08-01,2025,Q3,North America,Shared,G&A,Opex,Software & Tools,35278,33514,29927
+2025-08-01,2025,Q3,North America,Shared,Marketing,Opex,Contractors,25419,23375,21827
+2025-08-01,2025,Q3,North America,Shared,Marketing,Opex,Marketing Programs,140484,192356,115624
+2025-08-01,2025,Q3,North America,Shared,Marketing,Opex,Salaries & Benefits,129359,123838,111729
+2025-08-01,2025,Q3,North America,Shared,Marketing,Opex,Software & Tools,25764,25001,21409
+2025-08-01,2025,Q3,North America,Shared,R&D,Opex,Contractors,68793,66519,60438
+2025-08-01,2025,Q3,North America,Shared,R&D,Opex,Salaries & Benefits,690247,629668,628545
+2025-08-01,2025,Q3,North America,Shared,R&D,Opex,Software & Tools,86058,76852,72377
+2025-08-01,2025,Q3,North America,Shared,Sales,Opex,Contractors,75956,70235,65046
+2025-08-01,2025,Q3,North America,Shared,Sales,Opex,Salaries & Benefits,454502,434815,384580
+2025-08-01,2025,Q3,North America,Shared,Sales,Opex,Software & Tools,37303,37471,33111
+2025-08-01,2025,Q3,North America,Shared,Sales,Opex,Travel,52596,50835,46670
+2025-09-01,2025,Q3,APAC,Hardware,Not applicable,Revenue,Revenue - Hardware,555322,512543,520067
+2025-09-01,2025,Q3,APAC,Services,Not applicable,Revenue,Revenue - Services,328268,349266,287104
+2025-09-01,2025,Q3,APAC,Subscription,Not applicable,Revenue,Revenue - Subscription,1084679,1066217,869693
+2025-09-01,2025,Q3,EMEA,Hardware,Not applicable,Revenue,Revenue - Hardware,584286,584025,572021
+2025-09-01,2025,Q3,EMEA,Services,Not applicable,Revenue,Revenue - Services,529360,528463,483219
+2025-09-01,2025,Q3,EMEA,Subscription,Not applicable,Revenue,Revenue - Subscription,2107921,2366226,1700209
+2025-09-01,2025,Q3,LATAM,Hardware,Not applicable,Revenue,Revenue - Hardware,173452,169569,169854
+2025-09-01,2025,Q3,LATAM,Services,Not applicable,Revenue,Revenue - Services,126295,121153,115097
+2025-09-01,2025,Q3,LATAM,Subscription,Not applicable,Revenue,Revenue - Subscription,401713,358902,320560
+2025-09-01,2025,Q3,North America,Hardware,Not applicable,Revenue,Revenue - Hardware,936600,944633,896907
+2025-09-01,2025,Q3,North America,Services,Not applicable,Revenue,Revenue - Services,797563,817228,732042
+2025-09-01,2025,Q3,North America,Subscription,Not applicable,Revenue,Revenue - Subscription,3025703,3053548,2423630
+2025-09-01,2025,Q3,APAC,Services,Not applicable,COGS,COGS - Delivery Labor,203526,212406,179562
+2025-09-01,2025,Q3,APAC,Subscription,Not applicable,COGS,COGS - Hosting & Support,195242,193211,157875
+2025-09-01,2025,Q3,APAC,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,377619,382451,346564
+2025-09-01,2025,Q3,EMEA,Services,Not applicable,COGS,COGS - Delivery Labor,328203,327259,295226
+2025-09-01,2025,Q3,EMEA,Subscription,Not applicable,COGS,COGS - Hosting & Support,379426,423202,307367
+2025-09-01,2025,Q3,EMEA,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,397315,395099,394810
+2025-09-01,2025,Q3,LATAM,Services,Not applicable,COGS,COGS - Delivery Labor,78303,77487,72066
+2025-09-01,2025,Q3,LATAM,Subscription,Not applicable,COGS,COGS - Hosting & Support,72308,63798,60078
+2025-09-01,2025,Q3,LATAM,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,117947,119927,117405
+2025-09-01,2025,Q3,North America,Services,Not applicable,COGS,COGS - Delivery Labor,494489,511521,443314
+2025-09-01,2025,Q3,North America,Subscription,Not applicable,COGS,COGS - Hosting & Support,544627,563376,441797
+2025-09-01,2025,Q3,North America,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,636888,642537,618315
+2025-09-01,2025,Q3,APAC,Shared,Customer Success,Opex,Salaries & Benefits,72637,64989,65946
+2025-09-01,2025,Q3,APAC,Shared,Customer Success,Opex,Software & Tools,8957,8960,7828
+2025-09-01,2025,Q3,APAC,Shared,Customer Success,Opex,Travel,10997,11586,9668
+2025-09-01,2025,Q3,APAC,Shared,G&A,Opex,Contractors,14683,19402,13135
+2025-09-01,2025,Q3,APAC,Shared,G&A,Opex,Facilities,24985,24000,22316
+2025-09-01,2025,Q3,APAC,Shared,G&A,Opex,Salaries & Benefits,63022,61146,53618
+2025-09-01,2025,Q3,APAC,Shared,G&A,Opex,Software & Tools,11287,11048,9649
+2025-09-01,2025,Q3,APAC,Shared,Marketing,Opex,Contractors,8231,7923,7122
+2025-09-01,2025,Q3,APAC,Shared,Marketing,Opex,Marketing Programs,44642,42972,39369
+2025-09-01,2025,Q3,APAC,Shared,Marketing,Opex,Salaries & Benefits,40842,39574,36498
+2025-09-01,2025,Q3,APAC,Shared,Marketing,Opex,Software & Tools,8341,7925,7375
+2025-09-01,2025,Q3,APAC,Shared,R&D,Opex,Contractors,22032,21420,19836
+2025-09-01,2025,Q3,APAC,Shared,R&D,Opex,Salaries & Benefits,219220,198405,197771
+2025-09-01,2025,Q3,APAC,Shared,R&D,Opex,Software & Tools,27129,26836,22890
+2025-09-01,2025,Q3,APAC,Shared,Sales,Opex,Contractors,25075,24557,22686
+2025-09-01,2025,Q3,APAC,Shared,Sales,Opex,Salaries & Benefits,143237,144104,120906
+2025-09-01,2025,Q3,APAC,Shared,Sales,Opex,Software & Tools,12480,11288,10638
+2025-09-01,2025,Q3,APAC,Shared,Sales,Opex,Travel,29667,26667,25276
+2025-09-01,2025,Q3,EMEA,Shared,Customer Success,Opex,Salaries & Benefits,123955,123002,104287
+2025-09-01,2025,Q3,EMEA,Shared,Customer Success,Opex,Software & Tools,15389,14950,13353
+2025-09-01,2025,Q3,EMEA,Shared,Customer Success,Opex,Travel,18355,18920,15609
+2025-09-01,2025,Q3,EMEA,Shared,G&A,Opex,Contractors,25739,33659,21594
+2025-09-01,2025,Q3,EMEA,Shared,G&A,Opex,Facilities,42700,39847,35910
+2025-09-01,2025,Q3,EMEA,Shared,G&A,Opex,Salaries & Benefits,106002,98833,92116
+2025-09-01,2025,Q3,EMEA,Shared,G&A,Opex,Software & Tools,19279,18778,16109
+2025-09-01,2025,Q3,EMEA,Shared,Marketing,Opex,Contractors,13853,13195,12254
+2025-09-01,2025,Q3,EMEA,Shared,Marketing,Opex,Marketing Programs,76243,101923,70460
+2025-09-01,2025,Q3,EMEA,Shared,Marketing,Opex,Salaries & Benefits,70168,66648,57538
+2025-09-01,2025,Q3,EMEA,Shared,Marketing,Opex,Software & Tools,13979,12625,11883
+2025-09-01,2025,Q3,EMEA,Shared,R&D,Opex,Contractors,36183,35987,31946
+2025-09-01,2025,Q3,EMEA,Shared,R&D,Opex,Salaries & Benefits,378482,344108,351852
+2025-09-01,2025,Q3,EMEA,Shared,R&D,Opex,Software & Tools,46498,42735,39766
+2025-09-01,2025,Q3,EMEA,Shared,Sales,Opex,Contractors,41519,41494,36865
+2025-09-01,2025,Q3,EMEA,Shared,Sales,Opex,Salaries & Benefits,245046,245895,211631
+2025-09-01,2025,Q3,EMEA,Shared,Sales,Opex,Software & Tools,20738,20411,17479
+2025-09-01,2025,Q3,EMEA,Shared,Sales,Opex,Travel,50598,47976,40897
+2025-09-01,2025,Q3,LATAM,Shared,Customer Success,Opex,Salaries & Benefits,31995,30702,27110
+2025-09-01,2025,Q3,LATAM,Shared,Customer Success,Opex,Software & Tools,3928,3984,3501
+2025-09-01,2025,Q3,LATAM,Shared,Customer Success,Opex,Travel,4868,4352,4193
+2025-09-01,2025,Q3,LATAM,Shared,G&A,Opex,Contractors,6601,8945,5984
+2025-09-01,2025,Q3,LATAM,Shared,G&A,Opex,Facilities,11104,9970,9406
+2025-09-01,2025,Q3,LATAM,Shared,G&A,Opex,Salaries & Benefits,27179,26296,23427
+2025-09-01,2025,Q3,LATAM,Shared,G&A,Opex,Software & Tools,5064,4816,4527
+2025-09-01,2025,Q3,LATAM,Shared,Marketing,Opex,Contractors,3584,3460,3001
+2025-09-01,2025,Q3,LATAM,Shared,Marketing,Opex,Marketing Programs,20228,19594,17191
+2025-09-01,2025,Q3,LATAM,Shared,Marketing,Opex,Salaries & Benefits,17950,16854,15104
+2025-09-01,2025,Q3,LATAM,Shared,Marketing,Opex,Software & Tools,3608,3567,3036
+2025-09-01,2025,Q3,LATAM,Shared,R&D,Opex,Contractors,9648,9403,7869
+2025-09-01,2025,Q3,LATAM,Shared,R&D,Opex,Salaries & Benefits,98809,85547,81215
+2025-09-01,2025,Q3,LATAM,Shared,R&D,Opex,Software & Tools,12048,11155,10180
+2025-09-01,2025,Q3,LATAM,Shared,Sales,Opex,Contractors,10840,10705,8953
+2025-09-01,2025,Q3,LATAM,Shared,Sales,Opex,Salaries & Benefits,63052,57991,54362
+2025-09-01,2025,Q3,LATAM,Shared,Sales,Opex,Software & Tools,5347,5418,4703
+2025-09-01,2025,Q3,LATAM,Shared,Sales,Opex,Travel,12989,12450,10949
+2025-09-01,2025,Q3,North America,Shared,Customer Success,Opex,Salaries & Benefits,226074,218432,201317
+2025-09-01,2025,Q3,North America,Shared,Customer Success,Opex,Software & Tools,28587,27643,24391
+2025-09-01,2025,Q3,North America,Shared,Customer Success,Opex,Travel,34870,34030,28513
+2025-09-01,2025,Q3,North America,Shared,G&A,Opex,Contractors,46207,62972,40855
+2025-09-01,2025,Q3,North America,Shared,G&A,Opex,Facilities,79607,73811,70951
+2025-09-01,2025,Q3,North America,Shared,G&A,Opex,Salaries & Benefits,196091,198154,163092
+2025-09-01,2025,Q3,North America,Shared,G&A,Opex,Software & Tools,35885,34612,28999
+2025-09-01,2025,Q3,North America,Shared,Marketing,Opex,Contractors,25589,24743,20990
+2025-09-01,2025,Q3,North America,Shared,Marketing,Opex,Marketing Programs,142611,190494,119093
+2025-09-01,2025,Q3,North America,Shared,Marketing,Opex,Salaries & Benefits,128299,121512,112799
+2025-09-01,2025,Q3,North America,Shared,Marketing,Opex,Software & Tools,25673,25175,22333
+2025-09-01,2025,Q3,North America,Shared,R&D,Opex,Contractors,68792,65841,58928
+2025-09-01,2025,Q3,North America,Shared,R&D,Opex,Salaries & Benefits,706361,627690,600602
+2025-09-01,2025,Q3,North America,Shared,R&D,Opex,Software & Tools,85762,80697,73090
+2025-09-01,2025,Q3,North America,Shared,Sales,Opex,Contractors,76623,74438,66073
+2025-09-01,2025,Q3,North America,Shared,Sales,Opex,Salaries & Benefits,448146,427775,380022
+2025-09-01,2025,Q3,North America,Shared,Sales,Opex,Software & Tools,38629,36991,31470
+2025-09-01,2025,Q3,North America,Shared,Sales,Opex,Travel,93859,85487,77021
+2025-10-01,2025,Q4,APAC,Hardware,Not applicable,Revenue,Revenue - Hardware,551428,528588,546137
+2025-10-01,2025,Q4,APAC,Services,Not applicable,Revenue,Revenue - Services,341840,331241,307255
+2025-10-01,2025,Q4,APAC,Subscription,Not applicable,Revenue,Revenue - Subscription,1120440,1122906,908794
+2025-10-01,2025,Q4,EMEA,Hardware,Not applicable,Revenue,Revenue - Hardware,585738,598175,543726
+2025-10-01,2025,Q4,EMEA,Services,Not applicable,Revenue,Revenue - Services,537653,537446,507097
+2025-10-01,2025,Q4,EMEA,Subscription,Not applicable,Revenue,Revenue - Subscription,2156603,2423827,1841589
+2025-10-01,2025,Q4,LATAM,Hardware,Not applicable,Revenue,Revenue - Hardware,181584,179890,174656
+2025-10-01,2025,Q4,LATAM,Services,Not applicable,Revenue,Revenue - Services,130135,125870,123217
+2025-10-01,2025,Q4,LATAM,Subscription,Not applicable,Revenue,Revenue - Subscription,406882,359951,328784
+2025-10-01,2025,Q4,North America,Hardware,Not applicable,Revenue,Revenue - Hardware,960484,948303,938844
+2025-10-01,2025,Q4,North America,Services,Not applicable,Revenue,Revenue - Services,819195,816657,726460
+2025-10-01,2025,Q4,North America,Subscription,Not applicable,Revenue,Revenue - Subscription,3150031,3155751,2495009
+2025-10-01,2025,Q4,APAC,Services,Not applicable,COGS,COGS - Delivery Labor,211941,200269,189721
+2025-10-01,2025,Q4,APAC,Subscription,Not applicable,COGS,COGS - Hosting & Support,201679,194293,165764
+2025-10-01,2025,Q4,APAC,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,374971,397550,367430
+2025-10-01,2025,Q4,EMEA,Services,Not applicable,COGS,COGS - Delivery Labor,333345,330455,318386
+2025-10-01,2025,Q4,EMEA,Subscription,Not applicable,COGS,COGS - Hosting & Support,388188,434526,327655
+2025-10-01,2025,Q4,EMEA,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,398302,422490,384231
+2025-10-01,2025,Q4,LATAM,Services,Not applicable,COGS,COGS - Delivery Labor,80684,79559,78292
+2025-10-01,2025,Q4,LATAM,Subscription,Not applicable,COGS,COGS - Hosting & Support,73239,64499,57670
+2025-10-01,2025,Q4,LATAM,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,123477,122740,117723
+2025-10-01,2025,Q4,North America,Services,Not applicable,COGS,COGS - Delivery Labor,507901,499116,462751
+2025-10-01,2025,Q4,North America,Subscription,Not applicable,COGS,COGS - Hosting & Support,567006,576442,454822
+2025-10-01,2025,Q4,North America,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,653129,650947,633508
+2025-10-01,2025,Q4,APAC,Shared,Customer Success,Opex,Salaries & Benefits,74358,71424,62254
+2025-10-01,2025,Q4,APAC,Shared,Customer Success,Opex,Software & Tools,9182,9055,7673
+2025-10-01,2025,Q4,APAC,Shared,Customer Success,Opex,Travel,12055,11250,10578
+2025-10-01,2025,Q4,APAC,Shared,G&A,Opex,Contractors,15183,19639,13094
+2025-10-01,2025,Q4,APAC,Shared,G&A,Opex,Facilities,25456,23927,21551
+2025-10-01,2025,Q4,APAC,Shared,G&A,Opex,Salaries & Benefits,62978,57051,52347
+2025-10-01,2025,Q4,APAC,Shared,G&A,Opex,Software & Tools,11335,11279,9799
+2025-10-01,2025,Q4,APAC,Shared,Marketing,Opex,Contractors,8258,8009,7238
+2025-10-01,2025,Q4,APAC,Shared,Marketing,Opex,Marketing Programs,45261,45142,40811
+2025-10-01,2025,Q4,APAC,Shared,Marketing,Opex,Salaries & Benefits,41706,38854,34869
+2025-10-01,2025,Q4,APAC,Shared,Marketing,Opex,Software & Tools,8308,8053,7036
+2025-10-01,2025,Q4,APAC,Shared,R&D,Opex,Contractors,22344,21087,18537
+2025-10-01,2025,Q4,APAC,Shared,R&D,Opex,Salaries & Benefits,227156,208004,194954
+2025-10-01,2025,Q4,APAC,Shared,R&D,Opex,Software & Tools,27882,27317,22409
+2025-10-01,2025,Q4,APAC,Shared,Sales,Opex,Contractors,24736,24564,21048
+2025-10-01,2025,Q4,APAC,Shared,Sales,Opex,Salaries & Benefits,145271,142074,125456
+2025-10-01,2025,Q4,APAC,Shared,Sales,Opex,Software & Tools,12512,11890,10645
+2025-10-01,2025,Q4,APAC,Shared,Sales,Opex,Travel,32575,31558,26924
+2025-10-01,2025,Q4,EMEA,Shared,Customer Success,Opex,Salaries & Benefits,125709,120142,112517
+2025-10-01,2025,Q4,EMEA,Shared,Customer Success,Opex,Software & Tools,15571,15528,13946
+2025-10-01,2025,Q4,EMEA,Shared,Customer Success,Opex,Travel,20706,20312,17205
+2025-10-01,2025,Q4,EMEA,Shared,G&A,Opex,Contractors,25604,34365,21346
+2025-10-01,2025,Q4,EMEA,Shared,G&A,Opex,Facilities,43809,41168,37434
+2025-10-01,2025,Q4,EMEA,Shared,G&A,Opex,Salaries & Benefits,106189,104614,91121
+2025-10-01,2025,Q4,EMEA,Shared,G&A,Opex,Software & Tools,19715,19393,16799
+2025-10-01,2025,Q4,EMEA,Shared,Marketing,Opex,Contractors,13962,13483,12331
+2025-10-01,2025,Q4,EMEA,Shared,Marketing,Opex,Marketing Programs,77169,75457,64504
+2025-10-01,2025,Q4,EMEA,Shared,Marketing,Opex,Salaries & Benefits,70513,69504,60505
+2025-10-01,2025,Q4,EMEA,Shared,Marketing,Opex,Software & Tools,13887,12731,11735
+2025-10-01,2025,Q4,EMEA,Shared,R&D,Opex,Contractors,37451,36260,31980
+2025-10-01,2025,Q4,EMEA,Shared,R&D,Opex,Salaries & Benefits,381833,362879,323039
+2025-10-01,2025,Q4,EMEA,Shared,R&D,Opex,Software & Tools,46378,43691,38082
+2025-10-01,2025,Q4,EMEA,Shared,Sales,Opex,Contractors,43197,39583,36937
+2025-10-01,2025,Q4,EMEA,Shared,Sales,Opex,Salaries & Benefits,243532,238104,203788
+2025-10-01,2025,Q4,EMEA,Shared,Sales,Opex,Software & Tools,21278,19398,17247
+2025-10-01,2025,Q4,EMEA,Shared,Sales,Opex,Travel,55399,53631,45161
+2025-10-01,2025,Q4,LATAM,Shared,Customer Success,Opex,Salaries & Benefits,32290,31342,27541
+2025-10-01,2025,Q4,LATAM,Shared,Customer Success,Opex,Software & Tools,4094,3882,3536
+2025-10-01,2025,Q4,LATAM,Shared,Customer Success,Opex,Travel,5294,4823,4520
+2025-10-01,2025,Q4,LATAM,Shared,G&A,Opex,Contractors,6582,8580,5649
+2025-10-01,2025,Q4,LATAM,Shared,G&A,Opex,Facilities,11233,10227,9381
+2025-10-01,2025,Q4,LATAM,Shared,G&A,Opex,Salaries & Benefits,27865,27109,23796
+2025-10-01,2025,Q4,LATAM,Shared,G&A,Opex,Software & Tools,5084,5105,4285
+2025-10-01,2025,Q4,LATAM,Shared,Marketing,Opex,Contractors,3705,3547,3231
+2025-10-01,2025,Q4,LATAM,Shared,Marketing,Opex,Marketing Programs,20635,19545,17581
+2025-10-01,2025,Q4,LATAM,Shared,Marketing,Opex,Salaries & Benefits,18532,16834,15449
+2025-10-01,2025,Q4,LATAM,Shared,Marketing,Opex,Software & Tools,3617,3610,3053
+2025-10-01,2025,Q4,LATAM,Shared,R&D,Opex,Contractors,9645,9257,8895
+2025-10-01,2025,Q4,LATAM,Shared,R&D,Opex,Salaries & Benefits,98993,93708,85642
+2025-10-01,2025,Q4,LATAM,Shared,R&D,Opex,Software & Tools,12120,11841,10034
+2025-10-01,2025,Q4,LATAM,Shared,Sales,Opex,Contractors,10926,10678,9281
+2025-10-01,2025,Q4,LATAM,Shared,Sales,Opex,Salaries & Benefits,63710,63131,52290
+2025-10-01,2025,Q4,LATAM,Shared,Sales,Opex,Software & Tools,5475,5274,4802
+2025-10-01,2025,Q4,LATAM,Shared,Sales,Opex,Travel,14074,13208,12378
+2025-10-01,2025,Q4,North America,Shared,Customer Success,Opex,Salaries & Benefits,229451,231732,198299
+2025-10-01,2025,Q4,North America,Shared,Customer Success,Opex,Software & Tools,29428,27651,22905
+2025-10-01,2025,Q4,North America,Shared,Customer Success,Opex,Travel,37564,35221,31912
+2025-10-01,2025,Q4,North America,Shared,G&A,Opex,Contractors,46393,63209,41166
+2025-10-01,2025,Q4,North America,Shared,G&A,Opex,Facilities,79529,79875,67609
+2025-10-01,2025,Q4,North America,Shared,G&A,Opex,Salaries & Benefits,195368,186199,162222
+2025-10-01,2025,Q4,North America,Shared,G&A,Opex,Software & Tools,35914,36691,31595
+2025-10-01,2025,Q4,North America,Shared,Marketing,Opex,Contractors,26159,24787,21778
+2025-10-01,2025,Q4,North America,Shared,Marketing,Opex,Marketing Programs,143200,141479,118693
+2025-10-01,2025,Q4,North America,Shared,Marketing,Opex,Salaries & Benefits,130262,128000,116594
+2025-10-01,2025,Q4,North America,Shared,Marketing,Opex,Software & Tools,25929,25724,21755
+2025-10-01,2025,Q4,North America,Shared,R&D,Opex,Contractors,69345,64960,60292
+2025-10-01,2025,Q4,North America,Shared,R&D,Opex,Salaries & Benefits,709365,611762,612062
+2025-10-01,2025,Q4,North America,Shared,R&D,Opex,Software & Tools,86597,82302,79232
+2025-10-01,2025,Q4,North America,Shared,Sales,Opex,Contractors,77131,75516,64964
+2025-10-01,2025,Q4,North America,Shared,Sales,Opex,Salaries & Benefits,453216,449462,385246
+2025-10-01,2025,Q4,North America,Shared,Sales,Opex,Software & Tools,38925,36714,34442
+2025-10-01,2025,Q4,North America,Shared,Sales,Opex,Travel,101352,94088,90678
+2025-11-01,2025,Q4,APAC,Hardware,Not applicable,Revenue,Revenue - Hardware,578904,542382,533042
+2025-11-01,2025,Q4,APAC,Services,Not applicable,Revenue,Revenue - Services,352412,349081,312811
+2025-11-01,2025,Q4,APAC,Subscription,Not applicable,Revenue,Revenue - Subscription,1154421,1158197,920940
+2025-11-01,2025,Q4,EMEA,Hardware,Not applicable,Revenue,Revenue - Hardware,625678,603796,578742
+2025-11-01,2025,Q4,EMEA,Services,Not applicable,Revenue,Revenue - Services,563568,558986,512290
+2025-11-01,2025,Q4,EMEA,Subscription,Not applicable,Revenue,Revenue - Subscription,2302329,2502212,1854358
+2025-11-01,2025,Q4,LATAM,Hardware,Not applicable,Revenue,Revenue - Hardware,185588,180485,175457
+2025-11-01,2025,Q4,LATAM,Services,Not applicable,Revenue,Revenue - Services,134975,132176,126226
+2025-11-01,2025,Q4,LATAM,Subscription,Not applicable,Revenue,Revenue - Subscription,431601,365943,345979
+2025-11-01,2025,Q4,North America,Hardware,Not applicable,Revenue,Revenue - Hardware,999400,1006075,959131
+2025-11-01,2025,Q4,North America,Services,Not applicable,Revenue,Revenue - Services,846999,842007,781336
+2025-11-01,2025,Q4,North America,Subscription,Not applicable,Revenue,Revenue - Subscription,3239835,3407074,2718648
+2025-11-01,2025,Q4,APAC,Services,Not applicable,COGS,COGS - Delivery Labor,218495,216905,203427
+2025-11-01,2025,Q4,APAC,Subscription,Not applicable,COGS,COGS - Hosting & Support,207796,204381,160987
+2025-11-01,2025,Q4,APAC,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,393655,402884,362961
+2025-11-01,2025,Q4,EMEA,Services,Not applicable,COGS,COGS - Delivery Labor,349412,346592,319781
+2025-11-01,2025,Q4,EMEA,Subscription,Not applicable,COGS,COGS - Hosting & Support,414419,452676,330420
+2025-11-01,2025,Q4,EMEA,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,425461,400497,386252
+2025-11-01,2025,Q4,LATAM,Services,Not applicable,COGS,COGS - Delivery Labor,83684,83802,79221
+2025-11-01,2025,Q4,LATAM,Subscription,Not applicable,COGS,COGS - Hosting & Support,77688,65962,60936
+2025-11-01,2025,Q4,LATAM,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,126200,121762,114230
+2025-11-01,2025,Q4,North America,Services,Not applicable,COGS,COGS - Delivery Labor,525139,516991,506159
+2025-11-01,2025,Q4,North America,Subscription,Not applicable,COGS,COGS - Hosting & Support,583170,617453,471900
+2025-11-01,2025,Q4,North America,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,679592,698074,665647
+2025-11-01,2025,Q4,APAC,Shared,Customer Success,Opex,Salaries & Benefits,75671,72635,64256
+2025-11-01,2025,Q4,APAC,Shared,Customer Success,Opex,Software & Tools,9290,8802,8027
+2025-11-01,2025,Q4,APAC,Shared,Customer Success,Opex,Travel,11362,11324,9532
+2025-11-01,2025,Q4,APAC,Shared,G&A,Opex,Contractors,14961,20310,12954
+2025-11-01,2025,Q4,APAC,Shared,G&A,Opex,Facilities,26046,23713,22195
+2025-11-01,2025,Q4,APAC,Shared,G&A,Opex,Salaries & Benefits,63404,61959,55695
+2025-11-01,2025,Q4,APAC,Shared,G&A,Opex,Software & Tools,11964,11089,10246
+2025-11-01,2025,Q4,APAC,Shared,Marketing,Opex,Contractors,8269,7856,7102
+2025-11-01,2025,Q4,APAC,Shared,Marketing,Opex,Marketing Programs,46463,45896,38859
+2025-11-01,2025,Q4,APAC,Shared,Marketing,Opex,Salaries & Benefits,42199,39172,35654
+2025-11-01,2025,Q4,APAC,Shared,Marketing,Opex,Software & Tools,8437,8255,7514
+2025-11-01,2025,Q4,APAC,Shared,R&D,Opex,Contractors,22542,20491,18956
+2025-11-01,2025,Q4,APAC,Shared,R&D,Opex,Salaries & Benefits,228954,204292,197541
+2025-11-01,2025,Q4,APAC,Shared,R&D,Opex,Software & Tools,27945,27386,24211
+2025-11-01,2025,Q4,APAC,Shared,Sales,Opex,Contractors,25146,24153,20798
+2025-11-01,2025,Q4,APAC,Shared,Sales,Opex,Salaries & Benefits,146972,149852,117536
+2025-11-01,2025,Q4,APAC,Shared,Sales,Opex,Software & Tools,12562,11999,10157
+2025-11-01,2025,Q4,APAC,Shared,Sales,Opex,Travel,30295,29976,24917
+2025-11-01,2025,Q4,EMEA,Shared,Customer Success,Opex,Salaries & Benefits,126732,120762,107369
+2025-11-01,2025,Q4,EMEA,Shared,Customer Success,Opex,Software & Tools,15523,14647,13669
+2025-11-01,2025,Q4,EMEA,Shared,Customer Success,Opex,Travel,18779,17813,15289
+2025-11-01,2025,Q4,EMEA,Shared,G&A,Opex,Contractors,25642,34204,22788
+2025-11-01,2025,Q4,EMEA,Shared,G&A,Opex,Facilities,42740,42627,35477
+2025-11-01,2025,Q4,EMEA,Shared,G&A,Opex,Salaries & Benefits,109906,105303,94657
+2025-11-01,2025,Q4,EMEA,Shared,G&A,Opex,Software & Tools,19739,18453,16364
+2025-11-01,2025,Q4,EMEA,Shared,Marketing,Opex,Contractors,14278,14427,11525
+2025-11-01,2025,Q4,EMEA,Shared,Marketing,Opex,Marketing Programs,78509,73531,67650
+2025-11-01,2025,Q4,EMEA,Shared,Marketing,Opex,Salaries & Benefits,71892,68798,60643
+2025-11-01,2025,Q4,EMEA,Shared,Marketing,Opex,Software & Tools,13860,13092,12141
+2025-11-01,2025,Q4,EMEA,Shared,R&D,Opex,Contractors,37789,37023,32235
+2025-11-01,2025,Q4,EMEA,Shared,R&D,Opex,Salaries & Benefits,385705,333597,324020
+2025-11-01,2025,Q4,EMEA,Shared,R&D,Opex,Software & Tools,47561,45213,39550
+2025-11-01,2025,Q4,EMEA,Shared,Sales,Opex,Contractors,42405,40298,35743
+2025-11-01,2025,Q4,EMEA,Shared,Sales,Opex,Salaries & Benefits,247914,249555,213231
+2025-11-01,2025,Q4,EMEA,Shared,Sales,Opex,Software & Tools,21677,21141,17787
+2025-11-01,2025,Q4,EMEA,Shared,Sales,Opex,Travel,51949,50049,41903
+2025-11-01,2025,Q4,LATAM,Shared,Customer Success,Opex,Salaries & Benefits,32272,30427,28512
+2025-11-01,2025,Q4,LATAM,Shared,Customer Success,Opex,Software & Tools,4024,4011,3591
+2025-11-01,2025,Q4,LATAM,Shared,Customer Success,Opex,Travel,4860,4716,4100
+2025-11-01,2025,Q4,LATAM,Shared,G&A,Opex,Contractors,6579,8922,5368
+2025-11-01,2025,Q4,LATAM,Shared,G&A,Opex,Facilities,11239,11355,9650
+2025-11-01,2025,Q4,LATAM,Shared,G&A,Opex,Salaries & Benefits,27885,26446,24623
+2025-11-01,2025,Q4,LATAM,Shared,G&A,Opex,Software & Tools,5129,4917,4413
+2025-11-01,2025,Q4,LATAM,Shared,Marketing,Opex,Contractors,3768,3489,3101
+2025-11-01,2025,Q4,LATAM,Shared,Marketing,Opex,Marketing Programs,20360,18851,17503
+2025-11-01,2025,Q4,LATAM,Shared,Marketing,Opex,Salaries & Benefits,18140,18588,15133
+2025-11-01,2025,Q4,LATAM,Shared,Marketing,Opex,Software & Tools,3601,3405,3172
+2025-11-01,2025,Q4,LATAM,Shared,R&D,Opex,Contractors,9823,9533,8220
+2025-11-01,2025,Q4,LATAM,Shared,R&D,Opex,Salaries & Benefits,101716,88754,86569
+2025-11-01,2025,Q4,LATAM,Shared,R&D,Opex,Software & Tools,12327,11808,10789
+2025-11-01,2025,Q4,LATAM,Shared,Sales,Opex,Contractors,11109,10864,9136
+2025-11-01,2025,Q4,LATAM,Shared,Sales,Opex,Salaries & Benefits,64550,64061,51246
+2025-11-01,2025,Q4,LATAM,Shared,Sales,Opex,Software & Tools,5551,5243,4676
+2025-11-01,2025,Q4,LATAM,Shared,Sales,Opex,Travel,13313,12851,11368
+2025-11-01,2025,Q4,North America,Shared,Customer Success,Opex,Salaries & Benefits,234066,236492,204583
+2025-11-01,2025,Q4,North America,Shared,Customer Success,Opex,Software & Tools,28772,27655,25328
+2025-11-01,2025,Q4,North America,Shared,Customer Success,Opex,Travel,34875,33399,30671
+2025-11-01,2025,Q4,North America,Shared,G&A,Opex,Contractors,46941,62739,39101
+2025-11-01,2025,Q4,North America,Shared,G&A,Opex,Facilities,80369,76679,69358
+2025-11-01,2025,Q4,North America,Shared,G&A,Opex,Salaries & Benefits,201814,195385,172624
+2025-11-01,2025,Q4,North America,Shared,G&A,Opex,Software & Tools,36148,34019,30763
+2025-11-01,2025,Q4,North America,Shared,Marketing,Opex,Contractors,26183,25417,21756
+2025-11-01,2025,Q4,North America,Shared,Marketing,Opex,Marketing Programs,143449,142760,127804
+2025-11-01,2025,Q4,North America,Shared,Marketing,Opex,Salaries & Benefits,130511,126274,112440
+2025-11-01,2025,Q4,North America,Shared,Marketing,Opex,Software & Tools,25998,24598,22993
+2025-11-01,2025,Q4,North America,Shared,R&D,Opex,Contractors,69490,67772,57867
+2025-11-01,2025,Q4,North America,Shared,R&D,Opex,Salaries & Benefits,709772,614913,612576
+2025-11-01,2025,Q4,North America,Shared,R&D,Opex,Software & Tools,85768,82236,74741
+2025-11-01,2025,Q4,North America,Shared,Sales,Opex,Contractors,79225,80706,67519
+2025-11-01,2025,Q4,North America,Shared,Sales,Opex,Salaries & Benefits,463445,436779,371699
+2025-11-01,2025,Q4,North America,Shared,Sales,Opex,Software & Tools,39886,38479,33097
+2025-11-01,2025,Q4,North America,Shared,Sales,Opex,Travel,93765,87412,79019
+2025-12-01,2025,Q4,APAC,Hardware,Not applicable,Revenue,Revenue - Hardware,615007,561985,570132
+2025-12-01,2025,Q4,APAC,Services,Not applicable,Revenue,Revenue - Services,367423,376734,336456
+2025-12-01,2025,Q4,APAC,Subscription,Not applicable,Revenue,Revenue - Subscription,1230706,1260050,994522
+2025-12-01,2025,Q4,EMEA,Hardware,Not applicable,Revenue,Revenue - Hardware,659708,649211,628011
+2025-12-01,2025,Q4,EMEA,Services,Not applicable,Revenue,Revenue - Services,589793,610691,551098
+2025-12-01,2025,Q4,EMEA,Subscription,Not applicable,Revenue,Revenue - Subscription,2558031,2717815,2083236
+2025-12-01,2025,Q4,LATAM,Hardware,Not applicable,Revenue,Revenue - Hardware,195357,197194,191243
+2025-12-01,2025,Q4,LATAM,Services,Not applicable,Revenue,Revenue - Services,142058,139767,130952
+2025-12-01,2025,Q4,LATAM,Subscription,Not applicable,Revenue,Revenue - Subscription,455031,410506,362231
+2025-12-01,2025,Q4,North America,Hardware,Not applicable,Revenue,Revenue - Hardware,1034447,1057457,1001802
+2025-12-01,2025,Q4,North America,Services,Not applicable,Revenue,Revenue - Services,902746,903160,822420
+2025-12-01,2025,Q4,North America,Subscription,Not applicable,Revenue,Revenue - Subscription,3491388,3705461,2848386
+2025-12-01,2025,Q4,APAC,Services,Not applicable,COGS,COGS - Delivery Labor,227802,227141,214744
+2025-12-01,2025,Q4,APAC,Subscription,Not applicable,COGS,COGS - Hosting & Support,221527,226544,179315
+2025-12-01,2025,Q4,APAC,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,418204,405530,373673
+2025-12-01,2025,Q4,EMEA,Services,Not applicable,COGS,COGS - Delivery Labor,365672,383703,339119
+2025-12-01,2025,Q4,EMEA,Subscription,Not applicable,COGS,COGS - Hosting & Support,460446,483062,377318
+2025-12-01,2025,Q4,EMEA,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,448601,454574,418009
+2025-12-01,2025,Q4,LATAM,Services,Not applicable,COGS,COGS - Delivery Labor,88076,87692,82034
+2025-12-01,2025,Q4,LATAM,Subscription,Not applicable,COGS,COGS - Hosting & Support,81906,72780,65719
+2025-12-01,2025,Q4,LATAM,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,132843,134783,132245
+2025-12-01,2025,Q4,North America,Services,Not applicable,COGS,COGS - Delivery Labor,559703,559938,514061
+2025-12-01,2025,Q4,North America,Subscription,Not applicable,COGS,COGS - Hosting & Support,628450,668098,507006
+2025-12-01,2025,Q4,North America,Hardware,Not applicable,COGS,COGS - Materials & Fulfilment,703424,721718,694341
+2025-12-01,2025,Q4,APAC,Shared,Customer Success,Opex,Salaries & Benefits,74723,70147,65909
+2025-12-01,2025,Q4,APAC,Shared,Customer Success,Opex,Software & Tools,9390,8765,8076
+2025-12-01,2025,Q4,APAC,Shared,Customer Success,Opex,Travel,7602,6980,6722
+2025-12-01,2025,Q4,APAC,Shared,G&A,Opex,Contractors,15255,20472,13403
+2025-12-01,2025,Q4,APAC,Shared,G&A,Opex,Facilities,25804,24606,21377
+2025-12-01,2025,Q4,APAC,Shared,G&A,Opex,Salaries & Benefits,65214,60079,55931
+2025-12-01,2025,Q4,APAC,Shared,G&A,Opex,Software & Tools,11655,11404,9895
+2025-12-01,2025,Q4,APAC,Shared,Marketing,Opex,Contractors,8519,7836,7582
+2025-12-01,2025,Q4,APAC,Shared,Marketing,Opex,Marketing Programs,47097,43328,40713
+2025-12-01,2025,Q4,APAC,Shared,Marketing,Opex,Salaries & Benefits,42283,39049,35446
+2025-12-01,2025,Q4,APAC,Shared,Marketing,Opex,Software & Tools,8387,8344,7495
+2025-12-01,2025,Q4,APAC,Shared,R&D,Opex,Contractors,22671,22595,20235
+2025-12-01,2025,Q4,APAC,Shared,R&D,Opex,Salaries & Benefits,234616,205044,196470
+2025-12-01,2025,Q4,APAC,Shared,R&D,Opex,Software & Tools,28067,28709,24261
+2025-12-01,2025,Q4,APAC,Shared,Sales,Opex,Contractors,25368,22688,22762
+2025-12-01,2025,Q4,APAC,Shared,Sales,Opex,Salaries & Benefits,148606,145142,127225
+2025-12-01,2025,Q4,APAC,Shared,Sales,Opex,Software & Tools,12657,12077,10814
+2025-12-01,2025,Q4,APAC,Shared,Sales,Opex,Travel,20347,19308,17784
+2025-12-01,2025,Q4,EMEA,Shared,Customer Success,Opex,Salaries & Benefits,125944,127157,109237
+2025-12-01,2025,Q4,EMEA,Shared,Customer Success,Opex,Software & Tools,15775,15258,13238
+2025-12-01,2025,Q4,EMEA,Shared,Customer Success,Opex,Travel,12721,13340,10836
+2025-12-01,2025,Q4,EMEA,Shared,G&A,Opex,Contractors,25437,32889,20883
+2025-12-01,2025,Q4,EMEA,Shared,G&A,Opex,Facilities,44140,41400,37271
+2025-12-01,2025,Q4,EMEA,Shared,G&A,Opex,Salaries & Benefits,109065,103674,95933
+2025-12-01,2025,Q4,EMEA,Shared,G&A,Opex,Software & Tools,19953,17168,16876
+2025-12-01,2025,Q4,EMEA,Shared,Marketing,Opex,Contractors,14529,13420,12484
+2025-12-01,2025,Q4,EMEA,Shared,Marketing,Opex,Marketing Programs,78071,74324,67894
+2025-12-01,2025,Q4,EMEA,Shared,Marketing,Opex,Salaries & Benefits,71004,73305,62242
+2025-12-01,2025,Q4,EMEA,Shared,Marketing,Opex,Software & Tools,14201,13933,12023
+2025-12-01,2025,Q4,EMEA,Shared,R&D,Opex,Contractors,37825,40049,32056
+2025-12-01,2025,Q4,EMEA,Shared,R&D,Opex,Salaries & Benefits,384731,360487,326412
+2025-12-01,2025,Q4,EMEA,Shared,R&D,Opex,Software & Tools,47149,45262,40972
+2025-12-01,2025,Q4,EMEA,Shared,Sales,Opex,Contractors,41774,40769,35680
+2025-12-01,2025,Q4,EMEA,Shared,Sales,Opex,Salaries & Benefits,247477,264011,194882
+2025-12-01,2025,Q4,EMEA,Shared,Sales,Opex,Software & Tools,21278,20326,18383
+2025-12-01,2025,Q4,EMEA,Shared,Sales,Opex,Travel,34915,33204,29318
+2025-12-01,2025,Q4,LATAM,Shared,Customer Success,Opex,Salaries & Benefits,33287,31970,26683
+2025-12-01,2025,Q4,LATAM,Shared,Customer Success,Opex,Software & Tools,4057,3833,3439
+2025-12-01,2025,Q4,LATAM,Shared,Customer Success,Opex,Travel,3367,3096,2954
+2025-12-01,2025,Q4,LATAM,Shared,G&A,Opex,Contractors,6667,8957,5359
+2025-12-01,2025,Q4,LATAM,Shared,G&A,Opex,Facilities,11325,11188,9613
+2025-12-01,2025,Q4,LATAM,Shared,G&A,Opex,Salaries & Benefits,28579,26950,25254
+2025-12-01,2025,Q4,LATAM,Shared,G&A,Opex,Software & Tools,5148,4978,4357
+2025-12-01,2025,Q4,LATAM,Shared,Marketing,Opex,Contractors,3647,3719,3114
+2025-12-01,2025,Q4,LATAM,Shared,Marketing,Opex,Marketing Programs,20316,20016,17192
+2025-12-01,2025,Q4,LATAM,Shared,Marketing,Opex,Salaries & Benefits,18558,17634,15621
+2025-12-01,2025,Q4,LATAM,Shared,Marketing,Opex,Software & Tools,3728,3488,3311
+2025-12-01,2025,Q4,LATAM,Shared,R&D,Opex,Contractors,10008,9343,8435
+2025-12-01,2025,Q4,LATAM,Shared,R&D,Opex,Salaries & Benefits,100483,90583,86739
+2025-12-01,2025,Q4,LATAM,Shared,R&D,Opex,Software & Tools,12243,11717,10324
+2025-12-01,2025,Q4,LATAM,Shared,Sales,Opex,Contractors,11096,10562,10247
+2025-12-01,2025,Q4,LATAM,Shared,Sales,Opex,Salaries & Benefits,65329,61155,55186
+2025-12-01,2025,Q4,LATAM,Shared,Sales,Opex,Software & Tools,5618,5265,4786
+2025-12-01,2025,Q4,LATAM,Shared,Sales,Opex,Travel,8971,8376,7419
+2025-12-01,2025,Q4,North America,Shared,Customer Success,Opex,Salaries & Benefits,235704,229147,192101
+2025-12-01,2025,Q4,North America,Shared,Customer Success,Opex,Software & Tools,29898,27834,24636
+2025-12-01,2025,Q4,North America,Shared,Customer Success,Opex,Travel,23528,22506,20482
+2025-12-01,2025,Q4,North America,Shared,G&A,Opex,Contractors,47727,63202,41443
+2025-12-01,2025,Q4,North America,Shared,G&A,Opex,Facilities,82087,77922,69039
+2025-12-01,2025,Q4,North America,Shared,G&A,Opex,Salaries & Benefits,199003,201727,178957
+2025-12-01,2025,Q4,North America,Shared,G&A,Opex,Software & Tools,37396,36872,29794
+2025-12-01,2025,Q4,North America,Shared,Marketing,Opex,Contractors,27017,24987,22849
+2025-12-01,2025,Q4,North America,Shared,Marketing,Opex,Marketing Programs,148517,135474,121531
+2025-12-01,2025,Q4,North America,Shared,Marketing,Opex,Salaries & Benefits,133330,120948,118019
+2025-12-01,2025,Q4,North America,Shared,Marketing,Opex,Software & Tools,26977,24034,22703
+2025-12-01,2025,Q4,North America,Shared,R&D,Opex,Contractors,70869,69019,60295
+2025-12-01,2025,Q4,North America,Shared,R&D,Opex,Salaries & Benefits,728384,665502,621064
+2025-12-01,2025,Q4,North America,Shared,R&D,Opex,Software & Tools,87840,82883,77655
+2025-12-01,2025,Q4,North America,Shared,Sales,Opex,Contractors,79942,74024,68452
+2025-12-01,2025,Q4,North America,Shared,Sales,Opex,Salaries & Benefits,458849,464016,400485
+2025-12-01,2025,Q4,North America,Shared,Sales,Opex,Software & Tools,39684,36450,33551
+2025-12-01,2025,Q4,North America,Shared,Sales,Opex,Travel,62864,57194,54464
